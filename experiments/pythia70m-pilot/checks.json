@@ -1,0 +1,489 @@
+[
+ {
+  "check": "P1 structure natural_decoy-first_q128_d2",
+  "ok": true,
+  "n": 1024
+ },
+ {
+  "check": "P1 structure natural_decoy-first_q128_d4",
+  "ok": true,
+  "n": 1024
+ },
+ {
+  "check": "P1 structure natural_decoy-first_q128_d8",
+  "ok": true,
+  "n": 1024
+ },
+ {
+  "check": "P1 structure natural_decoy-first_q128_d16",
+  "ok": true,
+  "n": 1024
+ },
+ {
+  "check": "P1 structure natural_decoy-first_q128_d32",
+  "ok": true,
+  "n": 16384
+ },
+ {
+  "check": "P1 structure natural_decoy-first_q128_d64",
+  "ok": true,
+  "n": 1024
+ },
+ {
+  "check": "P1 structure natural_decoy-first_q128_d120",
+  "ok": true,
+  "n": 1024
+ },
+ {
+  "check": "P1 structure natural_decoy-first_q32_d16",
+  "ok": true,
+  "n": 1024
+ },
+ {
+  "check": "P1 structure natural_decoy-first_q64_d16",
+  "ok": true,
+  "n": 1024
+ },
+ {
+  "check": "P1 structure natural_decoy-first_q256_d16",
+  "ok": true,
+  "n": 1024
+ },
+ {
+  "check": "P1 structure natural_decoy-first_q512_d16",
+  "ok": true,
+  "n": 1024
+ },
+ {
+  "check": "P1 structure natural_source-first_q128_d8",
+  "ok": true,
+  "n": 1024
+ },
+ {
+  "check": "P1 structure natural_source-first_q128_d16",
+  "ok": true,
+  "n": 1024
+ },
+ {
+  "check": "P1 structure natural_source-first_q128_d32",
+  "ok": true,
+  "n": 1024
+ },
+ {
+  "check": "P1 structure natural_source-first_q128_d64",
+  "ok": true,
+  "n": 1024
+ },
+ {
+  "check": "P1 structure natural_source-first_q128_d120",
+  "ok": true,
+  "n": 1024
+ },
+ {
+  "check": "P1 structure natural_source-first_q32_d16",
+  "ok": true,
+  "n": 1024
+ },
+ {
+  "check": "P1 structure natural_source-first_q64_d16",
+  "ok": true,
+  "n": 1024
+ },
+ {
+  "check": "P1 structure natural_source-first_q256_d16",
+  "ok": true,
+  "n": 1024
+ },
+ {
+  "check": "P1 structure natural_source-first_q512_d16",
+  "ok": true,
+  "n": 1024
+ },
+ {
+  "check": "P1 structure random_decoy-first_q128_d2",
+  "ok": true,
+  "n": 1024
+ },
+ {
+  "check": "P1 structure random_decoy-first_q128_d4",
+  "ok": true,
+  "n": 1024
+ },
+ {
+  "check": "P1 structure random_decoy-first_q128_d8",
+  "ok": true,
+  "n": 1024
+ },
+ {
+  "check": "P1 structure random_decoy-first_q128_d16",
+  "ok": true,
+  "n": 1024
+ },
+ {
+  "check": "P1 structure random_decoy-first_q128_d32",
+  "ok": true,
+  "n": 16384
+ },
+ {
+  "check": "P1 structure random_decoy-first_q128_d64",
+  "ok": true,
+  "n": 1024
+ },
+ {
+  "check": "P1 structure random_decoy-first_q128_d120",
+  "ok": true,
+  "n": 1024
+ },
+ {
+  "check": "P1 structure random_decoy-first_q32_d16",
+  "ok": true,
+  "n": 1024
+ },
+ {
+  "check": "P1 structure random_decoy-first_q64_d16",
+  "ok": true,
+  "n": 1024
+ },
+ {
+  "check": "P1 structure random_decoy-first_q256_d16",
+  "ok": true,
+  "n": 1024
+ },
+ {
+  "check": "P1 structure random_decoy-first_q512_d16",
+  "ok": true,
+  "n": 1024
+ },
+ {
+  "check": "P1 structure random_source-first_q128_d8",
+  "ok": true,
+  "n": 1024
+ },
+ {
+  "check": "P1 structure random_source-first_q128_d16",
+  "ok": true,
+  "n": 1024
+ },
+ {
+  "check": "P1 structure random_source-first_q128_d32",
+  "ok": true,
+  "n": 1024
+ },
+ {
+  "check": "P1 structure random_source-first_q128_d64",
+  "ok": true,
+  "n": 1024
+ },
+ {
+  "check": "P1 structure random_source-first_q128_d120",
+  "ok": true,
+  "n": 1024
+ },
+ {
+  "check": "P1 structure random_source-first_q32_d16",
+  "ok": true,
+  "n": 1024
+ },
+ {
+  "check": "P1 structure random_source-first_q64_d16",
+  "ok": true,
+  "n": 1024
+ },
+ {
+  "check": "P1 structure random_source-first_q256_d16",
+  "ok": true,
+  "n": 1024
+ },
+ {
+  "check": "P1 structure random_source-first_q512_d16",
+  "ok": true,
+  "n": 1024
+ },
+ {
+  "check": "P3 synthetic PR/erank -> k",
+  "ok": true,
+  "rows": [
+   [
+    1000,
+    19.626446419637123,
+    19.811050255518253
+   ],
+   [
+    4000,
+    19.894512755621733,
+    19.947008527315457
+   ],
+   [
+    16000,
+    19.96698128931216,
+    19.983445884622878
+   ],
+   [
+    64000,
+    19.99374942176595,
+    19.996876115394823
+   ]
+  ]
+ },
+ {
+  "check": "P0 loaded step0",
+  "ok": true,
+  "commit": "87c8ac0ba129db9b084502d341c6ca8dec0fa01f"
+ },
+ {
+  "check": "P0 each block == HF block step0",
+  "ok": true,
+  "per_block_max_rel_err": [
+   3.164805661981518e-08,
+   4.923110452637047e-08,
+   5.041010098238985e-08,
+   5.000095271157079e-08,
+   4.978870293825821e-08,
+   1.8069157192712737e-07
+  ],
+  "unembed_rel_err": 0.0
+ },
+ {
+  "check": "P0 full-chain logits vs HF step0",
+  "ok": true,
+  "max_rel_err_per_position": 1.1290800330243655e-06,
+  "max_abs_diff": 4.172325134277344e-06,
+  "max_abs_logit": 3.5170445442199707,
+  "max_abs_diff_at_query": 3.337860107421875e-06,
+  "max_abs_logit_at_query": 2.9331417083740234,
+  "hf_sdpa_vs_eager": 1.1965585144935176e-06,
+  "ours_vs_sdpa": 1.2024470379401464e-06
+ },
+ {
+  "check": "P0 hook sites vs HF hidden_states step0",
+  "ok": true,
+  "resid_max_rel_err": 9.167722510028398e-07,
+  "last_after_lnf_max_rel_err": 1.0102598935191054e-06,
+  "note": "site identity: resid_pre.l = hidden_states[l], LN_f(resid_pre.L) = hidden_states[L]"
+ },
+ {
+  "check": "P0 resume-from-layer step0",
+  "ok": true,
+  "max_abs_diff": 0.0
+ },
+ {
+  "check": "P2 B/C label swap step0 natural_decoy-first_q128_d32",
+  "ok": true,
+  "max_abs_diff": 0.0
+ },
+ {
+  "check": "P4 patch identities step0 natural_decoy-first_q128_d32",
+  "ok": true,
+  "src0-Delta_match": 0.0,
+  "queryL-Delta_match": 0.0,
+  "src0-Delta_control": 0.0,
+  "queryL-Delta_control": 0.0,
+  "src0-Delta_norepeat": 0.0,
+  "queryL-Delta_norepeat": 0.0,
+  "srcL": 0.0,
+  "query0": 0.0,
+  "mean_abs_Delta_match": 0.010519176721572876
+ },
+ {
+  "check": "P4 self-patch is a no-op step0 natural_decoy-first_q128_d32",
+  "ok": true,
+  "max_abs_diff": 0.0
+ },
+ {
+  "check": "P2 B/C label swap step0 random_decoy-first_q128_d32",
+  "ok": true,
+  "max_abs_diff": 0.0
+ },
+ {
+  "check": "P4 patch identities step0 random_decoy-first_q128_d32",
+  "ok": true,
+  "src0-Delta_match": 0.0,
+  "queryL-Delta_match": 0.0,
+  "src0-Delta_control": 0.0,
+  "queryL-Delta_control": 0.0,
+  "src0-Delta_norepeat": 0.0,
+  "queryL-Delta_norepeat": 0.0,
+  "srcL": 0.0,
+  "query0": 0.0,
+  "mean_abs_Delta_match": 0.008307693526148796
+ },
+ {
+  "check": "P4 self-patch is a no-op step0 random_decoy-first_q128_d32",
+  "ok": true,
+  "max_abs_diff": 0.0
+ },
+ {
+  "check": "P0 loaded step1000",
+  "ok": true,
+  "commit": "0fa739a8417c3c7d2a98ed3b283cacec67fd61df"
+ },
+ {
+  "check": "P0 each block == HF block step1000",
+  "ok": true,
+  "per_block_max_rel_err": [
+   2.9472479567971277e-08,
+   5.177633966013673e-08,
+   5.686319326514422e-08,
+   5.4416727124362296e-08,
+   5.2548998041856976e-08,
+   1.8852624350529368e-07
+  ],
+  "unembed_rel_err": 0.0
+ },
+ {
+  "check": "P0 full-chain logits vs HF step1000",
+  "ok": true,
+  "max_rel_err_per_position": 2.3084442091203528e-06,
+  "max_abs_diff": 4.76837158203125e-05,
+  "max_abs_logit": 17.833545684814453,
+  "max_abs_diff_at_query": 4.76837158203125e-05,
+  "max_abs_logit_at_query": 15.431025505065918,
+  "hf_sdpa_vs_eager": 2.242753907921724e-06,
+  "ours_vs_sdpa": 1.97334225049417e-06
+ },
+ {
+  "check": "P0 hook sites vs HF hidden_states step1000",
+  "ok": true,
+  "resid_max_rel_err": 3.0617786705988692e-06,
+  "last_after_lnf_max_rel_err": 3.375956794116064e-06,
+  "note": "site identity: resid_pre.l = hidden_states[l], LN_f(resid_pre.L) = hidden_states[L]"
+ },
+ {
+  "check": "P0 resume-from-layer step1000",
+  "ok": true,
+  "max_abs_diff": 0.0
+ },
+ {
+  "check": "P2 B/C label swap step1000 natural_decoy-first_q128_d32",
+  "ok": true,
+  "max_abs_diff": 0.0
+ },
+ {
+  "check": "P4 patch identities step1000 natural_decoy-first_q128_d32",
+  "ok": true,
+  "src0-Delta_match": 0.0,
+  "queryL-Delta_match": 0.0,
+  "src0-Delta_control": 0.0,
+  "queryL-Delta_control": 0.0,
+  "src0-Delta_norepeat": 0.0,
+  "queryL-Delta_norepeat": 0.0,
+  "srcL": 0.0,
+  "query0": 0.0,
+  "mean_abs_Delta_match": 13.76953125
+ },
+ {
+  "check": "P4 self-patch is a no-op step1000 natural_decoy-first_q128_d32",
+  "ok": true,
+  "max_abs_diff": 0.0
+ },
+ {
+  "check": "P2 B/C label swap step1000 random_decoy-first_q128_d32",
+  "ok": true,
+  "max_abs_diff": 0.0
+ },
+ {
+  "check": "P4 patch identities step1000 random_decoy-first_q128_d32",
+  "ok": true,
+  "src0-Delta_match": 0.0,
+  "queryL-Delta_match": 0.0,
+  "src0-Delta_control": 0.0,
+  "queryL-Delta_control": 0.0,
+  "src0-Delta_norepeat": 0.0,
+  "queryL-Delta_norepeat": 0.0,
+  "srcL": 0.0,
+  "query0": 0.0,
+  "mean_abs_Delta_match": 12.181529998779297
+ },
+ {
+  "check": "P4 self-patch is a no-op step1000 random_decoy-first_q128_d32",
+  "ok": true,
+  "max_abs_diff": 0.0
+ },
+ {
+  "check": "P0 loaded step143000",
+  "ok": true,
+  "commit": "de3e4e2d6cbb3b1a51f90fe153ea51fcd8c7c852"
+ },
+ {
+  "check": "P0 each block == HF block step143000",
+  "ok": true,
+  "per_block_max_rel_err": [
+   6.377461403417328e-08,
+   8.384267857763916e-08,
+   9.7911382113125e-08,
+   1.0441262077165447e-07,
+   1.355174106265622e-07,
+   1.2616699507361773e-07
+  ],
+  "unembed_rel_err": 0.0
+ },
+ {
+  "check": "P0 full-chain logits vs HF step143000",
+  "ok": true,
+  "max_rel_err_per_position": 0.00019849679665639997,
+  "max_abs_diff": 0.1361083984375,
+  "max_abs_logit": 1085.791259765625,
+  "max_abs_diff_at_query": 0.0146484375,
+  "max_abs_logit_at_query": 1075.6807861328125,
+  "hf_sdpa_vs_eager": 2.6082017939188518e-05,
+  "ours_vs_sdpa": 0.00020695255079772323
+ },
+ {
+  "check": "P0 hook sites vs HF hidden_states step143000",
+  "ok": true,
+  "resid_max_rel_err": 0.0012792861089110374,
+  "last_after_lnf_max_rel_err": 0.00040387045009993017,
+  "note": "site identity: resid_pre.l = hidden_states[l], LN_f(resid_pre.L) = hidden_states[L]"
+ },
+ {
+  "check": "P0 resume-from-layer step143000",
+  "ok": true,
+  "max_abs_diff": 0.0
+ },
+ {
+  "check": "P2 B/C label swap step143000 natural_decoy-first_q128_d32",
+  "ok": true,
+  "max_abs_diff": 0.0
+ },
+ {
+  "check": "P4 patch identities step143000 natural_decoy-first_q128_d32",
+  "ok": true,
+  "src0-Delta_match": 0.0,
+  "queryL-Delta_match": 0.0,
+  "src0-Delta_control": 0.0,
+  "queryL-Delta_control": 0.0,
+  "src0-Delta_norepeat": 0.0,
+  "queryL-Delta_norepeat": 0.0,
+  "srcL": 0.0,
+  "query0": 0.0,
+  "mean_abs_Delta_match": 18.642202377319336
+ },
+ {
+  "check": "P4 self-patch is a no-op step143000 natural_decoy-first_q128_d32",
+  "ok": true,
+  "max_abs_diff": 0.0
+ },
+ {
+  "check": "P2 B/C label swap step143000 random_decoy-first_q128_d32",
+  "ok": true,
+  "max_abs_diff": 0.0
+ },
+ {
+  "check": "P4 patch identities step143000 random_decoy-first_q128_d32",
+  "ok": true,
+  "src0-Delta_match": 0.0,
+  "queryL-Delta_match": 0.0,
+  "src0-Delta_control": 0.0,
+  "queryL-Delta_control": 0.0,
+  "src0-Delta_norepeat": 0.0,
+  "queryL-Delta_norepeat": 0.0,
+  "srcL": 0.0,
+  "query0": 0.0,
+  "mean_abs_Delta_match": 9.892753601074219
+ },
+ {
+  "check": "P4 self-patch is a no-op step143000 random_decoy-first_q128_d32",
+  "ok": true,
+  "max_abs_diff": 0.0
+ }
+]

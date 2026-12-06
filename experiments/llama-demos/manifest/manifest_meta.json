@@ -1,0 +1,28 @@
+{
+ "seed": 20261201,
+ "dataset": "monology/pile-uncopyrighted",
+ "dataset_commit": "3be90335b66f24456a5d6659d9c8d208c0357119",
+ "file_sha256": {
+  "val": "db5e5d1532bf8dc33a6589b50ecba1a8c96f7b4b9cb343d168e603c393007c26",
+  "test": "a6cafe820e9c350af95b57ec75d35d7c8b479de2eb87caabe6fb6b567e639c3a"
+ },
+ "tokenizer": "/workspace/.cache/huggingface/hub/models--meta-llama--Llama-3.1-8B/snapshots/d04e592bb4f6aa9cfee91e2e20afa771667e1d4b/",
+ "bos_id": 128000,
+ "V": 128256,
+ "cells_built": "primary",
+ "pool_info": {
+  "band": [
+   1000,
+   11000
+  ],
+  "size": 10000,
+  "n_candidates": 100988,
+  "count_at_band_lo": 3147,
+  "count_at_band_hi": 270,
+  "tokens_counted": 30256539,
+  "val_docs_counted": 22016
+ },
+ "n_docs": 40448,
+ "doc_max_tokens": 2048,
+ "note": "doc/off index the first n_docs documents of test.jsonl.zst, tokenized without special tokens"
+}

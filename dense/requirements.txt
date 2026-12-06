@@ -1,0 +1,4 @@
+transformers==4.46.3
+huggingface_hub>=0.24,<1.0
+safetensors>=0.4
+zstandard>=0.22

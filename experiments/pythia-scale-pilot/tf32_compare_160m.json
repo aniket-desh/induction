@@ -1,0 +1,34 @@
+{
+ "natural_decoy-first_q128_d32/Delta": {
+  "max_abs_diff": 66.9833984375,
+  "mean_abs_Delta": 9.08675724019607
+ },
+ "natural_decoy-first_q128_d32/I_mean": {
+  "fp32": 21.980899672955275,
+  "tf32": 21.926810268312693,
+  "se_fp32": 0.3391037742112858
+ },
+ "random_decoy-first_q128_d32/Delta": {
+  "max_abs_diff": 75.1983642578125,
+  "mean_abs_Delta": 4.535149895896514
+ },
+ "random_decoy-first_q128_d32/I_mean": {
+  "fp32": 11.570722587406635,
+  "tf32": 11.490201629698277,
+  "se_fp32": 0.23213380306699902
+ },
+ "natural_decoy-first_q128_d32/pr": {
+  "max_rel_diff": 0.008368879944867789
+ },
+ "random_decoy-first_q128_d32/pr": {
+  "max_rel_diff": 0.017089266616111556
+ },
+ "natural_decoy-first_q128_d32": {
+  "max_abs_diff": 115.954345703125,
+  "max_abs_effect": 344.5497741699219
+ },
+ "random_decoy-first_q128_d32": {
+  "max_abs_diff": 99.95556640625,
+  "max_abs_effect": 312.3949279785156
+ }
+}

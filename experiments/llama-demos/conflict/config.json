@@ -1,0 +1,26 @@
+{
+ "model": "meta-llama/Llama-3.1-8B",
+ "out": "/workspace/persistence/induction/experiments/llama-demos/conflict",
+ "pool": "experiments/llama-demos/manifest/pool.npz",
+ "n": 200,
+ "batch": 64,
+ "device": "cuda",
+ "dtype": "bfloat16",
+ "seed": 0,
+ "tokenizer": null,
+ "commit": "d04e592bb4f6aa9cfee91e2e20afa771667e1d4b",
+ "torch": "2.8.0+cu128",
+ "transformers": "5.25.1",
+ "numpy": "2.5.2",
+ "bos": 128000,
+ "pool_size": 10000,
+ "n_prompts": 4800,
+ "n_sequences": 31600,
+ "n_tokens": 5087600,
+ "checks": {
+  "data_check_cells": 24,
+  "cells_from_cache": 0,
+  "unembed_maxdiff": 0.1862168312072754
+ },
+ "wall_s": 811.3177900314331
+}

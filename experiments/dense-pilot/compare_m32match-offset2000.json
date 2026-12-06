@@ -1,0 +1,2561 @@
+{
+ "replica": "/root/dense/runs/pilot-m32match-offset2000",
+ "released": "/root/dense/released",
+ "val": "/root/dense/data/val_rows_512.npy",
+ "n_val_rows": 512,
+ "replica_rounded_fp16": true,
+ "steps": {
+  "0": {
+   "loss_replica": 11.08449935913086,
+   "loss_released": 11.08449935913086,
+   "loss_diff": 0.0,
+   "loss_diff_ci": [
+    0.0,
+    0.0
+   ],
+   "param_rel": null,
+   "update_cos": null,
+   "update_norm_replica": 0.0,
+   "update_norm_released": 0.0,
+   "per_tensor": {
+    "embed_out.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.embed_in.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.final_layer_norm.bias": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.final_layer_norm.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.0.attention.dense.bias": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.0.attention.dense.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.0.attention.query_key_value.bias": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.0.attention.query_key_value.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.0.input_layernorm.bias": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.0.input_layernorm.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.0.mlp.dense_4h_to_h.bias": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.0.mlp.dense_4h_to_h.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.0.mlp.dense_h_to_4h.bias": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.0.mlp.dense_h_to_4h.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.0.post_attention_layernorm.bias": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.0.post_attention_layernorm.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.1.attention.dense.bias": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.1.attention.dense.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.1.attention.query_key_value.bias": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.1.attention.query_key_value.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.1.input_layernorm.bias": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.1.input_layernorm.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.1.mlp.dense_4h_to_h.bias": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.1.mlp.dense_4h_to_h.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.1.mlp.dense_h_to_4h.bias": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.1.mlp.dense_h_to_4h.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.1.post_attention_layernorm.bias": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.1.post_attention_layernorm.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.2.attention.dense.bias": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.2.attention.dense.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.2.attention.query_key_value.bias": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.2.attention.query_key_value.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.2.input_layernorm.bias": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.2.input_layernorm.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.2.mlp.dense_4h_to_h.bias": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.2.mlp.dense_4h_to_h.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.2.mlp.dense_h_to_4h.bias": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.2.mlp.dense_h_to_4h.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.2.post_attention_layernorm.bias": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.2.post_attention_layernorm.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.3.attention.dense.bias": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.3.attention.dense.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.3.attention.query_key_value.bias": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.3.attention.query_key_value.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.3.input_layernorm.bias": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.3.input_layernorm.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.3.mlp.dense_4h_to_h.bias": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.3.mlp.dense_4h_to_h.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.3.mlp.dense_h_to_4h.bias": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.3.mlp.dense_h_to_4h.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.3.post_attention_layernorm.bias": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.3.post_attention_layernorm.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.4.attention.dense.bias": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.4.attention.dense.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.4.attention.query_key_value.bias": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.4.attention.query_key_value.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.4.input_layernorm.bias": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.4.input_layernorm.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.4.mlp.dense_4h_to_h.bias": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.4.mlp.dense_4h_to_h.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.4.mlp.dense_h_to_4h.bias": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.4.mlp.dense_h_to_4h.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.4.post_attention_layernorm.bias": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.4.post_attention_layernorm.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.5.attention.dense.bias": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.5.attention.dense.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.5.attention.query_key_value.bias": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.5.attention.query_key_value.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.5.input_layernorm.bias": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.5.input_layernorm.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.5.mlp.dense_4h_to_h.bias": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.5.mlp.dense_4h_to_h.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.5.mlp.dense_h_to_4h.bias": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.5.mlp.dense_h_to_4h.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.5.post_attention_layernorm.bias": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.5.post_attention_layernorm.weight": {
+     "rel": null,
+     "cos": null
+    }
+   }
+  },
+  "1": {
+   "loss_replica": 11.08449935913086,
+   "loss_released": 11.08449935913086,
+   "loss_diff": 0.0,
+   "loss_diff_ci": [
+    0.0,
+    0.0
+   ],
+   "param_rel": null,
+   "update_cos": null,
+   "update_norm_replica": 0.0,
+   "update_norm_released": 0.0,
+   "per_tensor": {
+    "embed_out.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.embed_in.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.final_layer_norm.bias": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.final_layer_norm.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.0.attention.dense.bias": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.0.attention.dense.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.0.attention.query_key_value.bias": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.0.attention.query_key_value.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.0.input_layernorm.bias": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.0.input_layernorm.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.0.mlp.dense_4h_to_h.bias": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.0.mlp.dense_4h_to_h.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.0.mlp.dense_h_to_4h.bias": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.0.mlp.dense_h_to_4h.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.0.post_attention_layernorm.bias": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.0.post_attention_layernorm.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.1.attention.dense.bias": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.1.attention.dense.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.1.attention.query_key_value.bias": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.1.attention.query_key_value.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.1.input_layernorm.bias": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.1.input_layernorm.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.1.mlp.dense_4h_to_h.bias": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.1.mlp.dense_4h_to_h.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.1.mlp.dense_h_to_4h.bias": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.1.mlp.dense_h_to_4h.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.1.post_attention_layernorm.bias": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.1.post_attention_layernorm.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.2.attention.dense.bias": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.2.attention.dense.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.2.attention.query_key_value.bias": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.2.attention.query_key_value.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.2.input_layernorm.bias": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.2.input_layernorm.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.2.mlp.dense_4h_to_h.bias": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.2.mlp.dense_4h_to_h.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.2.mlp.dense_h_to_4h.bias": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.2.mlp.dense_h_to_4h.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.2.post_attention_layernorm.bias": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.2.post_attention_layernorm.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.3.attention.dense.bias": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.3.attention.dense.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.3.attention.query_key_value.bias": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.3.attention.query_key_value.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.3.input_layernorm.bias": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.3.input_layernorm.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.3.mlp.dense_4h_to_h.bias": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.3.mlp.dense_4h_to_h.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.3.mlp.dense_h_to_4h.bias": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.3.mlp.dense_h_to_4h.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.3.post_attention_layernorm.bias": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.3.post_attention_layernorm.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.4.attention.dense.bias": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.4.attention.dense.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.4.attention.query_key_value.bias": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.4.attention.query_key_value.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.4.input_layernorm.bias": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.4.input_layernorm.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.4.mlp.dense_4h_to_h.bias": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.4.mlp.dense_4h_to_h.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.4.mlp.dense_h_to_4h.bias": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.4.mlp.dense_h_to_4h.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.4.post_attention_layernorm.bias": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.4.post_attention_layernorm.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.5.attention.dense.bias": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.5.attention.dense.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.5.attention.query_key_value.bias": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.5.attention.query_key_value.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.5.input_layernorm.bias": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.5.input_layernorm.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.5.mlp.dense_4h_to_h.bias": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.5.mlp.dense_4h_to_h.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.5.mlp.dense_h_to_4h.bias": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.5.mlp.dense_h_to_4h.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.5.post_attention_layernorm.bias": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.5.post_attention_layernorm.weight": {
+     "rel": null,
+     "cos": null
+    }
+   }
+  },
+  "2": {
+   "loss_replica": 11.078666687011719,
+   "loss_released": 11.083931922912598,
+   "loss_diff": -0.005265064537525177,
+   "loss_diff_ci": [
+    -0.005374898202717304,
+    -0.005154689773917198
+   ],
+   "param_rel": 0.676021720954389,
+   "update_cos": 0.7925989970243114,
+   "update_norm_replica": 0.001498406784275152,
+   "update_norm_released": 0.0013816298545570366,
+   "per_tensor": {
+    "embed_out.weight": {
+     "rel": 0.5340700626745349,
+     "cos": 0.8680660343861296
+    },
+    "gpt_neox.embed_in.weight": {
+     "rel": 1.2415081492703712,
+     "cos": 0.35952558585156275
+    },
+    "gpt_neox.final_layer_norm.bias": {
+     "rel": 0.27788707847616645,
+     "cos": 0.9843998802190717
+    },
+    "gpt_neox.final_layer_norm.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.0.attention.dense.bias": {
+     "rel": 0.24922790031339234,
+     "cos": 0.990685328225399
+    },
+    "gpt_neox.layers.0.attention.dense.weight": {
+     "rel": 0.42996168377684735,
+     "cos": 0.9140602360055229
+    },
+    "gpt_neox.layers.0.attention.query_key_value.bias": {
+     "rel": 0.33089692217687267,
+     "cos": 0.9709527066935222
+    },
+    "gpt_neox.layers.0.attention.query_key_value.weight": {
+     "rel": 0.4926274676058565,
+     "cos": 0.88796200151718
+    },
+    "gpt_neox.layers.0.input_layernorm.bias": {
+     "rel": 0.2509162216415948,
+     "cos": 0.9902347776711529
+    },
+    "gpt_neox.layers.0.input_layernorm.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.0.mlp.dense_4h_to_h.bias": {
+     "rel": 0.24922790031339234,
+     "cos": 0.990685328225399
+    },
+    "gpt_neox.layers.0.mlp.dense_4h_to_h.weight": {
+     "rel": 0.25804376223924325,
+     "cos": 0.9695804080364523
+    },
+    "gpt_neox.layers.0.mlp.dense_h_to_4h.bias": {
+     "rel": 0.26625255484157595,
+     "cos": 0.9869438417003314
+    },
+    "gpt_neox.layers.0.mlp.dense_h_to_4h.weight": {
+     "rel": 0.3930786606450551,
+     "cos": 0.9282647809556666
+    },
+    "gpt_neox.layers.0.post_attention_layernorm.bias": {
+     "rel": 0.25169905718170754,
+     "cos": 0.990425913485474
+    },
+    "gpt_neox.layers.0.post_attention_layernorm.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.1.attention.dense.bias": {
+     "rel": 0.26682395643013185,
+     "cos": 0.9870367019484902
+    },
+    "gpt_neox.layers.1.attention.dense.weight": {
+     "rel": 0.2941137609604525,
+     "cos": 0.9601525112181156
+    },
+    "gpt_neox.layers.1.attention.query_key_value.bias": {
+     "rel": 0.30837869874599416,
+     "cos": 0.9769882996316039
+    },
+    "gpt_neox.layers.1.attention.query_key_value.weight": {
+     "rel": 0.37269614590175754,
+     "cos": 0.9359816150347565
+    },
+    "gpt_neox.layers.1.input_layernorm.bias": {
+     "rel": 0.24555284329018492,
+     "cos": 0.9912188161758367
+    },
+    "gpt_neox.layers.1.input_layernorm.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.1.mlp.dense_4h_to_h.bias": {
+     "rel": 0.26682395643013185,
+     "cos": 0.9870367019484902
+    },
+    "gpt_neox.layers.1.mlp.dense_4h_to_h.weight": {
+     "rel": 0.28964099700731755,
+     "cos": 0.9613921979913935
+    },
+    "gpt_neox.layers.1.mlp.dense_h_to_4h.bias": {
+     "rel": 0.26807517869447184,
+     "cos": 0.9868281612013389
+    },
+    "gpt_neox.layers.1.mlp.dense_h_to_4h.weight": {
+     "rel": 0.3254140187198891,
+     "cos": 0.951105644570915
+    },
+    "gpt_neox.layers.1.post_attention_layernorm.bias": {
+     "rel": 0.282892013362388,
+     "cos": 0.9826873855199182
+    },
+    "gpt_neox.layers.1.post_attention_layernorm.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.2.attention.dense.bias": {
+     "rel": 0.23469832764274207,
+     "cos": 0.9936055188916633
+    },
+    "gpt_neox.layers.2.attention.dense.weight": {
+     "rel": 0.31067230833299114,
+     "cos": 0.955477510386485
+    },
+    "gpt_neox.layers.2.attention.query_key_value.bias": {
+     "rel": 0.3400922196607763,
+     "cos": 0.9668462077843928
+    },
+    "gpt_neox.layers.2.attention.query_key_value.weight": {
+     "rel": 0.3774512270853607,
+     "cos": 0.9342508407672884
+    },
+    "gpt_neox.layers.2.input_layernorm.bias": {
+     "rel": 0.2599360580374725,
+     "cos": 0.9891755523018941
+    },
+    "gpt_neox.layers.2.input_layernorm.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.2.mlp.dense_4h_to_h.bias": {
+     "rel": 0.23469832764274207,
+     "cos": 0.9936055188916633
+    },
+    "gpt_neox.layers.2.mlp.dense_4h_to_h.weight": {
+     "rel": 0.2941393187435769,
+     "cos": 0.9601939205305117
+    },
+    "gpt_neox.layers.2.mlp.dense_h_to_4h.bias": {
+     "rel": 0.26403232782087377,
+     "cos": 0.9874693061836315
+    },
+    "gpt_neox.layers.2.mlp.dense_h_to_4h.weight": {
+     "rel": 0.3159335717961975,
+     "cos": 0.9539408305748248
+    },
+    "gpt_neox.layers.2.post_attention_layernorm.bias": {
+     "rel": 0.27102445264820635,
+     "cos": 0.9859553871919764
+    },
+    "gpt_neox.layers.2.post_attention_layernorm.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.3.attention.dense.bias": {
+     "rel": 0.30435464268668566,
+     "cos": 0.9790874076425026
+    },
+    "gpt_neox.layers.3.attention.dense.weight": {
+     "rel": 0.2883059547140361,
+     "cos": 0.9619380915410877
+    },
+    "gpt_neox.layers.3.attention.query_key_value.bias": {
+     "rel": 0.33789407892298473,
+     "cos": 0.9686090649247469
+    },
+    "gpt_neox.layers.3.attention.query_key_value.weight": {
+     "rel": 0.3697524736045037,
+     "cos": 0.9370394694914175
+    },
+    "gpt_neox.layers.3.input_layernorm.bias": {
+     "rel": 0.22726215535455055,
+     "cos": 0.9959389451929808
+    },
+    "gpt_neox.layers.3.input_layernorm.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.3.mlp.dense_4h_to_h.bias": {
+     "rel": 0.30435464268668566,
+     "cos": 0.9790874076425026
+    },
+    "gpt_neox.layers.3.mlp.dense_4h_to_h.weight": {
+     "rel": 0.2904823296626345,
+     "cos": 0.961093107793638
+    },
+    "gpt_neox.layers.3.mlp.dense_h_to_4h.bias": {
+     "rel": 0.2557578602764569,
+     "cos": 0.9895593067791923
+    },
+    "gpt_neox.layers.3.mlp.dense_h_to_4h.weight": {
+     "rel": 0.3074745970378452,
+     "cos": 0.9563843279181371
+    },
+    "gpt_neox.layers.3.post_attention_layernorm.bias": {
+     "rel": 0.29842546283840027,
+     "cos": 0.9803118493221419
+    },
+    "gpt_neox.layers.3.post_attention_layernorm.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.4.attention.dense.bias": {
+     "rel": 0.22557509067816395,
+     "cos": 0.9953731709199218
+    },
+    "gpt_neox.layers.4.attention.dense.weight": {
+     "rel": 0.2908157571906863,
+     "cos": 0.9608726162343951
+    },
+    "gpt_neox.layers.4.attention.query_key_value.bias": {
+     "rel": 0.32632368608915774,
+     "cos": 0.9714384408988467
+    },
+    "gpt_neox.layers.4.attention.query_key_value.weight": {
+     "rel": 0.3618637371682117,
+     "cos": 0.939613558310313
+    },
+    "gpt_neox.layers.4.input_layernorm.bias": {
+     "rel": 0.22976117250637818,
+     "cos": 0.9948691526418668
+    },
+    "gpt_neox.layers.4.input_layernorm.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.4.mlp.dense_4h_to_h.bias": {
+     "rel": 0.22557509067816395,
+     "cos": 0.9953731709199218
+    },
+    "gpt_neox.layers.4.mlp.dense_4h_to_h.weight": {
+     "rel": 0.28802706032682635,
+     "cos": 0.961868361892697
+    },
+    "gpt_neox.layers.4.mlp.dense_h_to_4h.bias": {
+     "rel": 0.2690782442976295,
+     "cos": 0.9864857893627029
+    },
+    "gpt_neox.layers.4.mlp.dense_h_to_4h.weight": {
+     "rel": 0.30717817368864686,
+     "cos": 0.9564623016859115
+    },
+    "gpt_neox.layers.4.post_attention_layernorm.bias": {
+     "rel": 0.21581950771130087,
+     "cos": 0.9970076764282979
+    },
+    "gpt_neox.layers.4.post_attention_layernorm.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.5.attention.dense.bias": {
+     "rel": 0.23729642395088316,
+     "cos": 0.9931542898488837
+    },
+    "gpt_neox.layers.5.attention.dense.weight": {
+     "rel": 0.27581110088854416,
+     "cos": 0.96499562010894
+    },
+    "gpt_neox.layers.5.attention.query_key_value.bias": {
+     "rel": 0.32525211998393594,
+     "cos": 0.9710237099051745
+    },
+    "gpt_neox.layers.5.attention.query_key_value.weight": {
+     "rel": 0.36081036759183505,
+     "cos": 0.9400793886266343
+    },
+    "gpt_neox.layers.5.input_layernorm.bias": {
+     "rel": 0.23630722138081867,
+     "cos": 0.9931295918277157
+    },
+    "gpt_neox.layers.5.input_layernorm.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.5.mlp.dense_4h_to_h.bias": {
+     "rel": 0.23729642395088316,
+     "cos": 0.9931542898488837
+    },
+    "gpt_neox.layers.5.mlp.dense_4h_to_h.weight": {
+     "rel": 0.2921375593227736,
+     "cos": 0.960651595576923
+    },
+    "gpt_neox.layers.5.mlp.dense_h_to_4h.bias": {
+     "rel": 0.3091450300009445,
+     "cos": 0.9768744061228574
+    },
+    "gpt_neox.layers.5.mlp.dense_h_to_4h.weight": {
+     "rel": 0.3081895252177432,
+     "cos": 0.9561610294827569
+    },
+    "gpt_neox.layers.5.post_attention_layernorm.bias": {
+     "rel": 0.23244549672142215,
+     "cos": 0.9936032028315295
+    },
+    "gpt_neox.layers.5.post_attention_layernorm.weight": {
+     "rel": null,
+     "cos": null
+    }
+   }
+  },
+  "4": {
+   "loss_replica": 11.049565315246582,
+   "loss_released": 11.073440551757812,
+   "loss_diff": -0.023874418810009956,
+   "loss_diff_ci": [
+    -0.024368003010749817,
+    -0.023373888805508614
+   ],
+   "param_rel": 1.6771349313550312,
+   "update_cos": 0.46700160504164967,
+   "update_norm_replica": 0.025941849537547093,
+   "update_norm_released": 0.013710697112165998,
+   "per_tensor": {
+    "embed_out.weight": {
+     "rel": 1.7627090599221298,
+     "cos": 0.4716580901321146
+    },
+    "gpt_neox.embed_in.weight": {
+     "rel": 1.3115799160919077,
+     "cos": 0.4083237251476434
+    },
+    "gpt_neox.final_layer_norm.bias": {
+     "rel": 0.156392939866511,
+     "cos": 0.9932465516243553
+    },
+    "gpt_neox.final_layer_norm.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.0.attention.dense.bias": {
+     "rel": 0.1449492489419094,
+     "cos": 0.9951088004845424
+    },
+    "gpt_neox.layers.0.attention.dense.weight": {
+     "rel": 1.6548329555574317,
+     "cos": 0.5083922640357194
+    },
+    "gpt_neox.layers.0.attention.query_key_value.bias": {
+     "rel": 0.19964460347147703,
+     "cos": 0.9869524356775373
+    },
+    "gpt_neox.layers.0.attention.query_key_value.weight": {
+     "rel": 1.7764076483491036,
+     "cos": 0.47708215442396756
+    },
+    "gpt_neox.layers.0.input_layernorm.bias": {
+     "rel": 0.13281760517174912,
+     "cos": 0.9964738057176233
+    },
+    "gpt_neox.layers.0.input_layernorm.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.0.mlp.dense_4h_to_h.bias": {
+     "rel": 0.1449492489419094,
+     "cos": 0.9951088004845424
+    },
+    "gpt_neox.layers.0.mlp.dense_4h_to_h.weight": {
+     "rel": 1.7091137842237127,
+     "cos": 0.5067373650316174
+    },
+    "gpt_neox.layers.0.mlp.dense_h_to_4h.bias": {
+     "rel": 0.15271223732604788,
+     "cos": 0.9939713510584213
+    },
+    "gpt_neox.layers.0.mlp.dense_h_to_4h.weight": {
+     "rel": 1.8350032686250313,
+     "cos": 0.4726572821709778
+    },
+    "gpt_neox.layers.0.post_attention_layernorm.bias": {
+     "rel": 0.1436593723192661,
+     "cos": 0.9951914487181485
+    },
+    "gpt_neox.layers.0.post_attention_layernorm.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.1.attention.dense.bias": {
+     "rel": 0.14686864447501566,
+     "cos": 0.9947984407679966
+    },
+    "gpt_neox.layers.1.attention.dense.weight": {
+     "rel": 1.7052623271639002,
+     "cos": 0.506152351964654
+    },
+    "gpt_neox.layers.1.attention.query_key_value.bias": {
+     "rel": 0.18625991585189328,
+     "cos": 0.9893844649897535
+    },
+    "gpt_neox.layers.1.attention.query_key_value.weight": {
+     "rel": 1.8358908259673594,
+     "cos": 0.4737076159160514
+    },
+    "gpt_neox.layers.1.input_layernorm.bias": {
+     "rel": 0.12311561553165179,
+     "cos": 0.9973558660152917
+    },
+    "gpt_neox.layers.1.input_layernorm.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.1.mlp.dense_4h_to_h.bias": {
+     "rel": 0.14686864447501566,
+     "cos": 0.9947984407679966
+    },
+    "gpt_neox.layers.1.mlp.dense_4h_to_h.weight": {
+     "rel": 1.7014279817364073,
+     "cos": 0.5067722503628558
+    },
+    "gpt_neox.layers.1.mlp.dense_h_to_4h.bias": {
+     "rel": 0.14702398454276522,
+     "cos": 0.994667705160297
+    },
+    "gpt_neox.layers.1.mlp.dense_h_to_4h.weight": {
+     "rel": 1.8629238977356166,
+     "cos": 0.4712151892939055
+    },
+    "gpt_neox.layers.1.post_attention_layernorm.bias": {
+     "rel": 0.16483101121596244,
+     "cos": 0.9919560520887556
+    },
+    "gpt_neox.layers.1.post_attention_layernorm.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.2.attention.dense.bias": {
+     "rel": 0.1272497095806411,
+     "cos": 0.9972981974758619
+    },
+    "gpt_neox.layers.2.attention.dense.weight": {
+     "rel": 1.7028236659567708,
+     "cos": 0.5060928088705435
+    },
+    "gpt_neox.layers.2.attention.query_key_value.bias": {
+     "rel": 0.20382001324509091,
+     "cos": 0.9857468506413352
+    },
+    "gpt_neox.layers.2.attention.query_key_value.weight": {
+     "rel": 1.830342406754394,
+     "cos": 0.4740806199284837
+    },
+    "gpt_neox.layers.2.input_layernorm.bias": {
+     "rel": 0.13086086766026422,
+     "cos": 0.9969532992014785
+    },
+    "gpt_neox.layers.2.input_layernorm.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.2.mlp.dense_4h_to_h.bias": {
+     "rel": 0.1272497095806411,
+     "cos": 0.9972981974758619
+    },
+    "gpt_neox.layers.2.mlp.dense_4h_to_h.weight": {
+     "rel": 1.7004475769987706,
+     "cos": 0.506962707999454
+    },
+    "gpt_neox.layers.2.mlp.dense_h_to_4h.bias": {
+     "rel": 0.15376084014861174,
+     "cos": 0.9938139027246679
+    },
+    "gpt_neox.layers.2.mlp.dense_h_to_4h.weight": {
+     "rel": 1.8684032511857445,
+     "cos": 0.4705828726533457
+    },
+    "gpt_neox.layers.2.post_attention_layernorm.bias": {
+     "rel": 0.16870794418405355,
+     "cos": 0.9914102137395497
+    },
+    "gpt_neox.layers.2.post_attention_layernorm.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.3.attention.dense.bias": {
+     "rel": 0.1528284339019833,
+     "cos": 0.9942706915946798
+    },
+    "gpt_neox.layers.3.attention.dense.weight": {
+     "rel": 1.7032949377966509,
+     "cos": 0.5068761800800713
+    },
+    "gpt_neox.layers.3.attention.query_key_value.bias": {
+     "rel": 0.21473841703020569,
+     "cos": 0.9838565640293185
+    },
+    "gpt_neox.layers.3.attention.query_key_value.weight": {
+     "rel": 1.8228992109853497,
+     "cos": 0.4765610913035567
+    },
+    "gpt_neox.layers.3.input_layernorm.bias": {
+     "rel": 0.12831528483614366,
+     "cos": 0.9973673270967315
+    },
+    "gpt_neox.layers.3.input_layernorm.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.3.mlp.dense_4h_to_h.bias": {
+     "rel": 0.1528284339019833,
+     "cos": 0.9942706915946798
+    },
+    "gpt_neox.layers.3.mlp.dense_4h_to_h.weight": {
+     "rel": 1.6982683158451095,
+     "cos": 0.5071491167950883
+    },
+    "gpt_neox.layers.3.mlp.dense_h_to_4h.bias": {
+     "rel": 0.14377477037398279,
+     "cos": 0.9950933018750042
+    },
+    "gpt_neox.layers.3.mlp.dense_h_to_4h.weight": {
+     "rel": 1.8696810402262074,
+     "cos": 0.4705072795421849
+    },
+    "gpt_neox.layers.3.post_attention_layernorm.bias": {
+     "rel": 0.16871296473829162,
+     "cos": 0.9917447780166689
+    },
+    "gpt_neox.layers.3.post_attention_layernorm.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.4.attention.dense.bias": {
+     "rel": 0.11811682897083445,
+     "cos": 0.99801920728759
+    },
+    "gpt_neox.layers.4.attention.dense.weight": {
+     "rel": 1.7062053730262068,
+     "cos": 0.5063587007846336
+    },
+    "gpt_neox.layers.4.attention.query_key_value.bias": {
+     "rel": 0.199305750427131,
+     "cos": 0.9865924991991674
+    },
+    "gpt_neox.layers.4.attention.query_key_value.weight": {
+     "rel": 1.827283651180246,
+     "cos": 0.47602359175984543
+    },
+    "gpt_neox.layers.4.input_layernorm.bias": {
+     "rel": 0.14032402799112284,
+     "cos": 0.995469294871781
+    },
+    "gpt_neox.layers.4.input_layernorm.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.4.mlp.dense_4h_to_h.bias": {
+     "rel": 0.11811682897083445,
+     "cos": 0.99801920728759
+    },
+    "gpt_neox.layers.4.mlp.dense_4h_to_h.weight": {
+     "rel": 1.704449628288892,
+     "cos": 0.5063243296815357
+    },
+    "gpt_neox.layers.4.mlp.dense_h_to_4h.bias": {
+     "rel": 0.14212068834768,
+     "cos": 0.9953606599323068
+    },
+    "gpt_neox.layers.4.mlp.dense_h_to_4h.weight": {
+     "rel": 1.8595326019011866,
+     "cos": 0.47252185209280606
+    },
+    "gpt_neox.layers.4.post_attention_layernorm.bias": {
+     "rel": 0.13524631390380482,
+     "cos": 0.9960257498808857
+    },
+    "gpt_neox.layers.4.post_attention_layernorm.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.5.attention.dense.bias": {
+     "rel": 0.13478933599730486,
+     "cos": 0.9962012124393242
+    },
+    "gpt_neox.layers.5.attention.dense.weight": {
+     "rel": 1.7046680029423376,
+     "cos": 0.5069356027171696
+    },
+    "gpt_neox.layers.5.attention.query_key_value.bias": {
+     "rel": 0.18547010125060778,
+     "cos": 0.9892127062407988
+    },
+    "gpt_neox.layers.5.attention.query_key_value.weight": {
+     "rel": 1.8207288122465934,
+     "cos": 0.47754989234001943
+    },
+    "gpt_neox.layers.5.input_layernorm.bias": {
+     "rel": 0.1356812561897897,
+     "cos": 0.9959423375702459
+    },
+    "gpt_neox.layers.5.input_layernorm.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.5.mlp.dense_4h_to_h.bias": {
+     "rel": 0.13478933599730486,
+     "cos": 0.9962012124393242
+    },
+    "gpt_neox.layers.5.mlp.dense_4h_to_h.weight": {
+     "rel": 1.6984851431221546,
+     "cos": 0.5074086722840354
+    },
+    "gpt_neox.layers.5.mlp.dense_h_to_4h.bias": {
+     "rel": 0.16696094038417658,
+     "cos": 0.9917891467900519
+    },
+    "gpt_neox.layers.5.mlp.dense_h_to_4h.weight": {
+     "rel": 1.8675991316769842,
+     "cos": 0.4709160215960618
+    },
+    "gpt_neox.layers.5.post_attention_layernorm.bias": {
+     "rel": 0.13485363364411043,
+     "cos": 0.9961753570977037
+    },
+    "gpt_neox.layers.5.post_attention_layernorm.weight": {
+     "rel": null,
+     "cos": null
+    }
+   }
+  },
+  "8": {
+   "loss_replica": 10.923208236694336,
+   "loss_released": 10.935937881469727,
+   "loss_diff": -0.01272864080965519,
+   "loss_diff_ci": [
+    -0.013002822175621986,
+    -0.012447853572666645
+   ],
+   "param_rel": 0.46937778696092686,
+   "update_cos": 0.898584593356766,
+   "update_norm_replica": 0.14139441001028338,
+   "update_norm_released": 0.1327363796758416,
+   "per_tensor": {
+    "embed_out.weight": {
+     "rel": 0.3916215825637804,
+     "cos": 0.9283469256972615
+    },
+    "gpt_neox.embed_in.weight": {
+     "rel": 0.8836849478676037,
+     "cos": 0.6346574030186719
+    },
+    "gpt_neox.final_layer_norm.bias": {
+     "rel": 0.09492129830290469,
+     "cos": 0.9969846611813055
+    },
+    "gpt_neox.final_layer_norm.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.0.attention.dense.bias": {
+     "rel": 0.0928395987815785,
+     "cos": 0.9973651096195769
+    },
+    "gpt_neox.layers.0.attention.dense.weight": {
+     "rel": 0.29601813533126337,
+     "cos": 0.9660331992263022
+    },
+    "gpt_neox.layers.0.attention.query_key_value.bias": {
+     "rel": 0.13251093226181027,
+     "cos": 0.9930748695709062
+    },
+    "gpt_neox.layers.0.attention.query_key_value.weight": {
+     "rel": 0.34825749731214184,
+     "cos": 0.945013949713215
+    },
+    "gpt_neox.layers.0.input_layernorm.bias": {
+     "rel": 0.08985196040157466,
+     "cos": 0.9974477881751921
+    },
+    "gpt_neox.layers.0.input_layernorm.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.0.mlp.dense_4h_to_h.bias": {
+     "rel": 0.0928395987815785,
+     "cos": 0.9973651096195769
+    },
+    "gpt_neox.layers.0.mlp.dense_4h_to_h.weight": {
+     "rel": 0.2546247609279497,
+     "cos": 0.9784396123282163
+    },
+    "gpt_neox.layers.0.mlp.dense_h_to_4h.bias": {
+     "rel": 0.0917076706004391,
+     "cos": 0.9973982614459469
+    },
+    "gpt_neox.layers.0.mlp.dense_h_to_4h.weight": {
+     "rel": 0.275496268822463,
+     "cos": 0.965873806046006
+    },
+    "gpt_neox.layers.0.post_attention_layernorm.bias": {
+     "rel": 0.08898996079361364,
+     "cos": 0.9975627329370057
+    },
+    "gpt_neox.layers.0.post_attention_layernorm.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.1.attention.dense.bias": {
+     "rel": 0.0893131481030417,
+     "cos": 0.9975655448673694
+    },
+    "gpt_neox.layers.1.attention.dense.weight": {
+     "rel": 0.26165867521086633,
+     "cos": 0.9766723384343586
+    },
+    "gpt_neox.layers.1.attention.query_key_value.bias": {
+     "rel": 0.12240386627769778,
+     "cos": 0.9944222270935676
+    },
+    "gpt_neox.layers.1.attention.query_key_value.weight": {
+     "rel": 0.2747331371034655,
+     "cos": 0.9663898608989342
+    },
+    "gpt_neox.layers.1.input_layernorm.bias": {
+     "rel": 0.07406552678510113,
+     "cos": 0.9986369340244444
+    },
+    "gpt_neox.layers.1.input_layernorm.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.1.mlp.dense_4h_to_h.bias": {
+     "rel": 0.0893131481030417,
+     "cos": 0.9975655448673694
+    },
+    "gpt_neox.layers.1.mlp.dense_4h_to_h.weight": {
+     "rel": 0.2617315340542655,
+     "cos": 0.9764666936004598
+    },
+    "gpt_neox.layers.1.mlp.dense_h_to_4h.bias": {
+     "rel": 0.08192331933438698,
+     "cos": 0.9981792651716901
+    },
+    "gpt_neox.layers.1.mlp.dense_h_to_4h.weight": {
+     "rel": 0.24320738378669063,
+     "cos": 0.9740521746901153
+    },
+    "gpt_neox.layers.1.post_attention_layernorm.bias": {
+     "rel": 0.10469529530496005,
+     "cos": 0.9960583243005624
+    },
+    "gpt_neox.layers.1.post_attention_layernorm.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.2.attention.dense.bias": {
+     "rel": 0.08122689350035008,
+     "cos": 0.9982045028848066
+    },
+    "gpt_neox.layers.2.attention.dense.weight": {
+     "rel": 0.26163421019657607,
+     "cos": 0.9763283861946173
+    },
+    "gpt_neox.layers.2.attention.query_key_value.bias": {
+     "rel": 0.13328461410601958,
+     "cos": 0.9929806904796808
+    },
+    "gpt_neox.layers.2.attention.query_key_value.weight": {
+     "rel": 0.27527736021834404,
+     "cos": 0.9660593872362702
+    },
+    "gpt_neox.layers.2.input_layernorm.bias": {
+     "rel": 0.08491267790434406,
+     "cos": 0.9980604688111063
+    },
+    "gpt_neox.layers.2.input_layernorm.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.2.mlp.dense_4h_to_h.bias": {
+     "rel": 0.08122689350035008,
+     "cos": 0.9982045028848066
+    },
+    "gpt_neox.layers.2.mlp.dense_4h_to_h.weight": {
+     "rel": 0.2610636619664413,
+     "cos": 0.9764075993793147
+    },
+    "gpt_neox.layers.2.mlp.dense_h_to_4h.bias": {
+     "rel": 0.0916677352891691,
+     "cos": 0.9974274099040651
+    },
+    "gpt_neox.layers.2.mlp.dense_h_to_4h.weight": {
+     "rel": 0.23849038878429302,
+     "cos": 0.9751533400883547
+    },
+    "gpt_neox.layers.2.post_attention_layernorm.bias": {
+     "rel": 0.09416661892585411,
+     "cos": 0.9971877373849695
+    },
+    "gpt_neox.layers.2.post_attention_layernorm.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.3.attention.dense.bias": {
+     "rel": 0.08394412794603581,
+     "cos": 0.998063095400668
+    },
+    "gpt_neox.layers.3.attention.dense.weight": {
+     "rel": 0.2569908897300888,
+     "cos": 0.9773959876726133
+    },
+    "gpt_neox.layers.3.attention.query_key_value.bias": {
+     "rel": 0.13411939712099724,
+     "cos": 0.9928833279902539
+    },
+    "gpt_neox.layers.3.attention.query_key_value.weight": {
+     "rel": 0.27186693914858906,
+     "cos": 0.966964259719811
+    },
+    "gpt_neox.layers.3.input_layernorm.bias": {
+     "rel": 0.08910458153549926,
+     "cos": 0.9976230269673786
+    },
+    "gpt_neox.layers.3.input_layernorm.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.3.mlp.dense_4h_to_h.bias": {
+     "rel": 0.08394412794603581,
+     "cos": 0.998063095400668
+    },
+    "gpt_neox.layers.3.mlp.dense_4h_to_h.weight": {
+     "rel": 0.26005324476767205,
+     "cos": 0.9764911379339998
+    },
+    "gpt_neox.layers.3.mlp.dense_h_to_4h.bias": {
+     "rel": 0.09001044772630049,
+     "cos": 0.9974574677845459
+    },
+    "gpt_neox.layers.3.mlp.dense_h_to_4h.weight": {
+     "rel": 0.23599124981322195,
+     "cos": 0.9756413544400149
+    },
+    "gpt_neox.layers.3.post_attention_layernorm.bias": {
+     "rel": 0.10297244967775979,
+     "cos": 0.9963610071934365
+    },
+    "gpt_neox.layers.3.post_attention_layernorm.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.4.attention.dense.bias": {
+     "rel": 0.07194613360383904,
+     "cos": 0.9987986071883554
+    },
+    "gpt_neox.layers.4.attention.dense.weight": {
+     "rel": 0.2554110154397626,
+     "cos": 0.9774131785946363
+    },
+    "gpt_neox.layers.4.attention.query_key_value.bias": {
+     "rel": 0.13098576507650128,
+     "cos": 0.9931887630393836
+    },
+    "gpt_neox.layers.4.attention.query_key_value.weight": {
+     "rel": 0.26320259917205613,
+     "cos": 0.9690425779005718
+    },
+    "gpt_neox.layers.4.input_layernorm.bias": {
+     "rel": 0.0921136211731767,
+     "cos": 0.9972811728161867
+    },
+    "gpt_neox.layers.4.input_layernorm.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.4.mlp.dense_4h_to_h.bias": {
+     "rel": 0.07194613360383904,
+     "cos": 0.9987986071883554
+    },
+    "gpt_neox.layers.4.mlp.dense_4h_to_h.weight": {
+     "rel": 0.2581813879232768,
+     "cos": 0.9769304396659064
+    },
+    "gpt_neox.layers.4.mlp.dense_h_to_4h.bias": {
+     "rel": 0.09246693452280584,
+     "cos": 0.9972585201701051
+    },
+    "gpt_neox.layers.4.mlp.dense_h_to_4h.weight": {
+     "rel": 0.23796792770545772,
+     "cos": 0.9751593978400952
+    },
+    "gpt_neox.layers.4.post_attention_layernorm.bias": {
+     "rel": 0.08994760163885418,
+     "cos": 0.9973441430464135
+    },
+    "gpt_neox.layers.4.post_attention_layernorm.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.5.attention.dense.bias": {
+     "rel": 0.09672672327311849,
+     "cos": 0.9969231347681315
+    },
+    "gpt_neox.layers.5.attention.dense.weight": {
+     "rel": 0.2548910874107007,
+     "cos": 0.9775297909586119
+    },
+    "gpt_neox.layers.5.attention.query_key_value.bias": {
+     "rel": 0.11577723768134743,
+     "cos": 0.9950872888627242
+    },
+    "gpt_neox.layers.5.attention.query_key_value.weight": {
+     "rel": 0.26111118841841374,
+     "cos": 0.9694167061502492
+    },
+    "gpt_neox.layers.5.input_layernorm.bias": {
+     "rel": 0.08508762151625908,
+     "cos": 0.9978497300210373
+    },
+    "gpt_neox.layers.5.input_layernorm.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.5.mlp.dense_4h_to_h.bias": {
+     "rel": 0.09672672327311849,
+     "cos": 0.9969231347681315
+    },
+    "gpt_neox.layers.5.mlp.dense_4h_to_h.weight": {
+     "rel": 0.25734762943802475,
+     "cos": 0.976830011929832
+    },
+    "gpt_neox.layers.5.mlp.dense_h_to_4h.bias": {
+     "rel": 0.10041098760985871,
+     "cos": 0.9965453532276691
+    },
+    "gpt_neox.layers.5.mlp.dense_h_to_4h.weight": {
+     "rel": 0.23610940956398763,
+     "cos": 0.9755170414757895
+    },
+    "gpt_neox.layers.5.post_attention_layernorm.bias": {
+     "rel": 0.07485225178482795,
+     "cos": 0.9987163671491274
+    },
+    "gpt_neox.layers.5.post_attention_layernorm.weight": {
+     "rel": null,
+     "cos": null
+    }
+   }
+  },
+  "16": {
+   "loss_replica": 10.496589660644531,
+   "loss_released": 10.506865501403809,
+   "loss_diff": -0.01027625985443592,
+   "loss_diff_ci": [
+    -0.010561269707977772,
+    -0.009976507164537907
+   ],
+   "param_rel": 0.29427036886025054,
+   "update_cos": 0.9578268164246054,
+   "update_norm_replica": 0.5230229045020099,
+   "update_norm_released": 0.5121211185590392,
+   "per_tensor": {
+    "embed_out.weight": {
+     "rel": 0.21706810683802907,
+     "cos": 0.9770931657569232
+    },
+    "gpt_neox.embed_in.weight": {
+     "rel": 0.6176110277296849,
+     "cos": 0.8127369612928786
+    },
+    "gpt_neox.final_layer_norm.bias": {
+     "rel": 0.04598770134233146,
+     "cos": 0.9991663612673487
+    },
+    "gpt_neox.final_layer_norm.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.0.attention.dense.bias": {
+     "rel": 0.03798157692181385,
+     "cos": 0.9994207108185641
+    },
+    "gpt_neox.layers.0.attention.dense.weight": {
+     "rel": 0.1258554428905549,
+     "cos": 0.9924660395878484
+    },
+    "gpt_neox.layers.0.attention.query_key_value.bias": {
+     "rel": 0.08349712786228317,
+     "cos": 0.9967322546462698
+    },
+    "gpt_neox.layers.0.attention.query_key_value.weight": {
+     "rel": 0.1709024719061233,
+     "cos": 0.986118589831536
+    },
+    "gpt_neox.layers.0.input_layernorm.bias": {
+     "rel": 0.05173716741223056,
+     "cos": 0.9988081522480592
+    },
+    "gpt_neox.layers.0.input_layernorm.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.0.mlp.dense_4h_to_h.bias": {
+     "rel": 0.03798157692181385,
+     "cos": 0.9994207108185641
+    },
+    "gpt_neox.layers.0.mlp.dense_4h_to_h.weight": {
+     "rel": 0.08014793248859234,
+     "cos": 0.9970836650067688
+    },
+    "gpt_neox.layers.0.mlp.dense_h_to_4h.bias": {
+     "rel": 0.04282721313662215,
+     "cos": 0.9992283487224789
+    },
+    "gpt_neox.layers.0.mlp.dense_h_to_4h.weight": {
+     "rel": 0.13178379149503452,
+     "cos": 0.9917692163529699
+    },
+    "gpt_neox.layers.0.post_attention_layernorm.bias": {
+     "rel": 0.04035049426086164,
+     "cos": 0.9993743341685032
+    },
+    "gpt_neox.layers.0.post_attention_layernorm.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.1.attention.dense.bias": {
+     "rel": 0.03937980058915535,
+     "cos": 0.9993730827912607
+    },
+    "gpt_neox.layers.1.attention.dense.weight": {
+     "rel": 0.08646383860824226,
+     "cos": 0.9966153760539033
+    },
+    "gpt_neox.layers.1.attention.query_key_value.bias": {
+     "rel": 0.07842245697555122,
+     "cos": 0.9971404072777386
+    },
+    "gpt_neox.layers.1.attention.query_key_value.weight": {
+     "rel": 0.127607760358712,
+     "cos": 0.9922448921552914
+    },
+    "gpt_neox.layers.1.input_layernorm.bias": {
+     "rel": 0.03634928260130472,
+     "cos": 0.9994867737246029
+    },
+    "gpt_neox.layers.1.input_layernorm.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.1.mlp.dense_4h_to_h.bias": {
+     "rel": 0.03937980058915535,
+     "cos": 0.9993730827912607
+    },
+    "gpt_neox.layers.1.mlp.dense_4h_to_h.weight": {
+     "rel": 0.09005447469623709,
+     "cos": 0.9962989270999881
+    },
+    "gpt_neox.layers.1.mlp.dense_h_to_4h.bias": {
+     "rel": 0.0383956883682349,
+     "cos": 0.9994139765323734
+    },
+    "gpt_neox.layers.1.mlp.dense_h_to_4h.weight": {
+     "rel": 0.11086795840230666,
+     "cos": 0.994247387592667
+    },
+    "gpt_neox.layers.1.post_attention_layernorm.bias": {
+     "rel": 0.050684252187620966,
+     "cos": 0.9988394652715118
+    },
+    "gpt_neox.layers.1.post_attention_layernorm.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.2.attention.dense.bias": {
+     "rel": 0.038991756576881524,
+     "cos": 0.9993962766552503
+    },
+    "gpt_neox.layers.2.attention.dense.weight": {
+     "rel": 0.09042722535607492,
+     "cos": 0.9962840180135911
+    },
+    "gpt_neox.layers.2.attention.query_key_value.bias": {
+     "rel": 0.07862116637516704,
+     "cos": 0.9971012329155354
+    },
+    "gpt_neox.layers.2.attention.query_key_value.weight": {
+     "rel": 0.13121207062469892,
+     "cos": 0.9918179602675351
+    },
+    "gpt_neox.layers.2.input_layernorm.bias": {
+     "rel": 0.04520443194820299,
+     "cos": 0.9991176613356694
+    },
+    "gpt_neox.layers.2.input_layernorm.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.2.mlp.dense_4h_to_h.bias": {
+     "rel": 0.038991756576881524,
+     "cos": 0.9993962766552503
+    },
+    "gpt_neox.layers.2.mlp.dense_4h_to_h.weight": {
+     "rel": 0.09242332843776516,
+     "cos": 0.9961160159553262
+    },
+    "gpt_neox.layers.2.mlp.dense_h_to_4h.bias": {
+     "rel": 0.0467627290176122,
+     "cos": 0.999065369355173
+    },
+    "gpt_neox.layers.2.mlp.dense_h_to_4h.weight": {
+     "rel": 0.10942025884937093,
+     "cos": 0.9944566021057962
+    },
+    "gpt_neox.layers.2.post_attention_layernorm.bias": {
+     "rel": 0.042810307990549745,
+     "cos": 0.9992322317782153
+    },
+    "gpt_neox.layers.2.post_attention_layernorm.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.3.attention.dense.bias": {
+     "rel": 0.04476146474140554,
+     "cos": 0.9991895452586722
+    },
+    "gpt_neox.layers.3.attention.dense.weight": {
+     "rel": 0.09079426992917664,
+     "cos": 0.9963037852051682
+    },
+    "gpt_neox.layers.3.attention.query_key_value.bias": {
+     "rel": 0.08017638203735654,
+     "cos": 0.9970163413967917
+    },
+    "gpt_neox.layers.3.attention.query_key_value.weight": {
+     "rel": 0.12890405187611173,
+     "cos": 0.9921958569850293
+    },
+    "gpt_neox.layers.3.input_layernorm.bias": {
+     "rel": 0.03676825159621022,
+     "cos": 0.9994765068328503
+    },
+    "gpt_neox.layers.3.input_layernorm.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.3.mlp.dense_4h_to_h.bias": {
+     "rel": 0.04476146474140554,
+     "cos": 0.9991895452586722
+    },
+    "gpt_neox.layers.3.mlp.dense_4h_to_h.weight": {
+     "rel": 0.0943301070209494,
+     "cos": 0.9959859922222388
+    },
+    "gpt_neox.layers.3.mlp.dense_h_to_4h.bias": {
+     "rel": 0.04648884878901434,
+     "cos": 0.9990817235910137
+    },
+    "gpt_neox.layers.3.mlp.dense_h_to_4h.weight": {
+     "rel": 0.10896823924182691,
+     "cos": 0.9945561174900691
+    },
+    "gpt_neox.layers.3.post_attention_layernorm.bias": {
+     "rel": 0.047440408855691354,
+     "cos": 0.9991145600293667
+    },
+    "gpt_neox.layers.3.post_attention_layernorm.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.4.attention.dense.bias": {
+     "rel": 0.03933383409502961,
+     "cos": 0.9993786939146154
+    },
+    "gpt_neox.layers.4.attention.dense.weight": {
+     "rel": 0.09145010276490563,
+     "cos": 0.9962476714229465
+    },
+    "gpt_neox.layers.4.attention.query_key_value.bias": {
+     "rel": 0.07454422679037444,
+     "cos": 0.9974416204803518
+    },
+    "gpt_neox.layers.4.attention.query_key_value.weight": {
+     "rel": 0.12477244267880315,
+     "cos": 0.9926940763709025
+    },
+    "gpt_neox.layers.4.input_layernorm.bias": {
+     "rel": 0.0419301897630003,
+     "cos": 0.9993070133732423
+    },
+    "gpt_neox.layers.4.input_layernorm.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.4.mlp.dense_4h_to_h.bias": {
+     "rel": 0.03933383409502961,
+     "cos": 0.9993786939146154
+    },
+    "gpt_neox.layers.4.mlp.dense_4h_to_h.weight": {
+     "rel": 0.09268206338060798,
+     "cos": 0.9961365850482159
+    },
+    "gpt_neox.layers.4.mlp.dense_h_to_4h.bias": {
+     "rel": 0.047866637275685776,
+     "cos": 0.9990117091647308
+    },
+    "gpt_neox.layers.4.mlp.dense_h_to_4h.weight": {
+     "rel": 0.11073614293451998,
+     "cos": 0.9943515365365958
+    },
+    "gpt_neox.layers.4.post_attention_layernorm.bias": {
+     "rel": 0.04046215424829834,
+     "cos": 0.9993167952263452
+    },
+    "gpt_neox.layers.4.post_attention_layernorm.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.5.attention.dense.bias": {
+     "rel": 0.04148190328441206,
+     "cos": 0.9993149623458357
+    },
+    "gpt_neox.layers.5.attention.dense.weight": {
+     "rel": 0.08894838036544674,
+     "cos": 0.996474682168529
+    },
+    "gpt_neox.layers.5.attention.query_key_value.bias": {
+     "rel": 0.07378012596999009,
+     "cos": 0.9975160558204054
+    },
+    "gpt_neox.layers.5.attention.query_key_value.weight": {
+     "rel": 0.12587952065026345,
+     "cos": 0.9925506364847854
+    },
+    "gpt_neox.layers.5.input_layernorm.bias": {
+     "rel": 0.03751246634356362,
+     "cos": 0.9994700864399206
+    },
+    "gpt_neox.layers.5.input_layernorm.weight": {
+     "rel": null,
+     "cos": null
+    },
+    "gpt_neox.layers.5.mlp.dense_4h_to_h.bias": {
+     "rel": 0.04148190328441206,
+     "cos": 0.9993149623458357
+    },
+    "gpt_neox.layers.5.mlp.dense_4h_to_h.weight": {
+     "rel": 0.09316005531436715,
+     "cos": 0.9960946238835467
+    },
+    "gpt_neox.layers.5.mlp.dense_h_to_4h.bias": {
+     "rel": 0.050313788298840714,
+     "cos": 0.9989078281955132
+    },
+    "gpt_neox.layers.5.mlp.dense_h_to_4h.weight": {
+     "rel": 0.11102686215359654,
+     "cos": 0.9943207000593521
+    },
+    "gpt_neox.layers.5.post_attention_layernorm.bias": {
+     "rel": 0.03873600179562462,
+     "cos": 0.999428514224251
+    },
+    "gpt_neox.layers.5.post_attention_layernorm.weight": {
+     "rel": null,
+     "cos": null
+    }
+   }
+  },
+  "32": {
+   "loss_replica": 9.852420806884766,
+   "loss_released": 9.854337692260742,
+   "loss_diff": -0.0019181929528713226,
+   "loss_diff_ci": [
+    -0.0022981336805969477,
+    -0.0015971558168530464
+   ],
+   "param_rel": 0.22141915132567686,
+   "update_cos": 0.9755620402524521,
+   "update_norm_replica": 1.8600063984227875,
+   "update_norm_released": 1.8546154338292078,
+   "per_tensor": {
+    "embed_out.weight": {
+     "rel": 0.1415168117599972,
+     "cos": 0.9900273154182225
+    },
+    "gpt_neox.embed_in.weight": {
+     "rel": 0.47383182521136497,
+     "cos": 0.8881360245197005
+    },
+    "gpt_neox.final_layer_norm.bias": {
+     "rel": 0.022457925633541913,
+     "cos": 0.9997532991560054
+    },
+    "gpt_neox.final_layer_norm.weight": {
+     "rel": 0.1873171623163388,
+     "cos": 0.9829047232134223
+    },
+    "gpt_neox.layers.0.attention.dense.bias": {
+     "rel": 0.024479387047275376,
+     "cos": 0.9997026713937552
+    },
+    "gpt_neox.layers.0.attention.dense.weight": {
+     "rel": 0.09740681231266347,
+     "cos": 0.9952825897029273
+    },
+    "gpt_neox.layers.0.attention.query_key_value.bias": {
+     "rel": 0.06689393727272108,
+     "cos": 0.9977794428586337
+    },
+    "gpt_neox.layers.0.attention.query_key_value.weight": {
+     "rel": 0.1223396626229736,
+     "cos": 0.992564473797984
+    },
+    "gpt_neox.layers.0.input_layernorm.bias": {
+     "rel": 0.0280042241311146,
+     "cos": 0.9996140757823736
+    },
+    "gpt_neox.layers.0.input_layernorm.weight": {
+     "rel": 0.2943028597012718,
+     "cos": 0.9577074351683607
+    },
+    "gpt_neox.layers.0.mlp.dense_4h_to_h.bias": {
+     "rel": 0.024479387047275376,
+     "cos": 0.9997026713937552
+    },
+    "gpt_neox.layers.0.mlp.dense_4h_to_h.weight": {
+     "rel": 0.04659157319471359,
+     "cos": 0.9989180746177717
+    },
+    "gpt_neox.layers.0.mlp.dense_h_to_4h.bias": {
+     "rel": 0.026992098303308162,
+     "cos": 0.9996375275874867
+    },
+    "gpt_neox.layers.0.mlp.dense_h_to_4h.weight": {
+     "rel": 0.08190537096734024,
+     "cos": 0.9966466171502608
+    },
+    "gpt_neox.layers.0.post_attention_layernorm.bias": {
+     "rel": 0.023776327386103357,
+     "cos": 0.9997209562122149
+    },
+    "gpt_neox.layers.0.post_attention_layernorm.weight": {
+     "rel": 0.21608472181968594,
+     "cos": 0.9766536964980544
+    },
+    "gpt_neox.layers.1.attention.dense.bias": {
+     "rel": 0.023024145149827875,
+     "cos": 0.9997358011207013
+    },
+    "gpt_neox.layers.1.attention.dense.weight": {
+     "rel": 0.05339697636668968,
+     "cos": 0.9985792675747828
+    },
+    "gpt_neox.layers.1.attention.query_key_value.bias": {
+     "rel": 0.05912140433188559,
+     "cos": 0.9982537179804979
+    },
+    "gpt_neox.layers.1.attention.query_key_value.weight": {
+     "rel": 0.09132595971947449,
+     "cos": 0.9958389390716595
+    },
+    "gpt_neox.layers.1.input_layernorm.bias": {
+     "rel": 0.022640690759224744,
+     "cos": 0.9997475903691296
+    },
+    "gpt_neox.layers.1.input_layernorm.weight": {
+     "rel": 0.21821789023599236,
+     "cos": 0.9760877279974647
+    },
+    "gpt_neox.layers.1.mlp.dense_4h_to_h.bias": {
+     "rel": 0.023024145149827875,
+     "cos": 0.9997358011207013
+    },
+    "gpt_neox.layers.1.mlp.dense_4h_to_h.weight": {
+     "rel": 0.053761325242204006,
+     "cos": 0.9985574632408045
+    },
+    "gpt_neox.layers.1.mlp.dense_h_to_4h.bias": {
+     "rel": 0.025833044947659922,
+     "cos": 0.9996669180586829
+    },
+    "gpt_neox.layers.1.mlp.dense_h_to_4h.weight": {
+     "rel": 0.06622674756809294,
+     "cos": 0.9978099696802507
+    },
+    "gpt_neox.layers.1.post_attention_layernorm.bias": {
+     "rel": 0.029679336443218803,
+     "cos": 0.9995600445962973
+    },
+    "gpt_neox.layers.1.post_attention_layernorm.weight": {
+     "rel": 0.15772007446912795,
+     "cos": 0.9876814182432663
+    },
+    "gpt_neox.layers.2.attention.dense.bias": {
+     "rel": 0.02314522692645666,
+     "cos": 0.9997348029779252
+    },
+    "gpt_neox.layers.2.attention.dense.weight": {
+     "rel": 0.05342193568309641,
+     "cos": 0.9985791208468938
+    },
+    "gpt_neox.layers.2.attention.query_key_value.bias": {
+     "rel": 0.06730448378707872,
+     "cos": 0.9977436821747957
+    },
+    "gpt_neox.layers.2.attention.query_key_value.weight": {
+     "rel": 0.08760681771857828,
+     "cos": 0.9961759435942668
+    },
+    "gpt_neox.layers.2.input_layernorm.bias": {
+     "rel": 0.02338607025598444,
+     "cos": 0.9997292036580201
+    },
+    "gpt_neox.layers.2.input_layernorm.weight": {
+     "rel": 0.2614881801842454,
+     "cos": 0.9658119658119658
+    },
+    "gpt_neox.layers.2.mlp.dense_4h_to_h.bias": {
+     "rel": 0.02314522692645666,
+     "cos": 0.9997348029779252
+    },
+    "gpt_neox.layers.2.mlp.dense_4h_to_h.weight": {
+     "rel": 0.052734807368437324,
+     "cos": 0.9986130394824331
+    },
+    "gpt_neox.layers.2.mlp.dense_h_to_4h.bias": {
+     "rel": 0.028887744039647667,
+     "cos": 0.9995832231831122
+    },
+    "gpt_neox.layers.2.mlp.dense_h_to_4h.weight": {
+     "rel": 0.06095777595079922,
+     "cos": 0.9981449717602625
+    },
+    "gpt_neox.layers.2.post_attention_layernorm.bias": {
+     "rel": 0.02904555038565194,
+     "cos": 0.9995781042277982
+    },
+    "gpt_neox.layers.2.post_attention_layernorm.weight": {
+     "rel": 0.19549056373532236,
+     "cos": 0.9808917197452229
+    },
+    "gpt_neox.layers.3.attention.dense.bias": {
+     "rel": 0.02486609203789268,
+     "cos": 0.9996911989206465
+    },
+    "gpt_neox.layers.3.attention.dense.weight": {
+     "rel": 0.04863835527337947,
+     "cos": 0.9988198051008881
+    },
+    "gpt_neox.layers.3.attention.query_key_value.bias": {
+     "rel": 0.061923799751658674,
+     "cos": 0.9980987542940906
+    },
+    "gpt_neox.layers.3.attention.query_key_value.weight": {
+     "rel": 0.07958147536643582,
+     "cos": 0.9968464916677939
+    },
+    "gpt_neox.layers.3.input_layernorm.bias": {
+     "rel": 0.021834225298379795,
+     "cos": 0.9997624500783381
+    },
+    "gpt_neox.layers.3.input_layernorm.weight": {
+     "rel": 0.18359701840863138,
+     "cos": 0.98325556729252
+    },
+    "gpt_neox.layers.3.mlp.dense_4h_to_h.bias": {
+     "rel": 0.02486609203789268,
+     "cos": 0.9996911989206465
+    },
+    "gpt_neox.layers.3.mlp.dense_4h_to_h.weight": {
+     "rel": 0.05042817472842906,
+     "cos": 0.9987307754947287
+    },
+    "gpt_neox.layers.3.mlp.dense_h_to_4h.bias": {
+     "rel": 0.027544150169777952,
+     "cos": 0.9996217812209434
+    },
+    "gpt_neox.layers.3.mlp.dense_h_to_4h.weight": {
+     "rel": 0.05578159363461507,
+     "cos": 0.9984480873541323
+    },
+    "gpt_neox.layers.3.post_attention_layernorm.bias": {
+     "rel": 0.026106721222945165,
+     "cos": 0.9996712276207955
+    },
+    "gpt_neox.layers.3.post_attention_layernorm.weight": {
+     "rel": 0.2317137785453969,
+     "cos": 0.9731543624161074
+    },
+    "gpt_neox.layers.4.attention.dense.bias": {
+     "rel": 0.023471259909466906,
+     "cos": 0.9997283203339679
+    },
+    "gpt_neox.layers.4.attention.dense.weight": {
+     "rel": 0.04662796438428002,
+     "cos": 0.9989195447488939
+    },
+    "gpt_neox.layers.4.attention.query_key_value.bias": {
+     "rel": 0.0552591767303876,
+     "cos": 0.9984734150239584
+    },
+    "gpt_neox.layers.4.attention.query_key_value.weight": {
+     "rel": 0.07344726234601226,
+     "cos": 0.9973077937999935
+    },
+    "gpt_neox.layers.4.input_layernorm.bias": {
+     "rel": 0.019548165977007016,
+     "cos": 0.9998114875111295
+    },
+    "gpt_neox.layers.4.input_layernorm.weight": {
+     "rel": 0.1786474002526241,
+     "cos": 0.9839712885459013
+    },
+    "gpt_neox.layers.4.mlp.dense_4h_to_h.bias": {
+     "rel": 0.023471259909466906,
+     "cos": 0.9997283203339679
+    },
+    "gpt_neox.layers.4.mlp.dense_4h_to_h.weight": {
+     "rel": 0.04758323521138718,
+     "cos": 0.9988714998252765
+    },
+    "gpt_neox.layers.4.mlp.dense_h_to_4h.bias": {
+     "rel": 0.026694091108479315,
+     "cos": 0.9996458225426011
+    },
+    "gpt_neox.layers.4.mlp.dense_h_to_4h.weight": {
+     "rel": 0.05607648532913221,
+     "cos": 0.998432511579098
+    },
+    "gpt_neox.layers.4.post_attention_layernorm.bias": {
+     "rel": 0.023337639285493907,
+     "cos": 0.9997301116730225
+    },
+    "gpt_neox.layers.4.post_attention_layernorm.weight": {
+     "rel": 0.14852213144650114,
+     "cos": 0.9889090840267311
+    },
+    "gpt_neox.layers.5.attention.dense.bias": {
+     "rel": 0.019343369503357508,
+     "cos": 0.9998150375500976
+    },
+    "gpt_neox.layers.5.attention.dense.weight": {
+     "rel": 0.04349914878134976,
+     "cos": 0.9990585126938137
+    },
+    "gpt_neox.layers.5.attention.query_key_value.bias": {
+     "rel": 0.04930680668370221,
+     "cos": 0.9987889990643982
+    },
+    "gpt_neox.layers.5.attention.query_key_value.weight": {
+     "rel": 0.0724355615128057,
+     "cos": 0.9973824438899875
+    },
+    "gpt_neox.layers.5.input_layernorm.bias": {
+     "rel": 0.023678674780841208,
+     "cos": 0.9997213830987225
+    },
+    "gpt_neox.layers.5.input_layernorm.weight": {
+     "rel": 0.22032632461961588,
+     "cos": 0.9761771256006194
+    },
+    "gpt_neox.layers.5.mlp.dense_4h_to_h.bias": {
+     "rel": 0.019343369503357508,
+     "cos": 0.9998150375500976
+    },
+    "gpt_neox.layers.5.mlp.dense_4h_to_h.weight": {
+     "rel": 0.047311078284335374,
+     "cos": 0.9988846184972089
+    },
+    "gpt_neox.layers.5.mlp.dense_h_to_4h.bias": {
+     "rel": 0.028468053388841813,
+     "cos": 0.999596878163895
+    },
+    "gpt_neox.layers.5.mlp.dense_h_to_4h.weight": {
+     "rel": 0.05611487073829261,
+     "cos": 0.9984313387906594
+    },
+    "gpt_neox.layers.5.post_attention_layernorm.bias": {
+     "rel": 0.02214485031574681,
+     "cos": 0.999757637542022
+    },
+    "gpt_neox.layers.5.post_attention_layernorm.weight": {
+     "rel": 0.128564869306645,
+     "cos": 0.9917355371900827
+    }
+   }
+  },
+  "64": {
+   "loss_replica": 9.027841567993164,
+   "loss_released": 9.026927947998047,
+   "loss_diff": 0.0009144460782408714,
+   "loss_diff_ci": [
+    -0.0005450791795738041,
+    0.002072469098493457
+   ],
+   "param_rel": 0.16948935737441354,
+   "update_cos": 0.985626915034776,
+   "update_norm_replica": 6.865845870672399,
+   "update_norm_released": 6.870629021295798,
+   "per_tensor": {
+    "embed_out.weight": {
+     "rel": 0.09101292557158126,
+     "cos": 0.9958554952356247
+    },
+    "gpt_neox.embed_in.weight": {
+     "rel": 0.36964176062195403,
+     "cos": 0.931673831635701
+    },
+    "gpt_neox.final_layer_norm.bias": {
+     "rel": 0.0158201118453025,
+     "cos": 0.9998748779362331
+    },
+    "gpt_neox.final_layer_norm.weight": {
+     "rel": 0.07522713055654172,
+     "cos": 0.9971757872566416
+    },
+    "gpt_neox.layers.0.attention.dense.bias": {
+     "rel": 0.03666186223730553,
+     "cos": 0.9993279545235997
+    },
+    "gpt_neox.layers.0.attention.dense.weight": {
+     "rel": 0.10217678901295067,
+     "cos": 0.994783957394682
+    },
+    "gpt_neox.layers.0.attention.query_key_value.bias": {
+     "rel": 0.07923925859299362,
+     "cos": 0.996872076664893
+    },
+    "gpt_neox.layers.0.attention.query_key_value.weight": {
+     "rel": 0.11936339249085287,
+     "cos": 0.992862946368696
+    },
+    "gpt_neox.layers.0.input_layernorm.bias": {
+     "rel": 0.04379761642804199,
+     "cos": 0.9990406163766369
+    },
+    "gpt_neox.layers.0.input_layernorm.weight": {
+     "rel": 0.2565414748854077,
+     "cos": 0.9673220032227163
+    },
+    "gpt_neox.layers.0.mlp.dense_4h_to_h.bias": {
+     "rel": 0.03666186223730553,
+     "cos": 0.9993279545235997
+    },
+    "gpt_neox.layers.0.mlp.dense_4h_to_h.weight": {
+     "rel": 0.05959387642748877,
+     "cos": 0.9982227935365334
+    },
+    "gpt_neox.layers.0.mlp.dense_h_to_4h.bias": {
+     "rel": 0.04197311394768805,
+     "cos": 0.9991187413535787
+    },
+    "gpt_neox.layers.0.mlp.dense_h_to_4h.weight": {
+     "rel": 0.0725200041279624,
+     "cos": 0.9973670501295754
+    },
+    "gpt_neox.layers.0.post_attention_layernorm.bias": {
+     "rel": 0.04125267481391425,
+     "cos": 0.9991544565008759
+    },
+    "gpt_neox.layers.0.post_attention_layernorm.weight": {
+     "rel": 0.1342139388030058,
+     "cos": 0.9909786695247909
+    },
+    "gpt_neox.layers.1.attention.dense.bias": {
+     "rel": 0.03306903920740961,
+     "cos": 0.9994538768510532
+    },
+    "gpt_neox.layers.1.attention.dense.weight": {
+     "rel": 0.07844882975097489,
+     "cos": 0.9969267085744361
+    },
+    "gpt_neox.layers.1.attention.query_key_value.bias": {
+     "rel": 0.07433066007651348,
+     "cos": 0.9972337367417096
+    },
+    "gpt_neox.layers.1.attention.query_key_value.weight": {
+     "rel": 0.09954052044697936,
+     "cos": 0.9950408148968963
+    },
+    "gpt_neox.layers.1.input_layernorm.bias": {
+     "rel": 0.03367008807408172,
+     "cos": 0.999433507790372
+    },
+    "gpt_neox.layers.1.input_layernorm.weight": {
+     "rel": 0.3029391884499828,
+     "cos": 0.9544213921686342
+    },
+    "gpt_neox.layers.1.mlp.dense_4h_to_h.bias": {
+     "rel": 0.03306903920740961,
+     "cos": 0.9994538768510532
+    },
+    "gpt_neox.layers.1.mlp.dense_4h_to_h.weight": {
+     "rel": 0.06174216233979945,
+     "cos": 0.9980926155122308
+    },
+    "gpt_neox.layers.1.mlp.dense_h_to_4h.bias": {
+     "rel": 0.04362125977540122,
+     "cos": 0.9990488722871121
+    },
+    "gpt_neox.layers.1.mlp.dense_h_to_4h.weight": {
+     "rel": 0.06692911501522401,
+     "cos": 0.9977578867981743
+    },
+    "gpt_neox.layers.1.post_attention_layernorm.bias": {
+     "rel": 0.03949625668815397,
+     "cos": 0.999221762773133
+    },
+    "gpt_neox.layers.1.post_attention_layernorm.weight": {
+     "rel": 0.16920359585634032,
+     "cos": 0.9857706361271346
+    },
+    "gpt_neox.layers.2.attention.dense.bias": {
+     "rel": 0.031455820013944376,
+     "cos": 0.9995063464590649
+    },
+    "gpt_neox.layers.2.attention.dense.weight": {
+     "rel": 0.07310350532803227,
+     "cos": 0.9973323154281669
+    },
+    "gpt_neox.layers.2.attention.query_key_value.bias": {
+     "rel": 0.08876469977049235,
+     "cos": 0.9960654737941986
+    },
+    "gpt_neox.layers.2.attention.query_key_value.weight": {
+     "rel": 0.09748106076512039,
+     "cos": 0.9952600936268262
+    },
+    "gpt_neox.layers.2.input_layernorm.bias": {
+     "rel": 0.029660817635093203,
+     "cos": 0.9995653918974717
+    },
+    "gpt_neox.layers.2.input_layernorm.weight": {
+     "rel": 0.28559773898876994,
+     "cos": 0.9590886078799583
+    },
+    "gpt_neox.layers.2.mlp.dense_4h_to_h.bias": {
+     "rel": 0.031455820013944376,
+     "cos": 0.9995063464590649
+    },
+    "gpt_neox.layers.2.mlp.dense_4h_to_h.weight": {
+     "rel": 0.05819666238717824,
+     "cos": 0.998305351370983
+    },
+    "gpt_neox.layers.2.mlp.dense_h_to_4h.bias": {
+     "rel": 0.04280101062818614,
+     "cos": 0.9990867434547943
+    },
+    "gpt_neox.layers.2.mlp.dense_h_to_4h.weight": {
+     "rel": 0.061603580260322734,
+     "cos": 0.9981007009577695
+    },
+    "gpt_neox.layers.2.post_attention_layernorm.bias": {
+     "rel": 0.041637571925215715,
+     "cos": 0.999139732140181
+    },
+    "gpt_neox.layers.2.post_attention_layernorm.weight": {
+     "rel": 0.22917934459205003,
+     "cos": 0.9735835398597427
+    },
+    "gpt_neox.layers.3.attention.dense.bias": {
+     "rel": 0.026757041541487083,
+     "cos": 0.999642010140974
+    },
+    "gpt_neox.layers.3.attention.dense.weight": {
+     "rel": 0.06246777588452983,
+     "cos": 0.9980490863218353
+    },
+    "gpt_neox.layers.3.attention.query_key_value.bias": {
+     "rel": 0.07137937792070659,
+     "cos": 0.99744964753975
+    },
+    "gpt_neox.layers.3.attention.query_key_value.weight": {
+     "rel": 0.0850268524797606,
+     "cos": 0.9963814677001304
+    },
+    "gpt_neox.layers.3.input_layernorm.bias": {
+     "rel": 0.025590880671088924,
+     "cos": 0.9996728798137556
+    },
+    "gpt_neox.layers.3.input_layernorm.weight": {
+     "rel": 0.2410854737705888,
+     "cos": 0.9711540439519605
+    },
+    "gpt_neox.layers.3.mlp.dense_4h_to_h.bias": {
+     "rel": 0.026757041541487083,
+     "cos": 0.999642010140974
+    },
+    "gpt_neox.layers.3.mlp.dense_4h_to_h.weight": {
+     "rel": 0.054672589097933315,
+     "cos": 0.9985045530482755
+    },
+    "gpt_neox.layers.3.mlp.dense_h_to_4h.bias": {
+     "rel": 0.03928573453104741,
+     "cos": 0.9992281233033321
+    },
+    "gpt_neox.layers.3.mlp.dense_h_to_4h.weight": {
+     "rel": 0.056883341428942455,
+     "cos": 0.9983812238935663
+    },
+    "gpt_neox.layers.3.post_attention_layernorm.bias": {
+     "rel": 0.03337565216444479,
+     "cos": 0.9994433313443652
+    },
+    "gpt_neox.layers.3.post_attention_layernorm.weight": {
+     "rel": 0.19116707482811698,
+     "cos": 0.9818561875698006
+    },
+    "gpt_neox.layers.4.attention.dense.bias": {
+     "rel": 0.024687492073182115,
+     "cos": 0.9996952192966658
+    },
+    "gpt_neox.layers.4.attention.dense.weight": {
+     "rel": 0.05635270031233488,
+     "cos": 0.9984142710331577
+    },
+    "gpt_neox.layers.4.attention.query_key_value.bias": {
+     "rel": 0.07054616549742172,
+     "cos": 0.9975101988943338
+    },
+    "gpt_neox.layers.4.attention.query_key_value.weight": {
+     "rel": 0.0802644170224596,
+     "cos": 0.9967760479330396
+    },
+    "gpt_neox.layers.4.input_layernorm.bias": {
+     "rel": 0.022351233969613356,
+     "cos": 0.9997506181667523
+    },
+    "gpt_neox.layers.4.input_layernorm.weight": {
+     "rel": 0.2377286555250982,
+     "cos": 0.971658362754157
+    },
+    "gpt_neox.layers.4.mlp.dense_4h_to_h.bias": {
+     "rel": 0.024687492073182115,
+     "cos": 0.9996952192966658
+    },
+    "gpt_neox.layers.4.mlp.dense_4h_to_h.weight": {
+     "rel": 0.050988593831046994,
+     "cos": 0.9986997563319081
+    },
+    "gpt_neox.layers.4.mlp.dense_h_to_4h.bias": {
+     "rel": 0.03366607356884038,
+     "cos": 0.9994334032408339
+    },
+    "gpt_neox.layers.4.mlp.dense_h_to_4h.weight": {
+     "rel": 0.05488622636837505,
+     "cos": 0.9984930771048719
+    },
+    "gpt_neox.layers.4.post_attention_layernorm.bias": {
+     "rel": 0.028796230645626857,
+     "cos": 0.9995853804927393
+    },
+    "gpt_neox.layers.4.post_attention_layernorm.weight": {
+     "rel": 0.19375010511618798,
+     "cos": 0.9814764139590106
+    },
+    "gpt_neox.layers.5.attention.dense.bias": {
+     "rel": 0.023975860431437613,
+     "cos": 0.99971260114165
+    },
+    "gpt_neox.layers.5.attention.dense.weight": {
+     "rel": 0.05198485499118104,
+     "cos": 0.9986488579507059
+    },
+    "gpt_neox.layers.5.attention.query_key_value.bias": {
+     "rel": 0.06982072480326093,
+     "cos": 0.9975595670086181
+    },
+    "gpt_neox.layers.5.attention.query_key_value.weight": {
+     "rel": 0.07879840555445751,
+     "cos": 0.9968908116336792
+    },
+    "gpt_neox.layers.5.input_layernorm.bias": {
+     "rel": 0.024226272390596628,
+     "cos": 0.9997077676125784
+    },
+    "gpt_neox.layers.5.input_layernorm.weight": {
+     "rel": 0.1592122559943443,
+     "cos": 0.9874251199746937
+    },
+    "gpt_neox.layers.5.mlp.dense_4h_to_h.bias": {
+     "rel": 0.023975860431437613,
+     "cos": 0.99971260114165
+    },
+    "gpt_neox.layers.5.mlp.dense_4h_to_h.weight": {
+     "rel": 0.04961925849396666,
+     "cos": 0.9987685548754107
+    },
+    "gpt_neox.layers.5.mlp.dense_h_to_4h.bias": {
+     "rel": 0.032967797115886904,
+     "cos": 0.999456430118602
+    },
+    "gpt_neox.layers.5.mlp.dense_h_to_4h.weight": {
+     "rel": 0.05353340199635442,
+     "cos": 0.9985672119483225
+    },
+    "gpt_neox.layers.5.post_attention_layernorm.bias": {
+     "rel": 0.028549303060904356,
+     "cos": 0.9995928371850324
+    },
+    "gpt_neox.layers.5.post_attention_layernorm.weight": {
+     "rel": 0.17299641781815997,
+     "cos": 0.9849493617883845
+    }
+   }
+  }
+ }
+}

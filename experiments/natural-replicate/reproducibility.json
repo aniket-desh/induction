@@ -1,0 +1,210 @@
+{
+ "tol": 0.0001,
+ "ok": true,
+ "results": {
+  "0": {
+   "L512/eigs": {
+    "max_rel": 1.1837324385894408e-07
+   },
+   "L512/entropy": {
+    "max_rel": 9.86633448811304e-07
+   },
+   "L512/first_entropy": {
+    "max_rel": 8.969394989193673e-07
+   },
+   "L512/first_logprob": {
+    "max_rel": 2.7721862396298575e-07
+   },
+   "L512/first_rank": {
+    "frac_differ": 0.01669449081803005
+   },
+   "L512/logprob": {
+    "max_rel": 2.7782435194344387e-07
+   },
+   "L512/rank": {
+    "frac_differ": 0.013347983559190982
+   },
+   "L512/stats": {
+    "max_rel": 7.636079821582611e-08,
+    "max_rel_ln_final": 7.636079821582611e-08
+   },
+   "L512/stats_firstocc": {
+    "max_rel": 7.66157419176651e-08,
+    "max_rel_ln_final": 7.66157419176651e-08
+   },
+   "L512/stats_samedoc": {
+    "max_rel": 7.562025559974382e-08,
+    "max_rel_ln_final": 7.562025559974382e-08
+   },
+   "L96/eigs": {
+    "max_rel": 1.135431550281905e-07
+   },
+   "L96/entropy": {
+    "max_rel": 9.866044232884565e-07
+   },
+   "L96/first_entropy": {
+    "max_rel": 9.866044232884565e-07
+   },
+   "L96/first_logprob": {
+    "max_rel": 2.807062456858959e-07
+   },
+   "L96/first_rank": {
+    "frac_differ": 0.014214292716400352
+   },
+   "L96/logprob": {
+    "max_rel": 2.7641503247220145e-07
+   },
+   "L96/rank": {
+    "frac_differ": 0.01385498046875
+   },
+   "L96/stats": {
+    "max_rel": 5.880566587320304e-08,
+    "max_rel_ln_final": 5.880566587320304e-08
+   },
+   "L96/stats_firstocc": {
+    "max_rel": 5.88828802733507e-08,
+    "max_rel_ln_final": 5.88828802733507e-08
+   },
+   "L96/stats_samedoc": {
+    "max_rel": 5.8744363337232986e-08,
+    "max_rel_ln_final": 5.8744363337232986e-08
+   }
+  },
+  "1000": {
+   "L512/eigs": {
+    "max_rel": 1.3379174846080956e-07
+   },
+   "L512/entropy": {
+    "max_rel": 3.388459281585874e-06
+   },
+   "L512/first_entropy": {
+    "max_rel": 2.4349821171349927e-06
+   },
+   "L512/first_logprob": {
+    "max_rel": 1.0045728154559556e-06
+   },
+   "L512/first_rank": {
+    "frac_differ": 0.0002782415136338342
+   },
+   "L512/logprob": {
+    "max_rel": 1.592056094959323e-06
+   },
+   "L512/rank": {
+    "frac_differ": 0.0003255605746144142
+   },
+   "L512/stats": {
+    "max_rel": 5.358931654667731e-08,
+    "max_rel_ln_final": 1.0491233750529705e-08
+   },
+   "L512/stats_firstocc": {
+    "max_rel": 6.126863066495145e-08,
+    "max_rel_ln_final": 1.2306720813496856e-08
+   },
+   "L512/stats_samedoc": {
+    "max_rel": 5.201121306934761e-08,
+    "max_rel_ln_final": 1.0721269707094836e-08
+   },
+   "L96/eigs": {
+    "max_rel": 1.3519437402131947e-07
+   },
+   "L96/entropy": {
+    "max_rel": 4.003650868740393e-06
+   },
+   "L96/first_entropy": {
+    "max_rel": 2.332477015233228e-06
+   },
+   "L96/first_logprob": {
+    "max_rel": 8.798118042817205e-07
+   },
+   "L96/first_rank": {
+    "frac_differ": 0.00019605920988138416
+   },
+   "L96/logprob": {
+    "max_rel": 1.3473014502986835e-06
+   },
+   "L96/rank": {
+    "frac_differ": 0.00016276041666666666
+   },
+   "L96/stats": {
+    "max_rel": 4.575238653738741e-08,
+    "max_rel_ln_final": 1.0445769798373878e-08
+   },
+   "L96/stats_firstocc": {
+    "max_rel": 4.650043661593689e-08,
+    "max_rel_ln_final": 1.0037916013308153e-08
+   },
+   "L96/stats_samedoc": {
+    "max_rel": 4.516914625985681e-08,
+    "max_rel_ln_final": 1.0354321534277254e-08
+   }
+  },
+  "4000": {
+   "L512/eigs": {
+    "max_rel": 1.4296848126393288e-07
+   },
+   "L512/entropy": {
+    "max_rel": 5.88073885132469e-06
+   },
+   "L512/first_entropy": {
+    "max_rel": 5.931338821798857e-06
+   },
+   "L512/first_logprob": {
+    "max_rel": 1.3720533439372267e-06
+   },
+   "L512/first_rank": {
+    "frac_differ": 0.0
+   },
+   "L512/logprob": {
+    "max_rel": 1.6498885036284658e-06
+   },
+   "L512/rank": {
+    "frac_differ": 0.00020347535913400888
+   },
+   "L512/stats": {
+    "max_rel": 9.667803093922002e-08,
+    "max_rel_ln_final": 5.216902174861359e-08
+   },
+   "L512/stats_firstocc": {
+    "max_rel": 9.38368531974311e-08,
+    "max_rel_ln_final": 5.124674725591498e-08
+   },
+   "L512/stats_samedoc": {
+    "max_rel": 9.476669033076642e-08,
+    "max_rel_ln_final": 5.414099986415343e-08
+   },
+   "L96/eigs": {
+    "max_rel": 1.3957619827561982e-07
+   },
+   "L96/entropy": {
+    "max_rel": 4.237470083461211e-06
+   },
+   "L96/first_entropy": {
+    "max_rel": 3.5164015697216606e-06
+   },
+   "L96/first_logprob": {
+    "max_rel": 1.1970621388710747e-06
+   },
+   "L96/first_rank": {
+    "frac_differ": 0.00029408881482207626
+   },
+   "L96/logprob": {
+    "max_rel": 1.7163248483136617e-06
+   },
+   "L96/rank": {
+    "frac_differ": 0.00014241536458333334
+   },
+   "L96/stats": {
+    "max_rel": 9.047248419579058e-08,
+    "max_rel_ln_final": 3.156566574948929e-08
+   },
+   "L96/stats_firstocc": {
+    "max_rel": 8.842041648460654e-08,
+    "max_rel_ln_final": 2.9300174783834188e-08
+   },
+   "L96/stats_samedoc": {
+    "max_rel": 8.930835313019209e-08,
+    "max_rel_ln_final": 3.170421615022765e-08
+   }
+  }
+ }
+}

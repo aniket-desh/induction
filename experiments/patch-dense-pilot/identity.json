@@ -1,0 +1,77 @@
+{
+ "p5/random_decoy-first_q128_d32": {
+  "groups_present": [
+   "HK",
+   "HV",
+   "KEY",
+   "KZS"
+  ],
+  "groups_ok": true,
+  "HV_vs_old": 0.0,
+  "HV_unlisted_all_nan": true,
+  "HV_stride2_vs_full": 0.0,
+  "HV_sel_vs_full": 0.0,
+  "HK_vs_old": 0.0,
+  "HK_unlisted_all_nan": true,
+  "HK_stride2_vs_full": 0.0,
+  "HK_sel_vs_full": 0.0,
+  "KEY_vs_old": 0.0,
+  "KEY_unlisted_all_nan": true,
+  "KEY_stride2_vs_full": 0.0,
+  "KEY_sel_vs_full": 0.0,
+  "KZS_vs_old": 0.0,
+  "KZS_unlisted_all_nan": true,
+  "KZS_stride2_vs_full": 0.0,
+  "KZS_sel_vs_full": 0.0,
+  "m0_vs_old": 0.0,
+  "HQ_sel_vs_old": 0.0,
+  "fam_idx_stride2_ok": true,
+  "fam_idx_sel_ok": true
+ },
+ "p5/natural_decoy-first_q128_d32": {
+  "groups_present": [
+   "HK",
+   "HV",
+   "KEY",
+   "KZS"
+  ],
+  "groups_ok": true,
+  "HV_vs_old": 0.0,
+  "HV_unlisted_all_nan": true,
+  "HV_stride2_vs_full": 0.0,
+  "HV_sel_vs_full": 0.0,
+  "HK_vs_old": 0.0,
+  "HK_unlisted_all_nan": true,
+  "HK_stride2_vs_full": 0.0,
+  "HK_sel_vs_full": 0.0,
+  "KEY_vs_old": 0.0,
+  "KEY_unlisted_all_nan": true,
+  "KEY_stride2_vs_full": 0.0,
+  "KEY_sel_vs_full": 0.0,
+  "KZS_vs_old": 0.0,
+  "KZS_unlisted_all_nan": true,
+  "KZS_stride2_vs_full": 0.0,
+  "KZS_sel_vs_full": 0.0,
+  "m0_vs_old": 0.0,
+  "HQ_sel_vs_old": 0.0,
+  "fam_idx_stride2_ok": true,
+  "fam_idx_sel_ok": true
+ },
+ "p6": {
+  "max_rel_diff": 0.0,
+  "missing_keys": [],
+  "extra_keys": [],
+  "no_patch_keys": true
+ },
+ "rep_p5": {
+  "done": true,
+  "path_recorded": true,
+  "finite": true
+ },
+ "rep_p6": {
+  "done": true,
+  "path_recorded": true,
+  "finite": false
+ },
+ "all_pass": true
+}

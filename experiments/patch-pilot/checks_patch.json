@@ -1,0 +1,1086 @@
+[
+ {
+  "check": "P6 synthetic autocorrelation",
+  "ok": true,
+  "max_abs_err": 0.0056906830610433945,
+  "n": 8192
+ },
+ {
+  "check": "P6 pooling equals joint moments",
+  "ok": true,
+  "max_abs_err": 0.0
+ },
+ {
+  "check": "P6 decoder synthetic signal",
+  "ok": true,
+  "acc": [
+   0.9981651306152344,
+   0.9972476959228516,
+   0.9981651306152344
+  ],
+  "n_unseen": 545
+ },
+ {
+  "check": "P6 decoder synthetic shuffled",
+  "ok": true,
+  "acc": [
+   0.5036697387695312,
+   0.44954127073287964,
+   0.4669724702835083
+  ],
+  "se": 0.021417646843905968
+ },
+ {
+  "check": "P5 self-patch step0 random_decoy-first_q128_d32",
+  "ok": true,
+  "max_abs": 0.0,
+  "scale": 1.5895836353302002
+ },
+ {
+  "check": "P5 src l=0 equals Delta step0 random_decoy-first_q128_d32",
+  "ok": true,
+  "max_abs_err": 0.0
+ },
+ {
+  "check": "P5 query l=L equals Delta step0 random_decoy-first_q128_d32",
+  "ok": true,
+  "max_abs_err": 0.0
+ },
+ {
+  "check": "P5 pre-source patches are 0 step0 random_decoy-first_q128_d32",
+  "ok": true,
+  "max_abs": 0.0
+ },
+ {
+  "check": "P5 key patch at l=0 is 0 step0 random_decoy-first_q128_d32",
+  "ok": true,
+  "max_abs": 0.0
+ },
+ {
+  "check": "P5 all-heads value patch equals measure.edge step0 random_decoy-first_q128_d32",
+  "ok": true,
+  "max_abs_err": 0.0
+ },
+ {
+  "check": "P5 head-sum vs all-heads value patch step0 random_decoy-first_q128_d32 (report)",
+  "ok": true,
+  "sum_heads": [
+   0.0015858335827942938,
+   0.001395482138226119,
+   0.00042420419534513104,
+   0.00021584894178279987,
+   0.0005446827951042602,
+   0.0005912874185014516
+  ],
+  "all_heads": [
+   0.0015885556058492512,
+   0.0013948212532947462,
+   0.0004236548168895145,
+   0.0002163006477834036,
+   0.0005446118011604995,
+   0.0005913972175524881
+  ]
+ },
+ {
+  "check": "P5 per-head patches equal W_O residual patches step0 random_decoy-first_q128_d32 (float32)",
+  "ok": true,
+  "max_abs_err": 3.2186508178710938e-06,
+  "tol": 0.0031791672706604004
+ },
+ {
+  "check": "P5 per-head patches equal W_O residual patches step0 random_decoy-first_q128_d32 (float64)",
+  "ok": true,
+  "max_abs_err": 4.6553783050740094e-10
+ },
+ {
+  "check": "P6 identities step0 random_decoy-first_q128_d32",
+  "ok": true,
+  "c0_err": 0.0,
+  "cross_diag_err": 0.0,
+  "dcross_diag_err": 0.0,
+  "delta_before_source": 0.0
+ },
+ {
+  "check": "P5 self-patch step0 natural_decoy-first_q128_d32",
+  "ok": true,
+  "max_abs": 0.0,
+  "scale": 1.7677583694458008
+ },
+ {
+  "check": "P5 src l=0 equals Delta step0 natural_decoy-first_q128_d32",
+  "ok": true,
+  "max_abs_err": 0.0
+ },
+ {
+  "check": "P5 query l=L equals Delta step0 natural_decoy-first_q128_d32",
+  "ok": true,
+  "max_abs_err": 0.0
+ },
+ {
+  "check": "P5 pre-source patches are 0 step0 natural_decoy-first_q128_d32",
+  "ok": true,
+  "max_abs": 0.0
+ },
+ {
+  "check": "P5 key patch at l=0 is 0 step0 natural_decoy-first_q128_d32",
+  "ok": true,
+  "max_abs": 0.0
+ },
+ {
+  "check": "P5 all-heads value patch equals measure.edge step0 natural_decoy-first_q128_d32",
+  "ok": true,
+  "max_abs_err": 0.0
+ },
+ {
+  "check": "P5 head-sum vs all-heads value patch step0 natural_decoy-first_q128_d32 (report)",
+  "ok": true,
+  "sum_heads": [
+   -0.0003614121039087574,
+   -0.0010516260905812185,
+   0.001038285360361139,
+   -0.0003898619518925746,
+   -0.0001810878748074174,
+   -9.678517623494069e-05
+  ],
+  "all_heads": [
+   -0.0003635662142187357,
+   -0.0010511744767427444,
+   0.0010384749233101804,
+   -0.00039014006809641916,
+   -0.00018084724433720112,
+   -9.681835460166137e-05
+  ]
+ },
+ {
+  "check": "P5 per-head patches equal W_O residual patches step0 natural_decoy-first_q128_d32 (float32)",
+  "ok": true,
+  "max_abs_err": 3.159046173095703e-06,
+  "tol": 0.003535516738891602
+ },
+ {
+  "check": "P6 identities step0 natural_decoy-first_q128_d32",
+  "ok": true,
+  "c0_err": 0.0,
+  "cross_diag_err": 0.0,
+  "dcross_diag_err": 0.0,
+  "delta_before_source": 0.0
+ },
+ {
+  "check": "P5 self-patch step0 random_source-first_q128_d32",
+  "ok": true,
+  "max_abs": 0.0,
+  "scale": 2.5573129653930664
+ },
+ {
+  "check": "P5 src l=0 equals Delta step0 random_source-first_q128_d32",
+  "ok": true,
+  "max_abs_err": 0.0
+ },
+ {
+  "check": "P5 query l=L equals Delta step0 random_source-first_q128_d32",
+  "ok": true,
+  "max_abs_err": 0.0
+ },
+ {
+  "check": "P5 pre-source patches are 0 step0 random_source-first_q128_d32",
+  "ok": true,
+  "max_abs": 0.0
+ },
+ {
+  "check": "P5 key patch at l=0 is 0 step0 random_source-first_q128_d32",
+  "ok": true,
+  "max_abs": 0.0
+ },
+ {
+  "check": "P5 all-heads value patch equals measure.edge step0 random_source-first_q128_d32",
+  "ok": true,
+  "max_abs_err": 0.0
+ },
+ {
+  "check": "P5 head-sum vs all-heads value patch step0 random_source-first_q128_d32 (report)",
+  "ok": true,
+  "sum_heads": [
+   0.002513951602547119,
+   -0.0006746401001388828,
+   -0.0006867678409131864,
+   7.179280510172248e-05,
+   0.0008843263106731077,
+   0.00020341474252442518
+  ],
+  "all_heads": [
+   0.0025107175655042133,
+   -0.0006745574452603856,
+   -0.0006871640022533635,
+   7.151490232596795e-05,
+   0.0008841479624000689,
+   0.00020320061594247818
+  ]
+ },
+ {
+  "check": "P5 per-head patches equal W_O residual patches step0 random_source-first_q128_d32 (float32)",
+  "ok": true,
+  "max_abs_err": 2.9206275939941406e-06,
+  "tol": 0.005114625930786133
+ },
+ {
+  "check": "P6 identities step0 random_source-first_q128_d32",
+  "ok": true,
+  "c0_err": 0.0,
+  "cross_diag_err": 0.0,
+  "dcross_diag_err": 0.0,
+  "delta_before_source": 0.0
+ },
+ {
+  "check": "P5 self-patch step0 natural_source-first_q128_d32",
+  "ok": true,
+  "max_abs": 0.0,
+  "scale": 2.25624942779541
+ },
+ {
+  "check": "P5 src l=0 equals Delta step0 natural_source-first_q128_d32",
+  "ok": true,
+  "max_abs_err": 0.0
+ },
+ {
+  "check": "P5 query l=L equals Delta step0 natural_source-first_q128_d32",
+  "ok": true,
+  "max_abs_err": 0.0
+ },
+ {
+  "check": "P5 pre-source patches are 0 step0 natural_source-first_q128_d32",
+  "ok": true,
+  "max_abs": 0.0
+ },
+ {
+  "check": "P5 key patch at l=0 is 0 step0 natural_source-first_q128_d32",
+  "ok": true,
+  "max_abs": 0.0
+ },
+ {
+  "check": "P5 all-heads value patch equals measure.edge step0 natural_source-first_q128_d32",
+  "ok": true,
+  "max_abs_err": 0.0
+ },
+ {
+  "check": "P5 head-sum vs all-heads value patch step0 natural_source-first_q128_d32 (report)",
+  "ok": true,
+  "sum_heads": [
+   -0.0004893272028615078,
+   0.0016912635571012895,
+   3.851011085013548e-05,
+   -0.0002509381156414747,
+   0.0003482658260812362,
+   -0.00013765498685340086
+  ],
+  "all_heads": [
+   -0.00048729699725906056,
+   0.001691018541653951,
+   3.8749383141597114e-05,
+   -0.00025107696031530696,
+   0.000347980298101902,
+   -0.0001374481556316217
+  ]
+ },
+ {
+  "check": "P5 per-head patches equal W_O residual patches step0 natural_source-first_q128_d32 (float32)",
+  "ok": true,
+  "max_abs_err": 3.337860107421875e-06,
+  "tol": 0.004512498855590821
+ },
+ {
+  "check": "P6 identities step0 natural_source-first_q128_d32",
+  "ok": true,
+  "c0_err": 0.0,
+  "cross_diag_err": 0.0,
+  "dcross_diag_err": 0.0,
+  "delta_before_source": 0.0
+ },
+ {
+  "check": "P6 decoder label-shuffled step0 WU",
+  "ok": true,
+  "max_dev": 0.00362318754196167,
+  "se": 0.019034674690672024,
+  "n_unseen": 690
+ },
+ {
+  "check": "P6 decoder accuracy step0 WU (report: cond x site)",
+  "ok": true,
+  "acc": [
+   [
+    0.5,
+    0.49900001287460327,
+    0.5009999871253967,
+    0.49900001287460327,
+    0.49900001287460327,
+    0.49900001287460327,
+    0.5,
+    0.49900001287460327
+   ],
+   [
+    0.5,
+    0.49900001287460327,
+    0.49900001287460327,
+    0.49900001287460327,
+    0.5019999742507935,
+    0.5009999871253967,
+    0.5019999742507935,
+    0.4959999918937683
+   ],
+   [
+    0.5,
+    0.5019999742507935,
+    0.5,
+    0.49900001287460327,
+    0.4970000088214874,
+    0.5,
+    0.5,
+    0.49900001287460327
+   ]
+  ]
+ },
+ {
+  "check": "P6 decoder label-shuffled step0 WE",
+  "ok": true,
+  "max_dev": 0.002173900604248047,
+  "se": 0.019034674690672024,
+  "n_unseen": 690
+ },
+ {
+  "check": "P6 decoder accuracy step0 WE (report: cond x site)",
+  "ok": true,
+  "acc": [
+   [
+    0.5,
+    0.5180000066757202,
+    0.5090000033378601,
+    0.5120000243186951,
+    0.5180000066757202,
+    0.5099999904632568,
+    0.5189999938011169,
+    0.5170000195503235
+   ],
+   [
+    0.5,
+    0.5199999809265137,
+    0.5230000019073486,
+    0.5080000162124634,
+    0.5199999809265137,
+    0.5170000195503235,
+    0.515999972820282,
+    0.5180000066757202
+   ],
+   [
+    0.5,
+    0.5220000147819519,
+    0.5249999761581421,
+    0.5090000033378601,
+    0.5220000147819519,
+    0.5070000290870667,
+    0.5210000276565552,
+    0.5139999985694885
+   ]
+  ]
+ },
+ {
+  "check": "P5 self-patch step1000 random_decoy-first_q128_d32",
+  "ok": true,
+  "max_abs": 0.0,
+  "scale": 15.462106704711914
+ },
+ {
+  "check": "P5 src l=0 equals Delta step1000 random_decoy-first_q128_d32",
+  "ok": true,
+  "max_abs_err": 0.0
+ },
+ {
+  "check": "P5 query l=L equals Delta step1000 random_decoy-first_q128_d32",
+  "ok": true,
+  "max_abs_err": 0.0
+ },
+ {
+  "check": "P5 pre-source patches are 0 step1000 random_decoy-first_q128_d32",
+  "ok": true,
+  "max_abs": 0.0
+ },
+ {
+  "check": "P5 key patch at l=0 is 0 step1000 random_decoy-first_q128_d32",
+  "ok": true,
+  "max_abs": 0.0
+ },
+ {
+  "check": "P5 all-heads value patch equals measure.edge step1000 random_decoy-first_q128_d32",
+  "ok": true,
+  "max_abs_err": 0.0
+ },
+ {
+  "check": "P5 head-sum vs all-heads value patch step1000 random_decoy-first_q128_d32 (report)",
+  "ok": true,
+  "sum_heads": [
+   0.005469662292550008,
+   0.02035999810323119,
+   0.009716677479445934,
+   3.7750452080120644,
+   0.3066806731124719,
+   0.001987580365190903
+  ],
+  "all_heads": [
+   0.005465081427246332,
+   0.020380290535589058,
+   0.009713728912174702,
+   3.8225221897785864,
+   0.3082677295121054,
+   0.0019863921528061232
+  ]
+ },
+ {
+  "check": "P5 per-head patches equal W_O residual patches step1000 random_decoy-first_q128_d32 (float32)",
+  "ok": true,
+  "max_abs_err": 3.814697265625e-05,
+  "tol": 0.030924213409423827
+ },
+ {
+  "check": "P5 per-head patches equal W_O residual patches step1000 random_decoy-first_q128_d32 (float64)",
+  "ok": true,
+  "max_abs_err": 8.223902092652224e-07
+ },
+ {
+  "check": "P6 identities step1000 random_decoy-first_q128_d32",
+  "ok": true,
+  "c0_err": 0.0,
+  "cross_diag_err": 0.0,
+  "dcross_diag_err": 0.0,
+  "delta_before_source": 0.0
+ },
+ {
+  "check": "P5 self-patch step1000 natural_decoy-first_q128_d32",
+  "ok": true,
+  "max_abs": 0.0,
+  "scale": 17.313899993896484
+ },
+ {
+  "check": "P5 src l=0 equals Delta step1000 natural_decoy-first_q128_d32",
+  "ok": true,
+  "max_abs_err": 0.0
+ },
+ {
+  "check": "P5 query l=L equals Delta step1000 natural_decoy-first_q128_d32",
+  "ok": true,
+  "max_abs_err": 0.0
+ },
+ {
+  "check": "P5 pre-source patches are 0 step1000 natural_decoy-first_q128_d32",
+  "ok": true,
+  "max_abs": 0.0
+ },
+ {
+  "check": "P5 key patch at l=0 is 0 step1000 natural_decoy-first_q128_d32",
+  "ok": true,
+  "max_abs": 0.0
+ },
+ {
+  "check": "P5 all-heads value patch equals measure.edge step1000 natural_decoy-first_q128_d32",
+  "ok": true,
+  "max_abs_err": 0.0
+ },
+ {
+  "check": "P5 head-sum vs all-heads value patch step1000 natural_decoy-first_q128_d32 (report)",
+  "ok": true,
+  "sum_heads": [
+   0.00983718844751517,
+   0.04503725414785246,
+   0.023216410307213664,
+   3.744493701805671,
+   0.9065124628444513,
+   0.0009660026601826152
+  ],
+  "all_heads": [
+   0.009830570585715273,
+   0.045120935227411486,
+   0.023157412884756923,
+   3.846297243066753,
+   0.9208154723358651,
+   0.0009679487363124887
+  ]
+ },
+ {
+  "check": "P5 per-head patches equal W_O residual patches step1000 natural_decoy-first_q128_d32 (float32)",
+  "ok": true,
+  "max_abs_err": 2.491474151611328e-05,
+  "tol": 0.034627799987792966
+ },
+ {
+  "check": "P6 identities step1000 natural_decoy-first_q128_d32",
+  "ok": true,
+  "c0_err": 0.0,
+  "cross_diag_err": 0.0,
+  "dcross_diag_err": 0.0,
+  "delta_before_source": 0.0
+ },
+ {
+  "check": "P5 self-patch step1000 random_source-first_q128_d32",
+  "ok": true,
+  "max_abs": 0.0,
+  "scale": 14.855740547180176
+ },
+ {
+  "check": "P5 src l=0 equals Delta step1000 random_source-first_q128_d32",
+  "ok": true,
+  "max_abs_err": 0.0
+ },
+ {
+  "check": "P5 query l=L equals Delta step1000 random_source-first_q128_d32",
+  "ok": true,
+  "max_abs_err": 0.0
+ },
+ {
+  "check": "P5 pre-source patches are 0 step1000 random_source-first_q128_d32",
+  "ok": true,
+  "max_abs": 0.0
+ },
+ {
+  "check": "P5 key patch at l=0 is 0 step1000 random_source-first_q128_d32",
+  "ok": true,
+  "max_abs": 0.0
+ },
+ {
+  "check": "P5 all-heads value patch equals measure.edge step1000 random_source-first_q128_d32",
+  "ok": true,
+  "max_abs_err": 0.0
+ },
+ {
+  "check": "P5 head-sum vs all-heads value patch step1000 random_source-first_q128_d32 (report)",
+  "ok": true,
+  "sum_heads": [
+   0.00949963911746939,
+   0.029145749441037577,
+   0.005965096565584342,
+   4.143468853707115,
+   0.3128938735462725,
+   0.0063770548440515995
+  ],
+  "all_heads": [
+   0.009496524930000305,
+   0.029187318868935108,
+   0.005962040275335312,
+   4.196844324159126,
+   0.31627798297752935,
+   0.006375964265316725
+  ]
+ },
+ {
+  "check": "P5 per-head patches equal W_O residual patches step1000 random_source-first_q128_d32 (float32)",
+  "ok": true,
+  "max_abs_err": 3.504753112792969e-05,
+  "tol": 0.02971148109436035
+ },
+ {
+  "check": "P6 identities step1000 random_source-first_q128_d32",
+  "ok": true,
+  "c0_err": 0.0,
+  "cross_diag_err": 0.0,
+  "dcross_diag_err": 0.0,
+  "delta_before_source": 0.0
+ },
+ {
+  "check": "P5 self-patch step1000 natural_source-first_q128_d32",
+  "ok": true,
+  "max_abs": 0.0,
+  "scale": 15.9356107711792
+ },
+ {
+  "check": "P5 src l=0 equals Delta step1000 natural_source-first_q128_d32",
+  "ok": true,
+  "max_abs_err": 0.0
+ },
+ {
+  "check": "P5 query l=L equals Delta step1000 natural_source-first_q128_d32",
+  "ok": true,
+  "max_abs_err": 0.0
+ },
+ {
+  "check": "P5 pre-source patches are 0 step1000 natural_source-first_q128_d32",
+  "ok": true,
+  "max_abs": 0.0
+ },
+ {
+  "check": "P5 key patch at l=0 is 0 step1000 natural_source-first_q128_d32",
+  "ok": true,
+  "max_abs": 0.0
+ },
+ {
+  "check": "P5 all-heads value patch equals measure.edge step1000 natural_source-first_q128_d32",
+  "ok": true,
+  "max_abs_err": 0.0
+ },
+ {
+  "check": "P5 head-sum vs all-heads value patch step1000 natural_source-first_q128_d32 (report)",
+  "ok": true,
+  "sum_heads": [
+   0.006899038950602214,
+   0.03032461953504632,
+   0.014055028363751868,
+   3.803846930153668,
+   0.5072240001754835,
+   0.0028396068761746087
+  ],
+  "all_heads": [
+   0.0068947361238921685,
+   0.0303726529624934,
+   0.014066493798357746,
+   3.8622244592988864,
+   0.5144775990241518,
+   0.002838922548107803
+  ]
+ },
+ {
+  "check": "P5 per-head patches equal W_O residual patches step1000 natural_source-first_q128_d32 (float32)",
+  "ok": true,
+  "max_abs_err": 4.00543212890625e-05,
+  "tol": 0.0318712215423584
+ },
+ {
+  "check": "P6 identities step1000 natural_source-first_q128_d32",
+  "ok": true,
+  "c0_err": 0.0,
+  "cross_diag_err": 0.0,
+  "dcross_diag_err": 0.0,
+  "delta_before_source": 0.0
+ },
+ {
+  "check": "P6 decoder label-shuffled step1000 WU",
+  "ok": true,
+  "max_dev": 0.023913025856018066,
+  "se": 0.019034674690672024,
+  "n_unseen": 690
+ },
+ {
+  "check": "P6 decoder accuracy step1000 WU (report: cond x site)",
+  "ok": true,
+  "acc": [
+   [
+    0.5,
+    0.5090000033378601,
+    0.5070000290870667,
+    0.515999972820282,
+    0.9089999794960022,
+    0.9179999828338623,
+    0.9200000166893005,
+    0.921999990940094
+   ],
+   [
+    0.5,
+    0.5070000290870667,
+    0.5170000195503235,
+    0.5120000243186951,
+    0.5170000195503235,
+    0.5130000114440918,
+    0.5149999856948853,
+    0.5139999985694885
+   ],
+   [
+    0.5,
+    0.5090000033378601,
+    0.5090000033378601,
+    0.5149999856948853,
+    0.5130000114440918,
+    0.5139999985694885,
+    0.5220000147819519,
+    0.5099999904632568
+   ]
+  ]
+ },
+ {
+  "check": "P6 decoder label-shuffled step1000 WE",
+  "ok": true,
+  "max_dev": 0.01884058117866516,
+  "se": 0.019034674690672024,
+  "n_unseen": 690
+ },
+ {
+  "check": "P6 decoder accuracy step1000 WE (report: cond x site)",
+  "ok": true,
+  "acc": [
+   [
+    0.5,
+    0.5199999809265137,
+    0.5189999938011169,
+    0.5170000195503235,
+    0.8709999918937683,
+    0.8889999985694885,
+    0.8849999904632568,
+    0.8889999985694885
+   ],
+   [
+    0.5,
+    0.5220000147819519,
+    0.5199999809265137,
+    0.515999972820282,
+    0.515999972820282,
+    0.5120000243186951,
+    0.5109999775886536,
+    0.5170000195503235
+   ],
+   [
+    0.5,
+    0.5059999823570251,
+    0.5230000019073486,
+    0.5130000114440918,
+    0.5099999904632568,
+    0.5149999856948853,
+    0.5139999985694885,
+    0.5070000290870667
+   ]
+  ]
+ },
+ {
+  "check": "P5 self-patch step143000 random_decoy-first_q128_d32",
+  "ok": true,
+  "max_abs": 0.0,
+  "scale": 11.58447265625
+ },
+ {
+  "check": "P5 src l=0 equals Delta step143000 random_decoy-first_q128_d32",
+  "ok": true,
+  "max_abs_err": 0.0
+ },
+ {
+  "check": "P5 query l=L equals Delta step143000 random_decoy-first_q128_d32",
+  "ok": true,
+  "max_abs_err": 0.0
+ },
+ {
+  "check": "P5 pre-source patches are 0 step143000 random_decoy-first_q128_d32",
+  "ok": true,
+  "max_abs": 0.0
+ },
+ {
+  "check": "P5 key patch at l=0 is 0 step143000 random_decoy-first_q128_d32",
+  "ok": true,
+  "max_abs": 0.0
+ },
+ {
+  "check": "P5 all-heads value patch equals measure.edge step143000 random_decoy-first_q128_d32",
+  "ok": true,
+  "max_abs_err": 0.0
+ },
+ {
+  "check": "P5 head-sum vs all-heads value patch step143000 random_decoy-first_q128_d32 (report)",
+  "ok": true,
+  "sum_heads": [
+   0.005471547444661458,
+   0.0069980621337890625,
+   0.03327115376790365,
+   3.1264286041259766,
+   0.3551597595214844,
+   2.9246012369791668e-05
+  ],
+  "all_heads": [
+   0.005242665608723958,
+   0.0061550140380859375,
+   0.0332037607828776,
+   3.1545753479003906,
+   0.35593414306640625,
+   2.7974446614583332e-05
+  ]
+ },
+ {
+  "check": "P5 per-head patches equal W_O residual patches step143000 random_decoy-first_q128_d32 (float32)",
+  "ok": true,
+  "max_abs_err": 0.01513671875,
+  "tol": 0.0231689453125
+ },
+ {
+  "check": "P5 per-head patches equal W_O residual patches step143000 random_decoy-first_q128_d32 (float64)",
+  "ok": true,
+  "max_abs_err": 4.637208803615067e-07
+ },
+ {
+  "check": "P6 identities step143000 random_decoy-first_q128_d32",
+  "ok": true,
+  "c0_err": 0.0,
+  "cross_diag_err": 0.0,
+  "dcross_diag_err": 0.0,
+  "delta_before_source": 0.0
+ },
+ {
+  "check": "P5 self-patch step143000 natural_decoy-first_q128_d32",
+  "ok": true,
+  "max_abs": 0.0,
+  "scale": 25.8173828125
+ },
+ {
+  "check": "P5 src l=0 equals Delta step143000 natural_decoy-first_q128_d32",
+  "ok": true,
+  "max_abs_err": 0.0
+ },
+ {
+  "check": "P5 query l=L equals Delta step143000 natural_decoy-first_q128_d32",
+  "ok": true,
+  "max_abs_err": 0.0
+ },
+ {
+  "check": "P5 pre-source patches are 0 step143000 natural_decoy-first_q128_d32",
+  "ok": true,
+  "max_abs": 0.0
+ },
+ {
+  "check": "P5 key patch at l=0 is 0 step143000 natural_decoy-first_q128_d32",
+  "ok": true,
+  "max_abs": 0.0
+ },
+ {
+  "check": "P5 all-heads value patch equals measure.edge step143000 natural_decoy-first_q128_d32",
+  "ok": true,
+  "max_abs_err": 0.0
+ },
+ {
+  "check": "P5 head-sum vs all-heads value patch step143000 natural_decoy-first_q128_d32 (report)",
+  "ok": true,
+  "sum_heads": [
+   -0.0010083516438802083,
+   0.013044993082682291,
+   0.057720184326171875,
+   5.53680419921875,
+   1.060630162556966,
+   1.2715657552083333e-06
+  ],
+  "all_heads": [
+   -0.0008144378662109375,
+   0.012058258056640625,
+   0.05754852294921875,
+   6.041536331176758,
+   1.0988483428955078,
+   6.357828776041666e-07
+  ]
+ },
+ {
+  "check": "P5 per-head patches equal W_O residual patches step143000 natural_decoy-first_q128_d32 (float32)",
+  "ok": true,
+  "max_abs_err": 0.0205078125,
+  "tol": 0.051634765625
+ },
+ {
+  "check": "P6 identities step143000 natural_decoy-first_q128_d32",
+  "ok": true,
+  "c0_err": 0.0,
+  "cross_diag_err": 0.0,
+  "dcross_diag_err": 0.0,
+  "delta_before_source": 0.0
+ },
+ {
+  "check": "P5 self-patch step143000 random_source-first_q128_d32",
+  "ok": true,
+  "max_abs": 0.0,
+  "scale": 14.77001953125
+ },
+ {
+  "check": "P5 src l=0 equals Delta step143000 random_source-first_q128_d32",
+  "ok": true,
+  "max_abs_err": 0.0
+ },
+ {
+  "check": "P5 query l=L equals Delta step143000 random_source-first_q128_d32",
+  "ok": true,
+  "max_abs_err": 0.0
+ },
+ {
+  "check": "P5 pre-source patches are 0 step143000 random_source-first_q128_d32",
+  "ok": true,
+  "max_abs": 0.0
+ },
+ {
+  "check": "P5 key patch at l=0 is 0 step143000 random_source-first_q128_d32",
+  "ok": true,
+  "max_abs": 0.0
+ },
+ {
+  "check": "P5 all-heads value patch equals measure.edge step143000 random_source-first_q128_d32",
+  "ok": true,
+  "max_abs_err": 0.0
+ },
+ {
+  "check": "P5 head-sum vs all-heads value patch step143000 random_source-first_q128_d32 (report)",
+  "ok": true,
+  "sum_heads": [
+   0.0324242909749349,
+   0.005793253580729167,
+   0.025605519612630207,
+   3.109769821166992,
+   0.3100179036458333,
+   0.0001888275146484375
+  ],
+  "all_heads": [
+   0.0259552001953125,
+   0.0051212310791015625,
+   0.02528699239095052,
+   3.2202447255452475,
+   0.31401952107747394,
+   0.000186920166015625
+  ]
+ },
+ {
+  "check": "P5 per-head patches equal W_O residual patches step143000 random_source-first_q128_d32 (float32)",
+  "ok": true,
+  "max_abs_err": 0.012451171875,
+  "tol": 0.029540039062500002
+ },
+ {
+  "check": "P6 identities step143000 random_source-first_q128_d32",
+  "ok": true,
+  "c0_err": 0.0,
+  "cross_diag_err": 0.0,
+  "dcross_diag_err": 0.0,
+  "delta_before_source": 0.0
+ },
+ {
+  "check": "P5 self-patch step143000 natural_source-first_q128_d32",
+  "ok": true,
+  "max_abs": 0.0,
+  "scale": 18.5914306640625
+ },
+ {
+  "check": "P5 src l=0 equals Delta step143000 natural_source-first_q128_d32",
+  "ok": true,
+  "max_abs_err": 0.0
+ },
+ {
+  "check": "P5 query l=L equals Delta step143000 natural_source-first_q128_d32",
+  "ok": true,
+  "max_abs_err": 0.0
+ },
+ {
+  "check": "P5 pre-source patches are 0 step143000 natural_source-first_q128_d32",
+  "ok": true,
+  "max_abs": 0.0
+ },
+ {
+  "check": "P5 key patch at l=0 is 0 step143000 natural_source-first_q128_d32",
+  "ok": true,
+  "max_abs": 0.0
+ },
+ {
+  "check": "P5 all-heads value patch equals measure.edge step143000 natural_source-first_q128_d32",
+  "ok": true,
+  "max_abs_err": 0.0
+ },
+ {
+  "check": "P5 head-sum vs all-heads value patch step143000 natural_source-first_q128_d32 (report)",
+  "ok": true,
+  "sum_heads": [
+   0.010993321736653646,
+   0.0144805908203125,
+   0.05045255025227865,
+   5.088844935099284,
+   0.9003448486328125,
+   0.0
+  ],
+  "all_heads": [
+   0.009548187255859375,
+   0.013928095499674479,
+   0.05019315083821615,
+   5.306238174438477,
+   0.9559065500895182,
+   0.0
+  ]
+ },
+ {
+  "check": "P5 per-head patches equal W_O residual patches step143000 natural_source-first_q128_d32 (float32)",
+  "ok": true,
+  "max_abs_err": 0.01416015625,
+  "tol": 0.037182861328125004
+ },
+ {
+  "check": "P6 identities step143000 natural_source-first_q128_d32",
+  "ok": true,
+  "c0_err": 0.0,
+  "cross_diag_err": 0.0,
+  "dcross_diag_err": 0.0,
+  "delta_before_source": 0.0
+ },
+ {
+  "check": "P6 decoder label-shuffled step143000 WU",
+  "ok": true,
+  "max_dev": 0.010144919157028198,
+  "se": 0.019034674690672024,
+  "n_unseen": 690
+ },
+ {
+  "check": "P6 decoder accuracy step143000 WU (report: cond x site)",
+  "ok": true,
+  "acc": [
+   [
+    0.5,
+    0.5070000290870667,
+    0.5120000243186951,
+    0.5149999856948853,
+    0.8489999771118164,
+    0.828000009059906,
+    0.8349999785423279,
+    0.8309999704360962
+   ],
+   [
+    0.5,
+    0.5070000290870667,
+    0.5090000033378601,
+    0.5170000195503235,
+    0.5120000243186951,
+    0.5139999985694885,
+    0.5049999952316284,
+    0.5090000033378601
+   ],
+   [
+    0.5,
+    0.5120000243186951,
+    0.5099999904632568,
+    0.5080000162124634,
+    0.5170000195503235,
+    0.5139999985694885,
+    0.5170000195503235,
+    0.5170000195503235
+   ]
+  ]
+ },
+ {
+  "check": "P6 decoder label-shuffled step143000 WE",
+  "ok": true,
+  "max_dev": 0.009420275688171387,
+  "se": 0.019034674690672024,
+  "n_unseen": 690
+ },
+ {
+  "check": "P6 decoder accuracy step143000 WE (report: cond x site)",
+  "ok": true,
+  "acc": [
+   [
+    0.5,
+    0.5149999856948853,
+    0.5139999985694885,
+    0.5220000147819519,
+    0.8730000257492065,
+    0.8479999899864197,
+    0.8569999933242798,
+    0.8519999980926514
+   ],
+   [
+    0.5,
+    0.5139999985694885,
+    0.5070000290870667,
+    0.515999972820282,
+    0.5120000243186951,
+    0.5130000114440918,
+    0.5090000033378601,
+    0.5199999809265137
+   ],
+   [
+    0.5,
+    0.5090000033378601,
+    0.5139999985694885,
+    0.5230000019073486,
+    0.5230000019073486,
+    0.5230000019073486,
+    0.5199999809265137,
+    0.5149999856948853
+   ]
+  ]
+ }
+]

@@ -1,0 +1,66 @@
+{
+ "repo": "EleutherAI/pile-standard-pythia-preshuffled",
+ "revision": "bac79b6820adb34e451f9a02cc1dc7cd920febf0",
+ "file": "document-00000-of-00020.bin",
+ "bytes": 17624678400,
+ "updates": 4200,
+ "rows": 4300800,
+ "idx": {
+  "magic": "MMIDIDX\u0000\u0000",
+  "version": 1,
+  "dtype_code": 8,
+  "n_rows": 146432000,
+  "doc_count": 1,
+  "first_sizes": [
+   2049,
+   2049,
+   2049,
+   2049,
+   2049,
+   2049,
+   2049,
+   2049
+  ],
+  "last_sizes": [
+   2049,
+   2049,
+   2049,
+   2049,
+   2049,
+   2049,
+   2049,
+   2049
+  ],
+  "first_pointers": [
+   0,
+   4098,
+   8196,
+   12294,
+   16392,
+   20490,
+   24588,
+   28686
+  ]
+ },
+ "seconds": 0.0,
+ "sha256": "ac5f30a316b52c36eff29ddf0b88c93167a616c62c1f6f3f361f9893bc4c0cab",
+ "first_row_head": [
+  26514,
+  6901,
+  32579,
+  84,
+  671,
+  13276,
+  13687,
+  3116,
+  273,
+  253,
+  1273,
+  5148,
+  4830,
+  253,
+  23018,
+  13
+ ],
+ "max_token": 50276
+}

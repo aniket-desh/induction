@@ -1,0 +1,92 @@
+{
+ "0": {
+  "path": "/root/dense/released/step0",
+  "weights_sha256": {
+   "model.safetensors": "17a077abfddb6c589091e292adfcc2ee82d39bfd839f5dd80aaaea42861aaf8e"
+  }
+ },
+ "1": {
+  "path": "/root/dense/released/step1",
+  "weights_sha256": {
+   "model.safetensors": "652e38fd15e118cc7c43d0aeb5e30675c7180cf1d8782cb401ba5d0f933fa109"
+  }
+ },
+ "2": {
+  "path": "/root/dense/released/step2",
+  "weights_sha256": {
+   "model.safetensors": "491b4bafde38f7b58871b997597d5ca8447e683718879f846501b20a719127b2"
+  }
+ },
+ "4": {
+  "path": "/root/dense/released/step4",
+  "weights_sha256": {
+   "model.safetensors": "cf8a0b16691ab56ed52e5c6ace2c14f99637e7de755eba9ee3b113417d996223"
+  }
+ },
+ "8": {
+  "path": "/root/dense/released/step8",
+  "weights_sha256": {
+   "model.safetensors": "17254dbf6e86d12b32a5da7b7fa5d51df3e5d3a12907b3b1ea1442ef51870e48"
+  }
+ },
+ "16": {
+  "path": "/root/dense/released/step16",
+  "weights_sha256": {
+   "model.safetensors": "c93333b4a7b6ca6337b5616167aac28a025c1a9b28763e240c904fc504a3ad09"
+  }
+ },
+ "32": {
+  "path": "/root/dense/released/step32",
+  "weights_sha256": {
+   "model.safetensors": "9b97d2d5e18bac8840afa849b325560bb9eaa17f74c98043a28a5920e3038fb5"
+  }
+ },
+ "64": {
+  "path": "/root/dense/released/step64",
+  "weights_sha256": {
+   "model.safetensors": "d6091e017aeea5319a2209bf95c71ecfc44a71302eb2553135bce3a834ad4616"
+  }
+ },
+ "128": {
+  "path": "/root/dense/released/step128",
+  "weights_sha256": {
+   "model.safetensors": "ba9d941fd9c728e7d1922e5238a5572198080eb7b74b33bb6f18ae5fcdba4089"
+  }
+ },
+ "256": {
+  "path": "/root/dense/released/step256",
+  "weights_sha256": {
+   "model.safetensors": "6a3b6e565abda0ee0144b58b2bfd60d2ee4d3ceacf4d62117a3cd40fb9d3105e"
+  }
+ },
+ "512": {
+  "path": "/root/dense/released/step512",
+  "weights_sha256": {
+   "model.safetensors": "a46bd4c254e28664926b12762616596de5783608ca5403765586c126bdf5bcd4"
+  }
+ },
+ "1000": {
+  "path": "/root/dense/released/step1000",
+  "weights_sha256": {
+   "model.safetensors": "09883f904c4a50de85c682cdfa0434aaf34e62392fe883e58410d12d39b1ee88"
+  }
+ },
+ "2000": {
+  "path": "/root/dense/released/step2000",
+  "weights_sha256": {
+   "model.safetensors": "2797aae83a6f65521e58345929853ff176890161743afee9db3d030b72f7bb90"
+  }
+ },
+ "3000": {
+  "path": "/root/dense/released/step3000",
+  "weights_sha256": {
+   "model.safetensors": "da2767b663c1a80cecd89c33f182cbba924de43e6474c51f214d1b2e807e7b4a"
+  }
+ },
+ "4000": {
+  "path": "/root/dense/released/step4000",
+  "weights_sha256": {
+   "model.safetensors": "b10ada55ab1e229e1d05dab06e9bb965da1c74d161b52843c73e4acba7945f67"
+  }
+ }
+}

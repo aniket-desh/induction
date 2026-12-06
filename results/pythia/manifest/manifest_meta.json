@@ -1,0 +1,25 @@
+{
+ "seed": 20261201,
+ "dataset": "monology/pile-uncopyrighted",
+ "dataset_commit": "3be90335b66f24456a5d6659d9c8d208c0357119",
+ "file_sha256": {
+  "val": "db5e5d1532bf8dc33a6589b50ecba1a8c96f7b4b9cb343d168e603c393007c26",
+  "test": "a6cafe820e9c350af95b57ec75d35d7c8b479de2eb87caabe6fb6b567e639c3a"
+ },
+ "tokenizer": "EleutherAI/pythia-70m",
+ "pool_info": {
+  "band": [
+   1000,
+   11000
+  ],
+  "size": 10000,
+  "n_candidates": 49126,
+  "count_at_band_lo": 2996,
+  "count_at_band_hi": 267,
+  "tokens_counted": 30064226,
+  "val_docs_counted": 20992
+ },
+ "n_docs": 40448,
+ "doc_max_tokens": 2048,
+ "note": "doc/off index the first n_docs documents of test.jsonl.zst, tokenized without special tokens"
+}

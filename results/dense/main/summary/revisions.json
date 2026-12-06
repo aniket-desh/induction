@@ -1,0 +1,1010 @@
+{
+ "0": {
+  "path": "/root/dense/runs/main/step0",
+  "weights_sha256": {
+   "model.safetensors": "17a077abfddb6c589091e292adfcc2ee82d39bfd839f5dd80aaaea42861aaf8e"
+  }
+ },
+ "1": {
+  "path": "/root/dense/runs/main/step1",
+  "weights_sha256": {
+   "model.safetensors": "8568910a67d78e9668bfdec73e039884046638da266d6679c90484b8908cd2fe"
+  }
+ },
+ "2": {
+  "path": "/root/dense/runs/main/step2",
+  "weights_sha256": {
+   "model.safetensors": "e29fdc28ec1b77712c3b78f853e5178263913e7921932d009feea7df1bac892d"
+  }
+ },
+ "4": {
+  "path": "/root/dense/runs/main/step4",
+  "weights_sha256": {
+   "model.safetensors": "d272d55c990ef0248d3646833e9aac64772ba13545b94833dbbd441c93aaed82"
+  }
+ },
+ "8": {
+  "path": "/root/dense/runs/main/step8",
+  "weights_sha256": {
+   "model.safetensors": "b8db9bddac9ef0b9a5029b8c51d323e51f61eea97e73066946fd3d0839f62880"
+  }
+ },
+ "16": {
+  "path": "/root/dense/runs/main/step16",
+  "weights_sha256": {
+   "model.safetensors": "1598e46bcb6142e5a6b4401484453eb459523389af4d9083435f073502491961"
+  }
+ },
+ "32": {
+  "path": "/root/dense/runs/main/step32",
+  "weights_sha256": {
+   "model.safetensors": "417fafacabaa27a8f5208eccde04afba2954d0aba209c33a1f0ad1ffaa8092e7"
+  }
+ },
+ "48": {
+  "path": "/root/dense/runs/main/step48",
+  "weights_sha256": {
+   "model.safetensors": "a8f16178a5e136a062c1a480e9bba494da45755528eda0b1f075d84b45cd95d3"
+  }
+ },
+ "64": {
+  "path": "/root/dense/runs/main/step64",
+  "weights_sha256": {
+   "model.safetensors": "a6864e18d2bbdfdcf7d18dcbe28b96a9f60d9f89a69415553ad08d81daeabf2a"
+  }
+ },
+ "80": {
+  "path": "/root/dense/runs/main/step80",
+  "weights_sha256": {
+   "model.safetensors": "91c00f1811f88d62ede32d57db22a3e742f5371248bd756712bd63d243f132aa"
+  }
+ },
+ "96": {
+  "path": "/root/dense/runs/main/step96",
+  "weights_sha256": {
+   "model.safetensors": "52ccfa5a050a366471325bd369f886fc57287daf63a64e2e7c3a2cf76285e7db"
+  }
+ },
+ "112": {
+  "path": "/root/dense/runs/main/step112",
+  "weights_sha256": {
+   "model.safetensors": "55ba65877fe14c58006da87fd1ef5c7cdb002aed6dbce5f9a7b49e4bc089f307"
+  }
+ },
+ "128": {
+  "path": "/root/dense/runs/main/step128",
+  "weights_sha256": {
+   "model.safetensors": "5b1b9309ea9ad0eae9b1fa9c66f43b644a1026ba67d8d1a132172e36854f3d75"
+  }
+ },
+ "144": {
+  "path": "/root/dense/runs/main/step144",
+  "weights_sha256": {
+   "model.safetensors": "52dcd1fc3aff3b165012ade0b2a7e43229fe9a7a9366c25e2155f7bd6e63baa9"
+  }
+ },
+ "160": {
+  "path": "/root/dense/runs/main/step160",
+  "weights_sha256": {
+   "model.safetensors": "950eb4970348e85cdf82309de78b94060c5447c9ec92e6af99d3a0a96d6fd47a"
+  }
+ },
+ "176": {
+  "path": "/root/dense/runs/main/step176",
+  "weights_sha256": {
+   "model.safetensors": "58953cdf695bfc8d41ed25b7171ce9c954504e98ecf88f18e7755f1c6baad7c7"
+  }
+ },
+ "192": {
+  "path": "/root/dense/runs/main/step192",
+  "weights_sha256": {
+   "model.safetensors": "aaeea4413ec485c64f31afc9b07d307676a398463a57f80f7b4a1d9821dff11b"
+  }
+ },
+ "208": {
+  "path": "/root/dense/runs/main/step208",
+  "weights_sha256": {
+   "model.safetensors": "b7b8e378cd381e96c687a82e0a9ecce01e7d30c04df74f015f9f1e17a08fcce5"
+  }
+ },
+ "224": {
+  "path": "/root/dense/runs/main/step224",
+  "weights_sha256": {
+   "model.safetensors": "0eb4cfade59e5f792808f046fdcbe1192bd16264cbae66cc114f6f6fb5a85b32"
+  }
+ },
+ "240": {
+  "path": "/root/dense/runs/main/step240",
+  "weights_sha256": {
+   "model.safetensors": "fc95cc14ed9c3179aef4765f18248175dd4bb1ca3fdfd27b619703461f006ed5"
+  }
+ },
+ "256": {
+  "path": "/root/dense/runs/main/step256",
+  "weights_sha256": {
+   "model.safetensors": "d36829061a4d8332b87bfc731011a7302479348ba1f434851051ee6bc9fda62a"
+  }
+ },
+ "272": {
+  "path": "/root/dense/runs/main/step272",
+  "weights_sha256": {
+   "model.safetensors": "9ee26ac0c1b751589e623f444af76b48aee1da1cb5c65f99f8255c8d635b572c"
+  }
+ },
+ "288": {
+  "path": "/root/dense/runs/main/step288",
+  "weights_sha256": {
+   "model.safetensors": "d4e08c76ab58f3fe5ef08bcefcb19f77166ef5299055e8a3e59a36305ab82e27"
+  }
+ },
+ "304": {
+  "path": "/root/dense/runs/main/step304",
+  "weights_sha256": {
+   "model.safetensors": "53b78f3c4eb4529c182b4ef1280ed30c405d6d9f3d4c70cf176f1b8c29a723e8"
+  }
+ },
+ "320": {
+  "path": "/root/dense/runs/main/step320",
+  "weights_sha256": {
+   "model.safetensors": "45022931547e86b355a1908929d85dece3c90fba46ca928c1c9a7b1f5797eec7"
+  }
+ },
+ "336": {
+  "path": "/root/dense/runs/main/step336",
+  "weights_sha256": {
+   "model.safetensors": "7ae50103e93ce88b65d2f3519ed7bc3769fb0b3f95e96fc54965f9260500762e"
+  }
+ },
+ "352": {
+  "path": "/root/dense/runs/main/step352",
+  "weights_sha256": {
+   "model.safetensors": "9fe04305ab521e9fe90a2a9a866fd6aa59d3ce7df0f37d4b90c09970b394fc1d"
+  }
+ },
+ "368": {
+  "path": "/root/dense/runs/main/step368",
+  "weights_sha256": {
+   "model.safetensors": "0e623fc581ca387864e014157107197437c0e03d2c8205258b1b34cfffac85d5"
+  }
+ },
+ "384": {
+  "path": "/root/dense/runs/main/step384",
+  "weights_sha256": {
+   "model.safetensors": "84281ac5755702cfb04d0b8f0f7f9b4626b922d741d89dc606aa845bb179480a"
+  }
+ },
+ "400": {
+  "path": "/root/dense/runs/main/step400",
+  "weights_sha256": {
+   "model.safetensors": "5f9e6271707c852217d3847fc52997857781f33f9bb793374f6731dc165bf3f0"
+  }
+ },
+ "416": {
+  "path": "/root/dense/runs/main/step416",
+  "weights_sha256": {
+   "model.safetensors": "40f2225f5906de49014d59abd4359625c5b0ae255599d1c6e5c7c538c4ef4176"
+  }
+ },
+ "432": {
+  "path": "/root/dense/runs/main/step432",
+  "weights_sha256": {
+   "model.safetensors": "920bcb1d292d48fe19e265ccb2fbd412540904f6d537709c0d9b12f0087bc549"
+  }
+ },
+ "448": {
+  "path": "/root/dense/runs/main/step448",
+  "weights_sha256": {
+   "model.safetensors": "0dac64ada03da7fd6e2b0adceda8f0e7af1b1b6a0a8c35d37fb54df7929e61f9"
+  }
+ },
+ "464": {
+  "path": "/root/dense/runs/main/step464",
+  "weights_sha256": {
+   "model.safetensors": "546e903f8bf7a35b84212e0c4fc1655336b05079a36a9086b4abab382d193e2d"
+  }
+ },
+ "480": {
+  "path": "/root/dense/runs/main/step480",
+  "weights_sha256": {
+   "model.safetensors": "88ae728f01135bdc7917dd5320632802daec2d23e757e3fc4ce881ad8c1d1ec1"
+  }
+ },
+ "496": {
+  "path": "/root/dense/runs/main/step496",
+  "weights_sha256": {
+   "model.safetensors": "d656a6e902f537e49bf9c864e8b805bbbc42f7bbb32c988cdb595317dcb0828a"
+  }
+ },
+ "512": {
+  "path": "/root/dense/runs/main/step512",
+  "weights_sha256": {
+   "model.safetensors": "7bcfc91874eab31d92504a359b69d275c6cc92d53edf526bad3a0312ee381d6a"
+  }
+ },
+ "528": {
+  "path": "/root/dense/runs/main/step528",
+  "weights_sha256": {
+   "model.safetensors": "e3197d98db4e2b1a9dc2256abff769872759472ab3b76a2e17604d205ac58464"
+  }
+ },
+ "544": {
+  "path": "/root/dense/runs/main/step544",
+  "weights_sha256": {
+   "model.safetensors": "df230f9d10f0c716ca59eca52adef1e05818ba6b0a67ba3c38404ea3025e58b7"
+  }
+ },
+ "560": {
+  "path": "/root/dense/runs/main/step560",
+  "weights_sha256": {
+   "model.safetensors": "dd7b70186474f8529e6504bbe87cc1899a81f36483045b54739fe16ab52c12db"
+  }
+ },
+ "576": {
+  "path": "/root/dense/runs/main/step576",
+  "weights_sha256": {
+   "model.safetensors": "4c3391b571756cae81fcbaeadfd908a60df56929ff1ab3e1e36760b4dfcfec09"
+  }
+ },
+ "592": {
+  "path": "/root/dense/runs/main/step592",
+  "weights_sha256": {
+   "model.safetensors": "5271589ac76286c59b330afb6d9482f2cc5b635cf570e42f347abeb15aeadad6"
+  }
+ },
+ "608": {
+  "path": "/root/dense/runs/main/step608",
+  "weights_sha256": {
+   "model.safetensors": "edc8d80c4acd03cc37ec88ec760f009cb458e1b79769e0a1c7d992a6aafabbf7"
+  }
+ },
+ "624": {
+  "path": "/root/dense/runs/main/step624",
+  "weights_sha256": {
+   "model.safetensors": "be4adb463910fe066f96623ebeb4cee4eb0005645e705dbb7433750ccd99c6b7"
+  }
+ },
+ "640": {
+  "path": "/root/dense/runs/main/step640",
+  "weights_sha256": {
+   "model.safetensors": "a30b1d3fd029b53e12aab1338b230b213cadb285f433c67bc127e71e13e85b2e"
+  }
+ },
+ "656": {
+  "path": "/root/dense/runs/main/step656",
+  "weights_sha256": {
+   "model.safetensors": "0d9d5526c62fa75ebc4d8bd2bb2580d23e6bc7f0bc5b5e82158415e688a0fae5"
+  }
+ },
+ "672": {
+  "path": "/root/dense/runs/main/step672",
+  "weights_sha256": {
+   "model.safetensors": "d308c0b11f3127a561eecaa7433e7f191234f3a97183276fbc0c1db09f7e1143"
+  }
+ },
+ "688": {
+  "path": "/root/dense/runs/main/step688",
+  "weights_sha256": {
+   "model.safetensors": "8f2984b212321c73075d05815ebbaa9720119b4cc82da61b41fcb10e45ecbf87"
+  }
+ },
+ "704": {
+  "path": "/root/dense/runs/main/step704",
+  "weights_sha256": {
+   "model.safetensors": "f03c2219659a13a9424686f87969870fdad5397bd5033c848d2800963378cff3"
+  }
+ },
+ "720": {
+  "path": "/root/dense/runs/main/step720",
+  "weights_sha256": {
+   "model.safetensors": "9a0ba4284eda6868f8cc3c4cab0f390ab03b1bb2aef1ddfe46009f3163a5df4a"
+  }
+ },
+ "736": {
+  "path": "/root/dense/runs/main/step736",
+  "weights_sha256": {
+   "model.safetensors": "983810003c6a8dc73e7787eece99ccaf50b3b67e55401abab9c757d38a0afdb8"
+  }
+ },
+ "752": {
+  "path": "/root/dense/runs/main/step752",
+  "weights_sha256": {
+   "model.safetensors": "acc67e5e3bbbd08f3b4ca73a617fad4d7be4af39be2891a7539a12c1c05836d9"
+  }
+ },
+ "768": {
+  "path": "/root/dense/runs/main/step768",
+  "weights_sha256": {
+   "model.safetensors": "e2a4ad3ca6bb7ab40f59e116b6f79f3b5fd5c50dd58fda2ee3448c0794f33b21"
+  }
+ },
+ "784": {
+  "path": "/root/dense/runs/main/step784",
+  "weights_sha256": {
+   "model.safetensors": "d276cd1043a6f9fcb498506db7c9e1f1e0997a347f70b9588bd7b5d02a75f11a"
+  }
+ },
+ "800": {
+  "path": "/root/dense/runs/main/step800",
+  "weights_sha256": {
+   "model.safetensors": "b2dbc5c8da59d2a3159f9da766fc17dd086e3108410e2c46fa6ca9da99bd1ca5"
+  }
+ },
+ "816": {
+  "path": "/root/dense/runs/main/step816",
+  "weights_sha256": {
+   "model.safetensors": "e3b159183839cf035501418e82baae6d494bec19570db0c6189b287e45930a40"
+  }
+ },
+ "832": {
+  "path": "/root/dense/runs/main/step832",
+  "weights_sha256": {
+   "model.safetensors": "5b1779cb196bf17182847f99500a6df33b94100c5b648451faa8d45ce6e53b19"
+  }
+ },
+ "848": {
+  "path": "/root/dense/runs/main/step848",
+  "weights_sha256": {
+   "model.safetensors": "052532b877d083515db0a6ddf24678fd1a80ee62f0fd5ca8381d8d737a466945"
+  }
+ },
+ "864": {
+  "path": "/root/dense/runs/main/step864",
+  "weights_sha256": {
+   "model.safetensors": "414077cce3cab30d81a9dda4b589d2a8baeb30eeb1f55f6b2772305e822ee495"
+  }
+ },
+ "880": {
+  "path": "/root/dense/runs/main/step880",
+  "weights_sha256": {
+   "model.safetensors": "d0caab4e554de5f447aca20e8152594cec28c59cee6fd5a1199ff4dd33df3552"
+  }
+ },
+ "896": {
+  "path": "/root/dense/runs/main/step896",
+  "weights_sha256": {
+   "model.safetensors": "5b131d0acaab0adc1856c98d495f4478a453dcc42bc3df44bc100c9b898c2b6e"
+  }
+ },
+ "912": {
+  "path": "/root/dense/runs/main/step912",
+  "weights_sha256": {
+   "model.safetensors": "8b8d6db72512df3b8cf7c84c48dc1c435b9f904fb1fb4d2a9df0eb0374adf4ab"
+  }
+ },
+ "928": {
+  "path": "/root/dense/runs/main/step928",
+  "weights_sha256": {
+   "model.safetensors": "e5b28e4fa4cc5d49d9cff441d490057fbeaa88e4695b83d6c61e83f4dad5d13c"
+  }
+ },
+ "944": {
+  "path": "/root/dense/runs/main/step944",
+  "weights_sha256": {
+   "model.safetensors": "053a287c2293f89c27c8ea78557decf02d4c39b956c134ef1b2f78e81f8e68c9"
+  }
+ },
+ "960": {
+  "path": "/root/dense/runs/main/step960",
+  "weights_sha256": {
+   "model.safetensors": "2e4cf9749752680d1cd6f38ea82356ea01ac7956e7bac899466042841ff975bf"
+  }
+ },
+ "976": {
+  "path": "/root/dense/runs/main/step976",
+  "weights_sha256": {
+   "model.safetensors": "f1e403682c342eb8e8100e2b95639e189aa03e74576f1285ac9503dfe616f51d"
+  }
+ },
+ "992": {
+  "path": "/root/dense/runs/main/step992",
+  "weights_sha256": {
+   "model.safetensors": "7e5fb59b5e5d897698e45ce5d082361a74791d0ec978b769023251619cafa518"
+  }
+ },
+ "1000": {
+  "path": "/root/dense/runs/main/step1000",
+  "weights_sha256": {
+   "model.safetensors": "efb6a3e7b8bb9875ff8b794287df4cdae8e7a68f4172f4a8b72c7b9ae08a2ac2"
+  }
+ },
+ "1008": {
+  "path": "/root/dense/runs/main/step1008",
+  "weights_sha256": {
+   "model.safetensors": "9470f34cabd506e1ebeeeeed88e7b48da2b36e33ef92e396e16cd29b235f481f"
+  }
+ },
+ "1024": {
+  "path": "/root/dense/runs/main/step1024",
+  "weights_sha256": {
+   "model.safetensors": "5d0a958dbf8022a096c7cecc4d45884703607454d0591ec13604ece6e983948b"
+  }
+ },
+ "1040": {
+  "path": "/root/dense/runs/main/step1040",
+  "weights_sha256": {
+   "model.safetensors": "23f6caeeceb61cd4865d42ef669f0e9b3ad8d6cc1f30fe288839aee02d5f8f36"
+  }
+ },
+ "1056": {
+  "path": "/root/dense/runs/main/step1056",
+  "weights_sha256": {
+   "model.safetensors": "ac9a44bdd76caed553e8aabd96503984319ea4f47f248796edfeefb7e4f2e968"
+  }
+ },
+ "1072": {
+  "path": "/root/dense/runs/main/step1072",
+  "weights_sha256": {
+   "model.safetensors": "9bfc69ea06516a04370660b7d91d8af0f7de2a3bd2451bb90ae8533caecda3c5"
+  }
+ },
+ "1088": {
+  "path": "/root/dense/runs/main/step1088",
+  "weights_sha256": {
+   "model.safetensors": "40981a4b052b874dda9c89045254a1470cd2eb55f01860e4dbf9dba84ba2f43c"
+  }
+ },
+ "1104": {
+  "path": "/root/dense/runs/main/step1104",
+  "weights_sha256": {
+   "model.safetensors": "fb807e3cf054060db83ba581dfacfbaa8a1b526f3f4ca00f3e6eae473a194ae8"
+  }
+ },
+ "1120": {
+  "path": "/root/dense/runs/main/step1120",
+  "weights_sha256": {
+   "model.safetensors": "04c9effb99ea66e7bacccb51a589bd3832b55ffef69b0a7952ea9a954d067578"
+  }
+ },
+ "1136": {
+  "path": "/root/dense/runs/main/step1136",
+  "weights_sha256": {
+   "model.safetensors": "3ed295d86d91b947f4c2c11586d04b519b843973256f41dd1e4a26f4fafd9698"
+  }
+ },
+ "1152": {
+  "path": "/root/dense/runs/main/step1152",
+  "weights_sha256": {
+   "model.safetensors": "92c9b21b6ef2100237ae99826efcbda3c5e6595bc5a90fccd7ddbd52e52a2afe"
+  }
+ },
+ "1168": {
+  "path": "/root/dense/runs/main/step1168",
+  "weights_sha256": {
+   "model.safetensors": "27e61c895cf6a2c11d39989d41c00612db0bbe3f7bed39682a45f0013b12fd05"
+  }
+ },
+ "1184": {
+  "path": "/root/dense/runs/main/step1184",
+  "weights_sha256": {
+   "model.safetensors": "e7494deefcce85ebac9def3c203268c30e11e541c7251766317ac29c8c3f4f5c"
+  }
+ },
+ "1200": {
+  "path": "/root/dense/runs/main/step1200",
+  "weights_sha256": {
+   "model.safetensors": "710006174110790fc09bd5050ec33c19011ad7c6ea74373281b7796afb667560"
+  }
+ },
+ "1216": {
+  "path": "/root/dense/runs/main/step1216",
+  "weights_sha256": {
+   "model.safetensors": "ddee71e3f16436c2cd35552cb517e1ce56ceaa8fc330593c8defae5830d65442"
+  }
+ },
+ "1232": {
+  "path": "/root/dense/runs/main/step1232",
+  "weights_sha256": {
+   "model.safetensors": "562d0b8879e2625f9104aa9e980df3fa0d3e3f3f7d8e3b4bf20024cc86e4fe59"
+  }
+ },
+ "1248": {
+  "path": "/root/dense/runs/main/step1248",
+  "weights_sha256": {
+   "model.safetensors": "81aadd5bff2ce50691e29fd5fb86966bec8a5f38ae969fe0348b1a1701827c26"
+  }
+ },
+ "1264": {
+  "path": "/root/dense/runs/main/step1264",
+  "weights_sha256": {
+   "model.safetensors": "ec8ce0155b0441d2dc6a7c380a76da3f2cf3545464b29adb61c06786a5d8c9a5"
+  }
+ },
+ "1280": {
+  "path": "/root/dense/runs/main/step1280",
+  "weights_sha256": {
+   "model.safetensors": "2ea72f4795e363dd27a8a5dc89508a06fd251ea96f189491202d7238255862b0"
+  }
+ },
+ "1296": {
+  "path": "/root/dense/runs/main/step1296",
+  "weights_sha256": {
+   "model.safetensors": "1e9f32d6afa38ab67ce4861f3d8d7a3fb59a7e850ef5d5b502ed7ef2e6e5d102"
+  }
+ },
+ "1312": {
+  "path": "/root/dense/runs/main/step1312",
+  "weights_sha256": {
+   "model.safetensors": "0e8e6f42557b8710fb58c000bcf5b8f6d8cec038c8c49ad1afe55f2fcbcda28c"
+  }
+ },
+ "1328": {
+  "path": "/root/dense/runs/main/step1328",
+  "weights_sha256": {
+   "model.safetensors": "c8e3324f67d62a039b2d77453f38e71bc830be0b831df3ff637b13741086d79f"
+  }
+ },
+ "1344": {
+  "path": "/root/dense/runs/main/step1344",
+  "weights_sha256": {
+   "model.safetensors": "23a6fa85a3bcca656d62c0de085ad18173323b4fc1befb79539a8734faa281a6"
+  }
+ },
+ "1360": {
+  "path": "/root/dense/runs/main/step1360",
+  "weights_sha256": {
+   "model.safetensors": "2db7fa08fdf9db88ac501d190b5dfc79a461a8df3896acadbcb8c51a2eb34c00"
+  }
+ },
+ "1376": {
+  "path": "/root/dense/runs/main/step1376",
+  "weights_sha256": {
+   "model.safetensors": "fa4362cd521090ffeff8003b917f2d9d993974640c8dd7fbef355ae4c6a2a85b"
+  }
+ },
+ "1392": {
+  "path": "/root/dense/runs/main/step1392",
+  "weights_sha256": {
+   "model.safetensors": "84eb512a3a7ff3e846b7d241fa847b794695aa0c8b6db4ace8e3fb0f6c952232"
+  }
+ },
+ "1408": {
+  "path": "/root/dense/runs/main/step1408",
+  "weights_sha256": {
+   "model.safetensors": "2b1c2d42a8b3c9e96a1e069efc5f882429c264eebfd9abf2c1be35d7ad5c480c"
+  }
+ },
+ "1424": {
+  "path": "/root/dense/runs/main/step1424",
+  "weights_sha256": {
+   "model.safetensors": "bfd746baa75c25747dfa335821ff26b42a5ba049bbd2fb3fb480dbff35af9099"
+  }
+ },
+ "1440": {
+  "path": "/root/dense/runs/main/step1440",
+  "weights_sha256": {
+   "model.safetensors": "204f02ea8a478adde81322455990c5ea044d60f0f915c2f72f59e474914f44b3"
+  }
+ },
+ "1456": {
+  "path": "/root/dense/runs/main/step1456",
+  "weights_sha256": {
+   "model.safetensors": "2fe1502bfd02613bb527b661335a04ae59c904dc8a5ec5db5e98008208ed80fc"
+  }
+ },
+ "1472": {
+  "path": "/root/dense/runs/main/step1472",
+  "weights_sha256": {
+   "model.safetensors": "1c4c978839b09b8c513cf7b8cace66a8d6fb011b80690f0ecd4a7bbde13f261c"
+  }
+ },
+ "1488": {
+  "path": "/root/dense/runs/main/step1488",
+  "weights_sha256": {
+   "model.safetensors": "3afe50bae35d8c8be9023ca2cb334bb2c3abe1d5a693a2c678c78151f6020fcd"
+  }
+ },
+ "1504": {
+  "path": "/root/dense/runs/main/step1504",
+  "weights_sha256": {
+   "model.safetensors": "a85d3cfc23556a61230bf44385245a85bee1c22583c81bbfa9d1c38375fb7ff6"
+  }
+ },
+ "1520": {
+  "path": "/root/dense/runs/main/step1520",
+  "weights_sha256": {
+   "model.safetensors": "f54aa1c7ff5d44aa693f6605a7e4a4576e58e6fca3ba6e61d9470e1183f77cdb"
+  }
+ },
+ "1536": {
+  "path": "/root/dense/runs/main/step1536",
+  "weights_sha256": {
+   "model.safetensors": "2ef72a007b16a08b1d0d7e65b2a974a0287bc7fc35dd5748c55a2abc53f4803a"
+  }
+ },
+ "1552": {
+  "path": "/root/dense/runs/main/step1552",
+  "weights_sha256": {
+   "model.safetensors": "5578c2a63d201b01bafbe7a7e6b349bfd828c67c6a19d9a71d76cf39c69ba60f"
+  }
+ },
+ "1568": {
+  "path": "/root/dense/runs/main/step1568",
+  "weights_sha256": {
+   "model.safetensors": "f00f676bd051449bfaa807d7ce4c9403e403d668593b60fc1cffe5645852225d"
+  }
+ },
+ "1584": {
+  "path": "/root/dense/runs/main/step1584",
+  "weights_sha256": {
+   "model.safetensors": "36d5a5ca054ce8817de2abd8ccbe86d774c2bbb85eed4bea7255f3df24ad1fd2"
+  }
+ },
+ "1600": {
+  "path": "/root/dense/runs/main/step1600",
+  "weights_sha256": {
+   "model.safetensors": "4bb845256d1e7193ec1307d82154c13c2c9d9f78e913700fed717e2044926a76"
+  }
+ },
+ "1616": {
+  "path": "/root/dense/runs/main/step1616",
+  "weights_sha256": {
+   "model.safetensors": "1d2bd18225d2753e167df2c6c8e2cc09aac4c8ef2e02a927afeedd0b438c7ffc"
+  }
+ },
+ "1632": {
+  "path": "/root/dense/runs/main/step1632",
+  "weights_sha256": {
+   "model.safetensors": "616865ad6ddedd1d5adb5c0df85e4166b685c6dde4a20b28b0093b92261423db"
+  }
+ },
+ "1648": {
+  "path": "/root/dense/runs/main/step1648",
+  "weights_sha256": {
+   "model.safetensors": "44d6c2f2e24ea466b5c6c7250b451af4beaff1d1bf983f714c554b3cfde0aa8a"
+  }
+ },
+ "1664": {
+  "path": "/root/dense/runs/main/step1664",
+  "weights_sha256": {
+   "model.safetensors": "4ba27be94841e4655a3a1b954e70f29dd503d922f83b90fa22c17aa4acd70c52"
+  }
+ },
+ "1680": {
+  "path": "/root/dense/runs/main/step1680",
+  "weights_sha256": {
+   "model.safetensors": "f747728f73eff513a5fb141c111a7549950ccb221fe09f5283b117906cf32ef8"
+  }
+ },
+ "1696": {
+  "path": "/root/dense/runs/main/step1696",
+  "weights_sha256": {
+   "model.safetensors": "27c61aca6a4fd8208deb144847c60d0f6c6d7ffb819ef24bc2fdb71b73086ff8"
+  }
+ },
+ "1712": {
+  "path": "/root/dense/runs/main/step1712",
+  "weights_sha256": {
+   "model.safetensors": "95c0dc8013171ebcadfee16743fb25af38a3c4cf3c239e6161c542d988e1338c"
+  }
+ },
+ "1728": {
+  "path": "/root/dense/runs/main/step1728",
+  "weights_sha256": {
+   "model.safetensors": "b3e4f443db5519252c615791a1ca70551b2964e5e5217602d633fa6fd79d71b2"
+  }
+ },
+ "1744": {
+  "path": "/root/dense/runs/main/step1744",
+  "weights_sha256": {
+   "model.safetensors": "d8fa0477ab8eeb6caa2ca0ed53dfe5f8cb74ce5e6ae72ab8da2ade6b86ce83de"
+  }
+ },
+ "1760": {
+  "path": "/root/dense/runs/main/step1760",
+  "weights_sha256": {
+   "model.safetensors": "bfc221f9d91cfc32bf6d3f3d5c1a71e27c1a57a7222a8eca1b9d98328cbb467f"
+  }
+ },
+ "1776": {
+  "path": "/root/dense/runs/main/step1776",
+  "weights_sha256": {
+   "model.safetensors": "7c7b43333938cdae0e55fa51e1bd7a2c76207e9e76eeb741b52ae651b771d8b8"
+  }
+ },
+ "1792": {
+  "path": "/root/dense/runs/main/step1792",
+  "weights_sha256": {
+   "model.safetensors": "455da5c7e4742b1dc7e117b8146ac66fde74e591ce8817976959d5f9668210c2"
+  }
+ },
+ "1808": {
+  "path": "/root/dense/runs/main/step1808",
+  "weights_sha256": {
+   "model.safetensors": "5dd57fa48d7a29f4d8664e484a65d2b60e6e1ea02b9b4b73b7baa34cdec1b981"
+  }
+ },
+ "1824": {
+  "path": "/root/dense/runs/main/step1824",
+  "weights_sha256": {
+   "model.safetensors": "2adb735825ed35c237aedf35e45b629cdb74aa51f673e18a5efaa9b00eba9d39"
+  }
+ },
+ "1840": {
+  "path": "/root/dense/runs/main/step1840",
+  "weights_sha256": {
+   "model.safetensors": "bdfda280a4eb03739b601c65a0d8a429ca08d351611ed846240b5093d8238093"
+  }
+ },
+ "1856": {
+  "path": "/root/dense/runs/main/step1856",
+  "weights_sha256": {
+   "model.safetensors": "0e552167098b0e16ed1afb5c98dcda27efc6f88621334ab11ad3b61a24f674ad"
+  }
+ },
+ "1872": {
+  "path": "/root/dense/runs/main/step1872",
+  "weights_sha256": {
+   "model.safetensors": "87a681e3c7874e77d12ef3d39b3f55b9c138fa5cc039af988b2e229a7994a2bd"
+  }
+ },
+ "1888": {
+  "path": "/root/dense/runs/main/step1888",
+  "weights_sha256": {
+   "model.safetensors": "363c22c5a2393db52037273b3eb038c04715dd1714a17b2de165da5fdc8b831d"
+  }
+ },
+ "1904": {
+  "path": "/root/dense/runs/main/step1904",
+  "weights_sha256": {
+   "model.safetensors": "2687350271271fa543e64cbf49649c4d1eb9421299e68b3c8ea1300c90bedd7e"
+  }
+ },
+ "1920": {
+  "path": "/root/dense/runs/main/step1920",
+  "weights_sha256": {
+   "model.safetensors": "1c100eccf1f6f537298384206ce45db625282905f3d7eb26617561e660b4e42a"
+  }
+ },
+ "1936": {
+  "path": "/root/dense/runs/main/step1936",
+  "weights_sha256": {
+   "model.safetensors": "56a656e4ba5010e94e84e1bfc935bcd9f721d6c7322a5f01273693a179e11483"
+  }
+ },
+ "1952": {
+  "path": "/root/dense/runs/main/step1952",
+  "weights_sha256": {
+   "model.safetensors": "cb9ae9422c40138fc6e2d58616262f9489fde94781cbdb129c0d1dbd5ff2573e"
+  }
+ },
+ "1968": {
+  "path": "/root/dense/runs/main/step1968",
+  "weights_sha256": {
+   "model.safetensors": "ef0c17c2a0094cdc35be0f664e980aa89b579ecb4c82391d9c52e89615832b91"
+  }
+ },
+ "1984": {
+  "path": "/root/dense/runs/main/step1984",
+  "weights_sha256": {
+   "model.safetensors": "4311270e35eaa2095483e34185ba5744ce4850df32c067adbb240cb62d062e22"
+  }
+ },
+ "2000": {
+  "path": "/root/dense/runs/main/step2000",
+  "weights_sha256": {
+   "model.safetensors": "024454ac104a227a0799b0690ffca4d74e4129823aca7077ad0ebc1c5c62f8ac"
+  }
+ },
+ "2016": {
+  "path": "/root/dense/runs/main/step2016",
+  "weights_sha256": {
+   "model.safetensors": "53a6b0ebf23af11cfe9ba52e64502eb5aaefa456d20cdb2b895782c518877073"
+  }
+ },
+ "2032": {
+  "path": "/root/dense/runs/main/step2032",
+  "weights_sha256": {
+   "model.safetensors": "ac606cc30f8dc56885a5fe5f8eff3f6c0c312c6c599d19f2b1183cced6009208"
+  }
+ },
+ "2048": {
+  "path": "/root/dense/runs/main/step2048",
+  "weights_sha256": {
+   "model.safetensors": "f38e4fe6d239efc67036230739541f2ee52b3c00b6e8317237d569d6276e9190"
+  }
+ },
+ "2112": {
+  "path": "/root/dense/runs/main/step2112",
+  "weights_sha256": {
+   "model.safetensors": "ba0c142beb10c9a3a3da0c1950d57e9619524319feeefcd9e9728cd97abb75d1"
+  }
+ },
+ "2176": {
+  "path": "/root/dense/runs/main/step2176",
+  "weights_sha256": {
+   "model.safetensors": "23c88b4750742a4361dce0917c3232d19a4052160d496930723d84a951ee2de5"
+  }
+ },
+ "2240": {
+  "path": "/root/dense/runs/main/step2240",
+  "weights_sha256": {
+   "model.safetensors": "e71a773805a27a770d7ea3a06607d48f0c3e132236a2115f1bd94fa979022f73"
+  }
+ },
+ "2304": {
+  "path": "/root/dense/runs/main/step2304",
+  "weights_sha256": {
+   "model.safetensors": "c508c3e2acdc84f8769127d6c3995c3fabd3a7cad85c5b6adf96850df03153b6"
+  }
+ },
+ "2368": {
+  "path": "/root/dense/runs/main/step2368",
+  "weights_sha256": {
+   "model.safetensors": "fd0fc846555c63b894cb8391cc381b64602ffb39f5db0a0496b20759d4cab143"
+  }
+ },
+ "2432": {
+  "path": "/root/dense/runs/main/step2432",
+  "weights_sha256": {
+   "model.safetensors": "559582d529f48f954e6fea6eb6c96741fa49ebb2dcc7eb770833fac4d21c2efa"
+  }
+ },
+ "2496": {
+  "path": "/root/dense/runs/main/step2496",
+  "weights_sha256": {
+   "model.safetensors": "4177aaf5bd112e50af1166398c3843772dad167107c654be784c6211ee492dfb"
+  }
+ },
+ "2560": {
+  "path": "/root/dense/runs/main/step2560",
+  "weights_sha256": {
+   "model.safetensors": "fc1da33197428f7cdad738972c19776eb4bd5c6e69f0fa2fe25f7fa39c350298"
+  }
+ },
+ "2624": {
+  "path": "/root/dense/runs/main/step2624",
+  "weights_sha256": {
+   "model.safetensors": "44b718f7195cf0d04d04a4e7a525f14c1b676bfdfe84b4cb285f5e4be3b78c1d"
+  }
+ },
+ "2688": {
+  "path": "/root/dense/runs/main/step2688",
+  "weights_sha256": {
+   "model.safetensors": "2ee2cb72327f820763f350f6ce6059da974178505b17e1584423979407e02253"
+  }
+ },
+ "2752": {
+  "path": "/root/dense/runs/main/step2752",
+  "weights_sha256": {
+   "model.safetensors": "c9e5d88845358ba59289cd539d1ca88ad00c634181fe7b1325fc217ac8841f33"
+  }
+ },
+ "2816": {
+  "path": "/root/dense/runs/main/step2816",
+  "weights_sha256": {
+   "model.safetensors": "1552faaeaf953200e0dd52d5e0ab2d3aeb845357624ad77d9cf568d216d69cf4"
+  }
+ },
+ "2880": {
+  "path": "/root/dense/runs/main/step2880",
+  "weights_sha256": {
+   "model.safetensors": "6cfb9116cbb7beb2f5abad9992dd49a15a0e8b94f4de424d14875058c727552c"
+  }
+ },
+ "2944": {
+  "path": "/root/dense/runs/main/step2944",
+  "weights_sha256": {
+   "model.safetensors": "21925a95906ba8610c6c8ecf3da6650e9651562536f19c8f37de8f5ec03024af"
+  }
+ },
+ "3000": {
+  "path": "/root/dense/runs/main/step3000",
+  "weights_sha256": {
+   "model.safetensors": "22b12c0eae5f3fd4d10bcc0d972eab156ae4dbc2b818f28bb768f97bb5ca8589"
+  }
+ },
+ "3008": {
+  "path": "/root/dense/runs/main/step3008",
+  "weights_sha256": {
+   "model.safetensors": "22428bc8439aa08e06c43b2a5199c5c6e4a21617702d0f49c08615f080bf288f"
+  }
+ },
+ "3072": {
+  "path": "/root/dense/runs/main/step3072",
+  "weights_sha256": {
+   "model.safetensors": "6ce7edafd50477d5553e1cdacc40de80e586f68af0605c3742cf36683e724d24"
+  }
+ },
+ "3136": {
+  "path": "/root/dense/runs/main/step3136",
+  "weights_sha256": {
+   "model.safetensors": "f8b0d2052ae8a77581de00839da230cc491fb24db6da8314ef969f0f143f28c8"
+  }
+ },
+ "3200": {
+  "path": "/root/dense/runs/main/step3200",
+  "weights_sha256": {
+   "model.safetensors": "4649da17d7b9239992f0e6bded9a76bcfa45c3010cb57e80bce8e0d89f3307e2"
+  }
+ },
+ "3264": {
+  "path": "/root/dense/runs/main/step3264",
+  "weights_sha256": {
+   "model.safetensors": "e840b011b6e93938d76ad195b156899371812dade4ce3e13cc281cccd5d997f3"
+  }
+ },
+ "3328": {
+  "path": "/root/dense/runs/main/step3328",
+  "weights_sha256": {
+   "model.safetensors": "f6602a88d0336acd2de8131637a82dab9adf5ef0d234e1076ea186059d65d6d2"
+  }
+ },
+ "3392": {
+  "path": "/root/dense/runs/main/step3392",
+  "weights_sha256": {
+   "model.safetensors": "9a5555e791f4136b6128252dd2762da3eb113398a504484408f22eeb98fdc14e"
+  }
+ },
+ "3456": {
+  "path": "/root/dense/runs/main/step3456",
+  "weights_sha256": {
+   "model.safetensors": "ac5b7085b9085c471852079c06b583b302f52041fbf067f314f5ce90bba55391"
+  }
+ },
+ "3520": {
+  "path": "/root/dense/runs/main/step3520",
+  "weights_sha256": {
+   "model.safetensors": "2014cea9b0f9d78244f3971d2a0c533c37d72ebd5601ce5df9fe5204f487a337"
+  }
+ },
+ "3584": {
+  "path": "/root/dense/runs/main/step3584",
+  "weights_sha256": {
+   "model.safetensors": "233f0a489932793d9ec599cdd00ac2c7c1c138ea3384da047cd7244c05633ad8"
+  }
+ },
+ "3648": {
+  "path": "/root/dense/runs/main/step3648",
+  "weights_sha256": {
+   "model.safetensors": "836c4d0a26ed343ad70fbc239b8e9206fda1f5ce261219e824882ba81836fc81"
+  }
+ },
+ "3712": {
+  "path": "/root/dense/runs/main/step3712",
+  "weights_sha256": {
+   "model.safetensors": "465c5945ef128f6d653fbd841017ab86546d3ec7034344ea15009a3419c3f362"
+  }
+ },
+ "3776": {
+  "path": "/root/dense/runs/main/step3776",
+  "weights_sha256": {
+   "model.safetensors": "0b26616b338981bb533a789544c5e31d5d27be09a056c3c8e46be4b29fc53907"
+  }
+ },
+ "3840": {
+  "path": "/root/dense/runs/main/step3840",
+  "weights_sha256": {
+   "model.safetensors": "d44d07aeff591400ba5cea562d8dbd1e777119b2406858295d0289ab0c33673f"
+  }
+ },
+ "3904": {
+  "path": "/root/dense/runs/main/step3904",
+  "weights_sha256": {
+   "model.safetensors": "0555cd471b0bf85d84a7fcef93843dd0e6a6e47356054c2dc6ad4164dc8bcc51"
+  }
+ },
+ "3968": {
+  "path": "/root/dense/runs/main/step3968",
+  "weights_sha256": {
+   "model.safetensors": "cdc4a9a9cd8393d82b66c8e2ce3fe5fced897f91f596d2aeafd7b1278bb32586"
+  }
+ },
+ "4000": {
+  "path": "/root/dense/runs/main/step4000",
+  "weights_sha256": {
+   "model.safetensors": "918e481391a1af0401ff8348710fef2d5fe1dc19c212e73cbf9b69525972f392"
+  }
+ },
+ "4032": {
+  "path": "/root/dense/runs/main/step4032",
+  "weights_sha256": {
+   "model.safetensors": "8dd66369896921a36969eff1c4b5bba7588747bdea8b8258d68c4d05488330e6"
+  }
+ },
+ "4096": {
+  "path": "/root/dense/runs/main/step4096",
+  "weights_sha256": {
+   "model.safetensors": "d144bb66b23d9762288e257971a02d1963c6ce4697638cff9dcd9e71dd9d833d"
+  }
+ }
+}

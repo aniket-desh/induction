@@ -1,0 +1,55 @@
+{
+ "model": "meta-llama/Llama-3.1-8B",
+ "manifest": "experiments/llama-demos/manifest",
+ "out": "/workspace/persistence/induction/experiments/llama-demos/singlesrc",
+ "n": null,
+ "batch": 16,
+ "device": "cuda",
+ "dtype": "bfloat16",
+ "tokenizer": null,
+ "model_commit": "d04e592bb4f6aa9cfee91e2e20afa771667e1d4b",
+ "n_families": {
+  "natural_decoy-first_q128_d32": 2048,
+  "random_decoy-first_q128_d32": 2048
+ },
+ "conditions": [
+  "match-B",
+  "match-C",
+  "control-B",
+  "control-C",
+  "norepeat-B",
+  "norepeat-C"
+ ],
+ "bos_id": 128000,
+ "vocab_logits": 128256,
+ "logit_check": {
+  "max_abs_diff": 0.060001373291015625,
+  "tol": 0.292015625,
+  "max_abs_logit": 18.625,
+  "passed": true
+ },
+ "manifest_meta": {
+  "tokenizer": "/workspace/.cache/huggingface/hub/models--meta-llama--Llama-3.1-8B/snapshots/d04e592bb4f6aa9cfee91e2e20afa771667e1d4b/",
+  "seed": 20261201,
+  "dataset_commit": "3be90335b66f24456a5d6659d9c8d208c0357119",
+  "pool_info": {
+   "band": [
+    1000,
+    11000
+   ],
+   "size": 10000,
+   "n_candidates": 100988,
+   "count_at_band_lo": 3147,
+   "count_at_band_hi": 270,
+   "tokens_counted": 30256539,
+   "val_docs_counted": 22016
+  }
+ },
+ "torch": "2.8.0+cu128",
+ "transformers": "5.25.1",
+ "numpy": "2.5.2",
+ "python": "3.12.3",
+ "host": "b04a0498c8af",
+ "gpu": "NVIDIA A40",
+ "wall_s": 505.117374420166
+}

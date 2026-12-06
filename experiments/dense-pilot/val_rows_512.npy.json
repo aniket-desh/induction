@@ -1,0 +1,10 @@
+{
+ "repo": "monology/pile-uncopyrighted",
+ "revision": "3be90335b66f24456a5d6659d9c8d208c0357119",
+ "file": "val.jsonl.zst",
+ "documents_read": 759,
+ "rows": 512,
+ "row_len": 2049,
+ "tokenizer": "EleutherAI/pythia-70m",
+ "sha256": "7d32ac5cb768e5c011ee9af69dd2f2934911cc385cffde8dd179b474ed2fd845"
+}

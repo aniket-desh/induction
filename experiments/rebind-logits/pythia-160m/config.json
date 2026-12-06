@@ -1,0 +1,34 @@
+{
+ "model": "EleutherAI/pythia-160m",
+ "out": "experiments/rebind-logits/pythia-160m",
+ "n1": "1,2,4,8,16",
+ "n2": 16,
+ "n": 300,
+ "gap": "2,6",
+ "batch": 16,
+ "seed": 0,
+ "device": "cpu",
+ "dtype": "float32",
+ "revision": null,
+ "commit": "50f5173d932e8e61f858120bcb800b97af589f46",
+ "torch": "2.15.0+cpu",
+ "transformers": "5.25.1",
+ "numpy": "2.5.5",
+ "bos": 0,
+ "pool_size": 16106,
+ "n_rows": 68100,
+ "n_prompts": 1500,
+ "checks": {
+  "unembed_maxdiff": 0.0,
+  "padding_maxdiff": 0.00250244140625,
+  "padding_logit_scale": 837.966552734375,
+  "padding_reldiff": 2.986326122545422e-06,
+  "null": {
+   "n": 1500,
+   "mean": -0.0299384765625,
+   "se": 0.05484654973854155,
+   "z": -0.5458588863879208
+  }
+ },
+ "wall_s": 738.4923973083496
+}

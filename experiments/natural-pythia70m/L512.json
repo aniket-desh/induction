@@ -1,0 +1,93 @@
+{
+ "config": {
+  "files": [
+   "/root/natdata/val.jsonl.zst",
+   "/root/natdata/test.jsonl.zst"
+  ],
+  "tokenizer": "/root/natdata/tokenizer.json",
+  "ctx": 512,
+  "n_docs": 8192,
+  "max_doc_tokens": 2048,
+  "max_pool_docs": 100000,
+  "seed": 0,
+  "out": "/workspace/persistence/induction/runs/natural-pythia70m/L512"
+ },
+ "stats": {
+  "docs_scanned": 20348,
+  "docs_too_short": 11829,
+  "sites_scanned": 6772909,
+  "sites_repeat": 1006749,
+  "sites_nonrepeat": 4421269,
+  "docs_no_repeat": 293,
+  "docs_no_nonrepeat": 34,
+  "event_docs_scan_end": 20348,
+  "pool_docs_read": 100001,
+  "events_dropped_no_ident_target": 1,
+  "events_kept": 8191,
+  "ident_other_doc": 1777,
+  "first_occurrence_available": 3594,
+  "seconds": 66.9
+ },
+ "composition_scanned": {
+  "PubMed Abstracts": 3355,
+  "Github": 2107,
+  "StackExchange": 3344,
+  "Enron Emails": 112,
+  "FreeLaw": 570,
+  "USPTO Backgrounds": 1278,
+  "Pile-CC": 6061,
+  "Wikipedia (en)": 1994,
+  "PubMed Central": 650,
+  "HackerNews": 147,
+  "Gutenberg (PG-19)": 9,
+  "DM Mathematics": 213,
+  "NIH ExPorter": 204,
+  "ArXiv": 279,
+  "Ubuntu IRC": 3,
+  "EuroParl": 16,
+  "PhilPapers": 6
+ },
+ "composition_selected": {
+  "StackExchange": 1337,
+  "Github": 1085,
+  "FreeLaw": 423,
+  "USPTO Backgrounds": 659,
+  "Wikipedia (en)": 702,
+  "PubMed Central": 573,
+  "Pile-CC": 2685,
+  "HackerNews": 68,
+  "Gutenberg (PG-19)": 9,
+  "DM Mathematics": 213,
+  "NIH ExPorter": 44,
+  "ArXiv": 267,
+  "PubMed Abstracts": 83,
+  "Ubuntu IRC": 3,
+  "Enron Emails": 22,
+  "EuroParl": 13,
+  "PhilPapers": 6
+ },
+ "composition_ident_other": {
+  "Pile-CC": 557,
+  "NIH ExPorter": 10,
+  "USPTO Backgrounds": 117,
+  "Github": 253,
+  "FreeLaw": 115,
+  "Wikipedia (en)": 148,
+  "StackExchange": 280,
+  "PubMed Central": 155,
+  "PubMed Abstracts": 9,
+  "ArXiv": 66,
+  "HackerNews": 14,
+  "DM Mathematics": 42,
+  "Enron Emails": 4,
+  "EuroParl": 4,
+  "PhilPapers": 1,
+  "Gutenberg (PG-19)": 1,
+  "Ubuntu IRC": 1
+ },
+ "file_sha256": {
+  "/root/natdata/val.jsonl.zst": "db5e5d1532bf8dc33a6589b50ecba1a8c96f7b4b9cb343d168e603c393007c26",
+  "/root/natdata/test.jsonl.zst": "a6cafe820e9c350af95b57ec75d35d7c8b479de2eb87caabe6fb6b567e639c3a"
+ },
+ "manifest_sha256": "129b9e0090b15a3e8067538c53a725901f645326f74ac894f64df374ce882f01"
+}

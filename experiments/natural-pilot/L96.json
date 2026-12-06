@@ -1,0 +1,91 @@
+{
+ "config": {
+  "files": [
+   "/root/natdata/val.jsonl.zst",
+   "/root/natdata/test.jsonl.zst"
+  ],
+  "tokenizer": "/root/natdata/tokenizer.json",
+  "ctx": 96,
+  "n_docs": 16384,
+  "max_doc_tokens": 1024,
+  "max_pool_docs": 100000,
+  "seed": 0,
+  "out": "/workspace/persistence/induction/runs/natural-pilot/L96"
+ },
+ "stats": {
+  "docs_scanned": 19104,
+  "sites_scanned": 8141967,
+  "sites_repeat": 740753,
+  "sites_nonrepeat": 6577791,
+  "docs_too_short": 1493,
+  "docs_no_repeat": 1205,
+  "docs_no_nonrepeat": 22,
+  "event_docs_scan_end": 19104,
+  "pool_docs_read": 24774,
+  "events_dropped_no_ident_target": 0,
+  "events_kept": 16384,
+  "ident_other_doc": 1888,
+  "seconds": 27.7
+ },
+ "composition_scanned": {
+  "PubMed Abstracts": 3146,
+  "Github": 1977,
+  "StackExchange": 3138,
+  "Enron Emails": 108,
+  "FreeLaw": 537,
+  "USPTO Backgrounds": 1204,
+  "Pile-CC": 5700,
+  "Wikipedia (en)": 1866,
+  "PubMed Central": 606,
+  "HackerNews": 137,
+  "Gutenberg (PG-19)": 7,
+  "DM Mathematics": 199,
+  "NIH ExPorter": 190,
+  "ArXiv": 267,
+  "Ubuntu IRC": 3,
+  "EuroParl": 14,
+  "PhilPapers": 5
+ },
+ "composition_selected": {
+  "PubMed Abstracts": 2653,
+  "StackExchange": 2967,
+  "Enron Emails": 68,
+  "Github": 1684,
+  "FreeLaw": 459,
+  "USPTO Backgrounds": 1121,
+  "Wikipedia (en)": 1531,
+  "PubMed Central": 559,
+  "Pile-CC": 4586,
+  "HackerNews": 97,
+  "Gutenberg (PG-19)": 7,
+  "DM Mathematics": 199,
+  "NIH ExPorter": 172,
+  "ArXiv": 259,
+  "Ubuntu IRC": 3,
+  "EuroParl": 14,
+  "PhilPapers": 5
+ },
+ "composition_ident_other": {
+  "Github": 183,
+  "StackExchange": 331,
+  "PubMed Abstracts": 308,
+  "Pile-CC": 508,
+  "PubMed Central": 93,
+  "Wikipedia (en)": 188,
+  "USPTO Backgrounds": 122,
+  "FreeLaw": 54,
+  "NIH ExPorter": 23,
+  "ArXiv": 35,
+  "DM Mathematics": 18,
+  "Gutenberg (PG-19)": 2,
+  "PhilPapers": 1,
+  "EuroParl": 2,
+  "HackerNews": 15,
+  "Enron Emails": 5
+ },
+ "file_sha256": {
+  "/root/natdata/val.jsonl.zst": "db5e5d1532bf8dc33a6589b50ecba1a8c96f7b4b9cb343d168e603c393007c26",
+  "/root/natdata/test.jsonl.zst": "a6cafe820e9c350af95b57ec75d35d7c8b479de2eb87caabe6fb6b567e639c3a"
+ },
+ "manifest_sha256": "576040be3158ec874779b5bf6deb614bfc40ec0c00b5d79b9258196b54b9c4d1"
+}
