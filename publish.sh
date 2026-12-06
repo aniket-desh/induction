@@ -14,18 +14,22 @@ DST=/workspace/induction-public
 REMOTE=https://github.com/aniket-desh/induction.git
 
 mkdir -p "$DST"
-[ -d "$DST/.git" ] || { git -C "$DST" init -q -b main; git -C "$DST" remote add origin "$REMOTE"; }
+if [ ! -d "$DST/.git" ]; then
+  git -C "$DST" init -q -b main; git -C "$DST" remote add origin "$REMOTE"
+  # GitHub's no-reply address: commits are attributed to the account without publishing a personal email
+  git -C "$DST" config user.name aniket-desh; git -C "$DST" config user.email aniket-desh@users.noreply.github.com
+fi
 TMP=$(mktemp -d); trap 'rm -rf "$TMP"' EXIT
-git -C "$SRC" archive HEAD induction | tar -x -C "$TMP"
-
-rsync -a --delete --prune-empty-dirs --max-size=1m --exclude='.git/' \
-  --exclude='/coordination/' --exclude='/status/' --exclude='/refs/' --exclude='/motivation/' --exclude='/runs/' \
-  --exclude='/HANDOFF.md' --exclude='/BRIEF.md' --exclude='/zulip_reply.md' --exclude='__pycache__/' \
-  --include='*/' --include='*.py' --include='*.sh' --include='*.md' --include='requirements.txt' --include='*.json' \
-  --exclude='*' "$TMP/induction/" "$DST/"
-# figures have no size limit
-rsync -a --delete --prune-empty-dirs --exclude='.git/' --exclude='/refs/' --exclude='/motivation/' \
-  --include='*/' --include='*.png' --include='*.pdf' --exclude='*' "$TMP/induction/" "$DST/"
+mkdir "$TMP/src" "$TMP/out"
+git -C "$SRC" archive HEAD induction | tar -x -C "$TMP/src"
+EX=(--exclude='/coordination/' --exclude='/status/' --exclude='/refs/' --exclude='/motivation/' --exclude='/runs/'
+    --exclude='/HANDOFF.md' --exclude='/BRIEF.md' --exclude='/zulip_reply.md' --exclude='__pycache__/')
+# text: code, write-ups, small JSON (1 MB limit); figures: no size limit
+rsync -a --prune-empty-dirs --max-size=1m "${EX[@]}" --include='*/' --include='*.py' --include='*.sh' --include='*.md' \
+  --include='requirements.txt' --include='*.json' --exclude='*' "$TMP/src/induction/" "$TMP/out/"
+rsync -a --prune-empty-dirs "${EX[@]}" --include='*/' --include='*.png' --include='*.pdf' --exclude='*' \
+  "$TMP/src/induction/" "$TMP/out/"
+rsync -a --delete --exclude='/.git/' "$TMP/out/" "$DST/"
 
 cd "$DST"
 git add -A
