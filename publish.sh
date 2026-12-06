@@ -7,7 +7,8 @@
 # working tree never leave. It mirrors: *.py, *.sh, *.md, *.png, *.pdf, requirements.txt and *.json under 1 MB.
 # It leaves out, because the target is world-readable: coordination/, status/ and HANDOFF.md (session handoffs,
 # spend notes), refs/ (a paper PDF), motivation/ (a chat screenshot), BRIEF.md (names collaborators and their
-# unpublished observation), zulip_reply.md, logs, *.txt, and all arrays (*.npz, *.npy, *.jsonl, *.tsv, runs/).
+# unpublished observation), zulip_reply.md, logs, *.txt, and arrays (*.npz, *.npy, *.jsonl, *.tsv, runs/), except the
+# two prompt manifests (results/pythia/manifest/, experiments/llama-demos/manifest/; about 20 MB), which the runners read.
 set -euo pipefail
 SRC=/workspace/persistence
 DST=/workspace/induction-public
@@ -29,6 +30,9 @@ rsync -a --prune-empty-dirs --max-size=1m "${EX[@]}" --include='*/' --include='*
   --include='requirements.txt' --include='*.json' --exclude='*' "$TMP/src/induction/" "$TMP/out/"
 rsync -a --prune-empty-dirs "${EX[@]}" --include='*/' --include='*.png' --include='*.pdf' --exclude='*' \
   "$TMP/src/induction/" "$TMP/out/"
+# prompt manifests (token pools and prompt families the runners read), so the code runs from a clone
+rsync -a --prune-empty-dirs --include='*/' --include='/results/pythia/manifest/*' \
+  --include='/experiments/llama-demos/manifest/*' --exclude='*' "$TMP/src/induction/" "$TMP/out/"
 rsync -a --delete --exclude='/.git/' "$TMP/out/" "$DST/"
 
 cd "$DST"
