@@ -1,16 +1,18 @@
 # Status: spread-70m / spread-llama / spread-160m
 
 Plan: `coordination/prompt-spread.md`, approved 2026-12-06 ("if A results are solid, proceed with B and C").
+**All three stages are done, written up, committed and published. No workers are running.**
 
-**Projected project total:** about $1,706 before this work. Caps raised on 2026-12-06 16:25 UTC (relayed user
-instruction): A $10, B $3, C $20, whole plan at most $33, project total under $1,750. Current projection: A $6.06, so
-about $1,712, plus B (at most $3) and C (at most $20): at most $1,735.
+**Spend:** A $6.06, B $0.17, C $20.35 (orch estimates), $26.58 in total against the raised limits ($10, $3, $21;
+whole plan at most $33). Induction project total about $1,733, under the $1,750 cap.
 
-| stage | experiment | state | spend |
+| stage | experiment | result | spend |
 |---|---|---|---|
-| A | spread-70m (pythia-70m, 154 checkpoints) | done; gate passed ([README](README.md)) | $6.06 |
-| B | spread-llama (Llama-3.1-8B, final weights) | run done (all checks pass), worker deleted; write-up in progress | ~$0.3 |
-| C | spread-160m (pythia-160m, 154 checkpoints) | H100 (236sivc0ottx5n) from the end since 18:48, L40S (hijtmi1s236yer) from the front since 18:50 | at most $19.73 |
+| A | spread-70m (pythia-70m, 154 checkpoints) | gate passed: after layer 3 at step 1000, Q at the query 2.28 [2.22, 2.33] random / 2.56 [2.52, 2.61] natural, 257x / 474x Q at q - 1; Q(0) 1.1e-7; all checks pass ([README](README.md)) | $6.06 |
+| B | spread-llama (Llama-3.1-8B, final weights) | Q at the query steps up after decoder layer 2: 0.0134 / 0.0198, 74x / 94x Q at q - 1; float32 check reported ([README](../spread-llama/README.md)) | $0.17 |
+| C | spread-160m (pythia-160m, 154 checkpoints) | prediction supported: jump layer 4 at step 1000 and 5 at step 143000 in both cells (32/32); natural filler unstable late (layer 8 at most late checkpoints) ([README](../spread-160m/README.md)) | $20.35 |
+
+Publishing: `bash induction/publish.sh` pushed after each stage's commit (the dry run succeeded each time).
 
 ## Log
 
@@ -57,7 +59,35 @@ about $1,712, plus B (at most $3) and C (at most $20): at most $1,735.
   $23; amendment 1 moves C to H100-from-the-end plus L40S-from-the-front, H100 finished by 22:04 UTC at the latest,
   stage worst case $19.73.
 
+- 18:51 UTC: stage B written up, committed, published. Headline: Q at the query steps up at hidden state 3 (after
+  decoder layer 2), 0.0134 [0.0129, 0.0138] random and 0.0198 [0.0188, 0.0209] natural, 74x and 94x Q at q - 1;
+  float32 moves Q by 0.7% (median) and Qnull on random filler by 30% (a bfloat16 rounding floor; both reported).
+
+- 18:55 UTC: C's L40S passes its checks (281 s per checkpoint) and agrees with the H100 at step 1000 (4.9e-5). At the
+  22:04 H100 stop about 6 mid-training checkpoints may be left undone when the L40S reaches its cap; they will be
+  listed. The prediction steps are already done: the jump layer is 4 at step 1000 and 5 at step 143000 in both
+  primary cells (32/32 replicates), i.e. supported.
+
+- 19:13 UTC: the user said "yeah let the L40S run past the cap" (relayed); a pod's cap can't be extended, so C's
+  amendment 2 adds a second L40S (1.15 h cap, $1.25) on the steps around the expected meeting point. Stage C worst
+  case $20.98; project total at most about $1,733.
+
+- 20:16 UTC: C's second L40S did 12 middle steps and is deleted ($0.3); 71/154 steps done; the H100 and the first
+  L40S restarted on the 83 left (about 1.9 h together).
+
+- 20:46 UTC (planning-session note on thin margin): rates since the restart are H100 30/h, L40S 13/h, so the last
+  steps would land about 15 min before the first L40S's cap. Decision (amendment 3): a third L40S on 30 steps around
+  the expected meeting point (1.3 h cap, $1.42), and the H100 stops by 21:45 instead of 22:04. Stage worst case
+  $20.83. The first launch attempt placed no pod; the retry (L40S or RTX 4090 allowed) got an L40S at 20:53.
+
+- 21:46 UTC: 144/154 covered; H100 finished (87 steps) and deleted; the two L40S restarted on the last 10 (first
+  L40S expected to finish about 22:20).
+
+- 22:19 UTC: all 154 C checkpoints covered (H100 87, L40S 44 + 12 + 11, no duplicates); all workers finished and
+  deleted; merged into `induction/runs/spread-160m/`; analysis, figures, write-up. Stage A's summary was regenerated
+  with the same code (differences and raw arrays stored at q and s only, to keep C's summary under 30 MB; no number
+  changes).
+
 ## Next
 
-Write up B and publish. Stop C's workers when they meet (expected about 21:45-22:05 UTC), merge, analyse, write up,
-publish, finish this status.
+Nothing; the plan is complete. Not done here: no experiments beyond A, B and C, as the plan says.

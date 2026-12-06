@@ -1,16 +1,19 @@
 ---
 name: spread-160m
 title: Key-dependent spread of a source-token swap through pythia-160m activations at all 154 checkpoints
-status: approved
-gpu: NVIDIA L40S
+status: done
+gpu: NVIDIA L40S,NVIDIA GeForce RTX 4090
 count: 1
-min_gpu_gb: 44
-hours: 4
-budget_usd: 4.5
+min_gpu_gb: 24
+hours: 1.3
+budget_usd: 1.45
 disk_gb: 100
 data:
 secrets:
 approved_utc: 2026-12-06T18:33:49Z
+result: supported
+finished_utc: 2026-12-06T22:26:30Z
+writeup: induction/experiments/spread-160m/README.md
 ---
 
 # Key-dependent spread of a source-token swap through pythia-160m activations at all 154 checkpoints
@@ -109,6 +112,20 @@ On the coordinator: `python -m spread.plot --summary experiments/spread-160m/sum
 experiments/spread-160m/figures --model pythia-160m --sites resid_post_3,resid_post_4,resid_post_5,resid_post_6`,
 the write-up comparing with 70m.
 
+Third worker (amendment 2), a second L40S on the middle of the step list:
+
+```bash
+set -euo pipefail
+E=$PWD/$EXP_DIR
+cd induction
+pip install -q --break-system-packages -r pythia/requirements.txt
+python3 -m spread.run --source EleutherAI/pythia-160m --out runs/spread-160m --order given --steps $(cat $E/l40s2_steps.txt) 2>&1 \
+    | grep -v --line-buffered Warning | tee $E/run_l40s2.log
+```
+
+Fourth worker (amendment 3), a third L40S on the middle of the remaining list: as the third worker's command, with
+`l40s3_steps.txt` and `run_l40s3.log`.
+
 ## Expected outputs
 
 As stage A: logs, `checks_worker.{json,log}`, `summary/` (under 30 MB; `gate.json` and `tables.md` are written by the
@@ -183,7 +200,50 @@ the jump-layer operationalisation of the plan's prediction, stated above with ho
    (checks 1-4) on a step written to a separate folder, and the same step compared with the H100's with
    `experiments/spread-70m/compare_workers.py` (tolerance as in stage A). `spread.analyze` then runs on the
    coordinator over the merged steps. Nothing in the method, the checks or the criteria changes.
+   *Run note.* `h100_steps.txt` was built with `tac` from a file without a final newline, so its first entry fused
+   138000 and 74000 into one invalid step, which failed after a 3-minute download attempt; the H100 went on with the
+   other 149 steps. Both steps are on the L40S's list, and the merge checks that every step is covered.
+   *18:55 UTC.* L40S: 49/49 checks pass at step 1000 (281 s per checkpoint, slower than the 170 s estimated); its
+   step 1000 agrees with the H100's to within 4.9e-5 relative, inside the 1e-4 tolerance, with I within 0.17 of check
+   3's tolerance (`compare_h100_l40s_step1000.json`). At 121 s and 281 s per checkpoint the two cover about one step
+   per 84 s, so at the 22:04 H100 stop about 15 steps will remain and the L40S can do about 9 before its cap (22:47);
+   the spend bound is kept and any step still missing is listed, as "Success and failure criteria" allows.
+2. **2026-12-06 19:15 UTC, a second L40S for the middle of the list (user instruction).** Told that about 6
+   mid-training checkpoints would be left undone at the caps and that covering them would cost about $0.50 more on
+   an L40S, putting the stage slightly over $20, the user replied (relayed by the planning session at 19:12 UTC):
+   "yeah let the L40S run past the cap". The planning session reads this as a stage limit of up to $21; the H100
+   stop at 22:04 UTC stays. A running pod's cap can't be extended, so a second L40S (the launch block above now
+   describes it: $1.09/h, 1.15 h cap, $1.25) runs the steps around the expected meeting point of the other two,
+   from position 52 of `front_order.txt` outward (`l40s2_steps.txt`, 24 steps; it does about 14 in its cap).
+   Worst case for the stage: H100 $15.37 + first L40S $4.36 + second L40S $1.25 = $20.98. All workers are finished
+   as soon as every step is covered. Nothing in the method, the checks or the criteria changes.
+   *Run note, 20:10-20:16 UTC.* The second L40S finished 12 steps (264 s each) and was finished before its cap; its
+   folders were copied from `.orch/incoming/` to `runs/spread-160m-l40s2/`. With 71 of 154 steps done, the H100 and
+   the first L40S were stopped and restarted on the 83 steps none of the three had done (`h100_steps2.txt`, reversed;
+   `l40s_steps2.txt`, forward), since `spread.run` fixes its list at start and would have redone the 12.
+3. **2026-12-06 20:50 UTC, a third L40S, and the H100 stops by 21:45 instead of 22:04 (planning session, within the
+   user's request for all 154).** Since the restart the H100 does 30 checkpoints an hour (122 s each) and the L40S 13
+   (272 s), so the last steps would land about 15 minutes before the first L40S's cap (22:47). A third L40S (the
+   launch block now describes it: 1.3 h cap, $1.42) takes 30 steps around position 25 of `l40s_steps2.txt`, where
+   the other two would meet (`l40s3_steps.txt`). The L40S costs about $0.08 per checkpoint against the H100's $0.15,
+   so the H100 is finished by 21:45 UTC at the latest ($13.95). Worst case for the stage: $13.95 + $4.36 (first
+   L40S) + about $1.10 (second L40S, finished at 20:12) + $1.42 = $20.83, inside the $21 limit. The first launch
+   attempt placed no pod; the retry also allows an RTX 4090 ($0.89/h, 24 GB, similar float32 throughput; this run
+   needs under 20 GB).
+   *Run note, 21:44-21:46 UTC.* With 144 of 154 covered, the H100 was finished as planned (87 complete steps) and the
+   two L40S were restarted on the last 10: the third L40S on 79000, 61000, 125000 (`l40s3_steps2.txt`, its jobs end
+   at about 22:06) and the first on the other 7, then those 3 as a fallback (`l40s_steps3.txt`).
 
 ## Outcome
 
-Not run yet.
+- Run: succeeded. 154/154 checkpoints (H100 87, L40S 44, 12 and 11; none computed twice), summary written (25 MB).
+- Checks: 1-4 pass on the H100 (steps 0, 1000, 143000) and the first L40S (step 1000); the H100 and L40S agree on
+  step 1000 to within 4.9e-5 relative.
+- Prediction: **supported** by the fixed rule. The jump layer is 4 at step 1000 and 5 at step 143000 in both primary
+  cells, 32/32 replicates each. Random filler: layer 4 through step 8000, 5 from 9000 on. Natural filler: layer 4
+  through 18000, then 5, 8 (78 of 143 checkpoints from 1000 on) and 10, and 5 at step 143000 by a narrow margin over
+  layer 8.
+- Q at the query after layer 4 at step 1000: 1.84 [1.80, 1.87] random, 2.20 [2.16, 2.23] natural; 273 and 525 times
+  Q at q - 1; nothing key-dependent at layer 3.
+- Cost: $20.35 (orch estimate) against the user's $21 limit for this stage (amendments 1-3); 18:34-22:19 UTC.
+- Write-up: [README.md](README.md).

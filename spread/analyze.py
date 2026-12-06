@@ -17,7 +17,7 @@ swap's squared displacement as a fraction of the spread between unrelated prompt
 the mean V of the two conditions involved.
 Quantities, axis 'qty': [D_m, D_c, D_n, Q, Qnull]. Each stored as [estimate, lo, hi] with lo/hi the 95% normal
 jackknife interval (pythia.common.jackknife). Differences, axis 'diff': [Q - Q(step 0), Q - Qnull,
-Qnull - Qnull(step 0), D_m - D_c], jackknifed on the paired replicates. I = Delta_match - Delta_control from the
+Qnull - Qnull(step 0), D_m - D_c], jackknifed on the paired replicates, stored at the query and the source only. I = Delta_match - Delta_control from the
 logits, mean over families, same blocks.
 
 Jump layer: the layer l whose output adds most to Q at the query, inc_l = Q(resid_post_l) - Q(resid_post_{l-1})
@@ -122,9 +122,9 @@ def main():
     nC, nT, nS = len(cells), len(steps), len(sites)
     P4 = len(POS)
     ser = {k: np.zeros((nC, nT, P4, nS, 5, 3), np.float32) for k in ("N", "V")}
-    dif = {k: np.zeros((nC, nT, P4, nS, 4, 3), np.float32) for k in ("N", "V")}
+    dif = {k: np.zeros((nC, nT, 2, nS, 4, 3), np.float32) for k in ("N", "V")}     # at [q, s] only (size)
     ratio = {k: np.zeros((nC, nT, 2, nS, 3), np.float32) for k in ("N", "V")}   # Q(q)/Q(q-1), Q(q)/Q(filler mean)
-    raw_q = np.zeros((nC, nT, P4, nS, 5, 3), np.float32)                        # unnormalised, at POS
+    raw_q = np.zeros((nC, nT, 2, nS, 5, 3), np.float32)                         # unnormalised, at [q, s]
     L = nS - 2                                                                    # sites: embedding, L layers, ln_final
     inc = {k: np.zeros((nC, nT, L, 3), np.float32) for k in ("N", "V")}
     jump = {k: np.zeros((nC, nT), np.int16) for k in ("N", "V")}
@@ -140,15 +140,15 @@ def main():
             qs = pos[c]
             r = cell_quantities(z, c, qs[1])
             Iser[ci, ti], Nser[ci, ti] = jk(r["I"]), jk(r["N_emb"])
-            raw_q[ci, ti] = jk(at_positions(r["raw"], *qs))
+            raw_q[ci, ti] = jk(at_positions(r["raw"], *qs)[:, :2])
             for k in ("N", "V"):
                 x = at_positions(r[k], *qs)                                       # (K+1, 4, S, 5)
                 ratio[k][ci, ti] = jk(np.stack([x[:, 0, :, 3] / x[:, 2, :, 3], x[:, 0, :, 3] / x[:, 3, :, 3]], 1))
                 if step == 0:
                     base[(c, k)] = x
                 b = base[(c, k)]
-                d = np.stack([x[..., 3] - b[..., 3], x[..., 3] - x[..., 4], x[..., 4] - b[..., 4],
-                              x[..., 0] - x[..., 1]], -1)
+                d = np.stack([x[:, :2, :, 3] - b[:, :2, :, 3], x[:, :2, :, 3] - x[:, :2, :, 4], x[:, :2, :, 4] - b[:, :2, :, 4],
+                              x[:, :2, :, 0] - x[:, :2, :, 1]], -1)
                 ser[k][ci, ti], dif[k][ci, ti] = jk(x), jk(d)
                 Qq = r[k][:, 3, :, qs[0]]                                         # (K+1, S) Q at the query per site
                 dl = Qq[:, 1:L + 1] - Qq[:, :L]                                   # (K+1, L) increment of layer l

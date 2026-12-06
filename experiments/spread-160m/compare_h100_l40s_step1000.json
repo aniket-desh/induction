@@ -1,0 +1,99 @@
+{
+ "dist/natural_decoy-first_q128_d120": {
+  "max_rel": 6.954321780593947e-06,
+  "zeros": true,
+  "I_max_over_tol": 0.09406736596425416,
+  "passes": true
+ },
+ "dist/natural_decoy-first_q128_d16": {
+  "max_rel": 8.774623851574631e-06,
+  "zeros": true,
+  "I_max_over_tol": 0.09500143600496878,
+  "passes": true
+ },
+ "dist/natural_decoy-first_q128_d2": {
+  "max_rel": 6.479793554416439e-06,
+  "zeros": true,
+  "I_max_over_tol": 0.12626514472412728,
+  "passes": true
+ },
+ "dist/natural_decoy-first_q128_d32": {
+  "max_rel": 1.6450460341148572e-05,
+  "zeros": true,
+  "I_max_over_tol": 0.10164704698720452,
+  "passes": true
+ },
+ "dist/natural_decoy-first_q128_d4": {
+  "max_rel": 8.294825569529474e-06,
+  "zeros": true,
+  "I_max_over_tol": 0.0897927132523821,
+  "passes": true
+ },
+ "dist/natural_decoy-first_q128_d64": {
+  "max_rel": 2.704767428181186e-05,
+  "zeros": true,
+  "I_max_over_tol": 0.09688295633470456,
+  "passes": true
+ },
+ "dist/natural_decoy-first_q128_d8": {
+  "max_rel": 1.1429182702745467e-05,
+  "zeros": true,
+  "I_max_over_tol": 0.14341583941209102,
+  "passes": true
+ },
+ "dist/random_decoy-first_q128_d120": {
+  "max_rel": 1.4446057406260591e-05,
+  "zeros": true,
+  "I_max_over_tol": 0.1490260359241864,
+  "passes": true
+ },
+ "dist/random_decoy-first_q128_d16": {
+  "max_rel": 1.8731991587107526e-05,
+  "zeros": true,
+  "I_max_over_tol": 0.16056531773611302,
+  "passes": true
+ },
+ "dist/random_decoy-first_q128_d2": {
+  "max_rel": 6.044197586426039e-06,
+  "zeros": true,
+  "I_max_over_tol": 0.10876638950769899,
+  "passes": true
+ },
+ "dist/random_decoy-first_q128_d32": {
+  "max_rel": 4.8937498434544116e-05,
+  "zeros": true,
+  "I_max_over_tol": 0.09873318810251287,
+  "passes": true
+ },
+ "dist/random_decoy-first_q128_d4": {
+  "max_rel": 6.928509182257494e-06,
+  "zeros": true,
+  "I_max_over_tol": 0.12670645737046554,
+  "passes": true
+ },
+ "dist/random_decoy-first_q128_d64": {
+  "max_rel": 4.840452251110737e-05,
+  "zeros": true,
+  "I_max_over_tol": 0.14011580677073973,
+  "passes": true
+ },
+ "dist/random_decoy-first_q128_d8": {
+  "max_rel": 1.6008316340388848e-05,
+  "zeros": true,
+  "I_max_over_tol": 0.1270606188570829,
+  "passes": true
+ },
+ "prim/natural_decoy-first_q128_d32": {
+  "max_rel": 8.332764043399738e-06,
+  "zeros": true,
+  "I_max_over_tol": 0.13980528503282993,
+  "passes": true
+ },
+ "prim/random_decoy-first_q128_d32": {
+  "max_rel": 1.2946628934360488e-05,
+  "zeros": true,
+  "I_max_over_tol": 0.17171175514001247,
+  "passes": true
+ },
+ "all_pass": true
+}
