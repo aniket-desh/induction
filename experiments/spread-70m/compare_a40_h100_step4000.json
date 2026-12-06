@@ -1,0 +1,99 @@
+{
+ "dist/natural_decoy-first_q128_d120": {
+  "max_rel": 6.000213951681239e-13,
+  "zeros": true,
+  "I_max_over_tol": 0.0,
+  "passes": true
+ },
+ "dist/natural_decoy-first_q128_d16": {
+  "max_rel": 7.448016200918235e-12,
+  "zeros": true,
+  "I_max_over_tol": 0.0,
+  "passes": true
+ },
+ "dist/natural_decoy-first_q128_d2": {
+  "max_rel": 1.1435545414318502e-11,
+  "zeros": true,
+  "I_max_over_tol": 0.0,
+  "passes": true
+ },
+ "dist/natural_decoy-first_q128_d32": {
+  "max_rel": 3.527699991160344e-12,
+  "zeros": true,
+  "I_max_over_tol": 0.0,
+  "passes": true
+ },
+ "dist/natural_decoy-first_q128_d4": {
+  "max_rel": 4.454812427567972e-12,
+  "zeros": true,
+  "I_max_over_tol": 0.0,
+  "passes": true
+ },
+ "dist/natural_decoy-first_q128_d64": {
+  "max_rel": 1.5533267214033865e-12,
+  "zeros": true,
+  "I_max_over_tol": 0.0,
+  "passes": true
+ },
+ "dist/natural_decoy-first_q128_d8": {
+  "max_rel": 4.109620469389553e-12,
+  "zeros": true,
+  "I_max_over_tol": 0.0,
+  "passes": true
+ },
+ "dist/random_decoy-first_q128_d120": {
+  "max_rel": 8.03584334756692e-13,
+  "zeros": true,
+  "I_max_over_tol": 0.0,
+  "passes": true
+ },
+ "dist/random_decoy-first_q128_d16": {
+  "max_rel": 3.577303431242827e-12,
+  "zeros": true,
+  "I_max_over_tol": 0.0,
+  "passes": true
+ },
+ "dist/random_decoy-first_q128_d2": {
+  "max_rel": 6.3572996261544765e-12,
+  "zeros": true,
+  "I_max_over_tol": 0.0,
+  "passes": true
+ },
+ "dist/random_decoy-first_q128_d32": {
+  "max_rel": 4.588698811451529e-12,
+  "zeros": true,
+  "I_max_over_tol": 0.0,
+  "passes": true
+ },
+ "dist/random_decoy-first_q128_d4": {
+  "max_rel": 4.963457419375192e-12,
+  "zeros": true,
+  "I_max_over_tol": 0.0,
+  "passes": true
+ },
+ "dist/random_decoy-first_q128_d64": {
+  "max_rel": 4.530268892696141e-12,
+  "zeros": true,
+  "I_max_over_tol": 0.0,
+  "passes": true
+ },
+ "dist/random_decoy-first_q128_d8": {
+  "max_rel": 2.7247260248682694e-12,
+  "zeros": true,
+  "I_max_over_tol": 0.0,
+  "passes": true
+ },
+ "prim/natural_decoy-first_q128_d32": {
+  "max_rel": 6.8905344844848494e-12,
+  "zeros": true,
+  "I_max_over_tol": 0.0,
+  "passes": true
+ },
+ "prim/random_decoy-first_q128_d32": {
+  "max_rel": 6.982939005116702e-12,
+  "zeros": true,
+  "I_max_over_tol": 0.0,
+  "passes": true
+ },
+ "all_pass": true
+}

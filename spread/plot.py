@@ -95,16 +95,16 @@ class Summ:
 
 
 def q_lines(ax, S, k, ci, si):
-    """Q at the query (ink), Q at q - 1 and the mean of Q over the filler between s and q (blue, dashed and dotted:
-    the part of Q every position after the source inherits from the key-by-value mixing at the source), Qnull at the
-    query (grey), and Q at the query at step 0 (thin dashed)."""
+    """Q at the query (ink, solid), Q at q - 1 and the mean of Q over the filler between s and q (ink, dashed and
+    dotted: the part of Q every position after the source inherits from the key-by-value mixing at the source),
+    Qnull at the query (grey), and Q at the query at step 0 (thin dashed)."""
     z = S.z[f"ser_{k}"]
     band(ax, S.x, z[ci, :, 0, si, 3], INK, "Q at q")
     if z.shape[2] > 2:
-        band(ax, S.x, z[ci, :, 2, si, 3], BLUE, "Q at q-1", ls="--")
-        ax.plot(S.x, z[ci, :, 3, si, 3, 0], color=BLUE, ls=":", lw=1, label="Q, filler mean")
+        band(ax, S.x, z[ci, :, 2, si, 3], INK, "Q at q-1", ls=(0, (4, 2)))
+        ax.plot(S.x, z[ci, :, 3, si, 3, 0], color=INK, ls=":", lw=1, label="Q, filler mean (s, q)")
     band(ax, S.x, z[ci, :, 0, si, 4], GREY, "Qnull at q")
-    ax.axhline(z[ci, 0, 0, si, 3, 0], color=INK, lw=0.6, ls="--")
+    ax.axhline(z[ci, 0, 0, si, 3, 0], color=INK, lw=0.5, ls=(0, (1, 3)), label="Q at q, step 0")
 
 
 def fig1(S: Summ, filler, out, model):
@@ -112,7 +112,7 @@ def fig1(S: Summ, filler, out, model):
     sites = S.sites[1:]                                           # Q is 0 at the embedding
     fig = plt.figure(figsize=(13.5, 4.4))
     gs = fig.add_gridspec(2, len(dists) + 4, width_ratios=[1] * len(dists) + [0.07, 0.9, 1.15, 1.15],
-                          height_ratios=[1.5, 1], hspace=0.15, wspace=0.16)
+                          height_ratios=[1.5, 1], hspace=0.15, wspace=0.3)
     allQ = np.concatenate([S.z["ser_N"][S.cell(filler, d, False), :, 0, 1:, 3, 0].ravel() for d in dists])
     pos = allQ[allQ > 0]
     norm = LogNorm(vmin=np.percentile(pos, 1), vmax=pos.max())
@@ -154,7 +154,8 @@ def fig1(S: Summ, filler, out, model):
         ax.set_yscale("log")
         ax.set_title(f"{site_label(s)}, d = 32", fontsize=7)
         if j == 0:
-            ax.legend(loc="lower right", fontsize=5.5)
+            fig.legend(*ax.get_legend_handles_labels(), loc="lower right", ncol=5, fontsize=6,
+                       bbox_to_anchor=(0.99, -0.04))
         if j < 2:
             ax.set_xticklabels([])
     fig.suptitle(f"{model}, {filler} filler: key-dependent response Q at the query (heatmaps and I: "
@@ -252,9 +253,10 @@ def fig4(S: Summ, out, model):
                 ax.set_title(site_label(s))
             if c == 0:
                 ax.set_ylabel(f"{f}\nQ ÷ " + ("N" if k == "N" else "(V_m + V_c)"))
-    axs[0, 0].legend(loc="upper left")
     fig.suptitle(f"{model}, d = 32 primary cells: Q at the query under both normalisations", y=0.995)
     fig.tight_layout()
+    fig.legend(*axs[0, 0].get_legend_handles_labels(), loc="upper center", ncol=5, fontsize=6.5,
+               bbox_to_anchor=(0.5, 0.0))
     save(fig, out, "fig4_norm")
 
 
@@ -276,7 +278,7 @@ def fig5(S: Summ, out, model):
         ax.set_title(f"{f} filler, d = 32, F = {S.nfam[S.cells[ci]]}")
         ax.set_xlabel("step")
     axs[0].set_ylabel("jump layer of Q at the query")
-    axs[0].legend(loc="upper left", fontsize=6.5)
+    fig.legend(*axs[0].get_legend_handles_labels(), loc="upper center", ncol=2, fontsize=7, bbox_to_anchor=(0.5, -0.02))
     fig.suptitle(f"{model}: layer whose output adds most to Q at the query (marker size = replicates agreeing, of 32)",
                  y=1.02)
     save(fig, out, "fig5_jump")

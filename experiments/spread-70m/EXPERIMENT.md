@@ -1,7 +1,7 @@
 ---
 name: spread-70m
 title: Key-dependent spread of a source-token swap through pythia-70m activations at all 154 checkpoints
-status: approved
+status: done
 gpu: NVIDIA H100 80GB HBM3
 count: 1
 min_gpu_gb: 44
@@ -11,6 +11,9 @@ disk_gb: 60
 data:
 secrets:
 approved_utc: 2026-12-06T16:07:33Z
+result: supported
+finished_utc: 2026-12-06T18:26:33Z
+writeup: induction/experiments/spread-70m/README.md
 ---
 
 # Key-dependent spread of a source-token swap through pythia-70m activations at all 154 checkpoints
@@ -253,4 +256,15 @@ approved plan (`coordination/prompt-spread.md`), with a worst-case cost of $4.83
 
 ## Outcome
 
-Not run yet.
+- Run: succeeded. 154/154 checkpoints (65 on the A40, 89 on the H100, steps 512 and 4000 on both), summary written
+  (19 MB). Analysis run on the coordinator over the merged steps (amendment 1).
+- Exact checks: all five pass (CPU at steps 0, 1000; A40 at 0, 1000, 143000; H100 at 1000). The two GPUs agree to
+  within 1.1e-10 relative on the three steps computed by both.
+- Gate: passed. Both primary cells pass at all four sites from resid_post_3 on (after layer 3 at step 1000:
+  Q = 2.28 [2.22, 2.33] random, 2.56 [2.52, 2.61] natural; Q(0) = 1.1e-7; Qnull = 0.003-0.004), and all 7 distance
+  cells of each filler pass. Stages B and C go ahead.
+- Added baseline (planning-session request, not part of the gate): Q(q)/Q(q-1) after layer 3 is 257 [219, 294]
+  (random) and 474 [407, 541] (natural) at step 1000, and 5.3 and 5.4 at step 512, where I is also nonzero; the
+  activations don't show the response before the logits.
+- Cost: $6.06 (orch estimate; A40 $1.31, H100 $4.75) against the raised $10 cap; 16:07-18:20 UTC.
+- Write-up: [README.md](README.md).

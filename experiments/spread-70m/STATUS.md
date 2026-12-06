@@ -3,14 +3,14 @@
 Plan: `coordination/prompt-spread.md`, approved 2026-12-06 ("if A results are solid, proceed with B and C").
 
 **Projected project total:** about $1,706 before this work. Caps raised on 2026-12-06 16:25 UTC (relayed user
-instruction): A $10, B $3, C $20, whole plan at most $33, project total under $1,750. Current projection: A about
-$5, so about $1,711 plus B (at most $3) and C (at most $20): at most $1,734.
+instruction): A $10, B $3, C $20, whole plan at most $33, project total under $1,750. Current projection: A $6.06, so
+about $1,712, plus B (at most $3) and C (at most $20): at most $1,735.
 
 | stage | experiment | state | spend |
 |---|---|---|---|
-| A | spread-70m (pythia-70m, 154 checkpoints) | running on the A40 (4lyf4lcx18uoag) from the front and an H100 (3wniv92cu8rsa3) from the end | ~$0.4 so far, ~$5 projected |
-| B | spread-llama (Llama-3.1-8B, final weights) | waits for the stage-A gate | $0 |
-| C | spread-160m (pythia-160m, 154 checkpoints) | waits for the stage-A gate | $0 |
+| A | spread-70m (pythia-70m, 154 checkpoints) | done; gate passed ([README](README.md)) | $6.06 |
+| B | spread-llama (Llama-3.1-8B, final weights) | next | $0 |
+| C | spread-160m (pythia-160m, 154 checkpoints) | after B | $0 |
 
 ## Log
 
@@ -40,7 +40,11 @@ $5, so about $1,711 plus B (at most $3) and C (at most $20): at most $1,734.
   `.orch/incoming/` to `induction/runs/spread-70m-h100/`. 17:41: the A40's run restarted on the 20 steps neither worker
   had done (its old run would have redone the H100's steps).
 
+- 18:20 UTC: A40 finished and deleted; no workers left. Both sets merged into `induction/runs/spread-70m/` (154 steps,
+  3.0 GB; the A40's copies used for the steps done on both, which agree to 1.1e-10). Analysis, figures and write-up
+  done. **Gate passed** (all checks; both primary cells at all four sites from resid_post_3 on; 7/7 distance cells per
+  filler). Stage A cost $6.06.
+
 ## Next
 
-About 18:20 UTC: finish the A40, merge both sets into `induction/runs/spread-70m/`, compare the steps done on both,
-`spread.analyze` on the coordinator, figures, write-up, gate. Stage A about $5.
+Stage B (spread-llama): approve, launch on one A40, run, write up. Then stage C (spread-160m) on the fast setup.
