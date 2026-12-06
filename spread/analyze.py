@@ -81,8 +81,9 @@ def cell_quantities(z, name: str, s: int) -> dict:
     F = len(z[f"{name}/I_act"])
     from .checks import logit_index
     I = logit_index(z[f"{name}/logit_B"], z[f"{name}/logit_C"])
-    blk = np.arange(F) * 32 // F
-    Ib = np.bincount(blk, I, minlength=32)
+    K = z[f"{name}/nf"].shape[1]                                       # 32 (1 in the Llama precision runs)
+    blk = np.arange(F) * K // F
+    Ib = np.bincount(blk, I, minlength=K)
     I_r = reps(Ib, 0) / nf
     return {"N": raw / N[:, None, None, None], "V": raw / den_V, "N_emb": N, "I": I_r, "raw": raw}
 

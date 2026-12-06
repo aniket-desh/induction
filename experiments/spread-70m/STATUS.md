@@ -9,8 +9,8 @@ about $1,712, plus B (at most $3) and C (at most $20): at most $1,735.
 | stage | experiment | state | spend |
 |---|---|---|---|
 | A | spread-70m (pythia-70m, 154 checkpoints) | done; gate passed ([README](README.md)) | $6.06 |
-| B | spread-llama (Llama-3.1-8B, final weights) | next | $0 |
-| C | spread-160m (pythia-160m, 154 checkpoints) | after B | $0 |
+| B | spread-llama (Llama-3.1-8B, final weights) | run done (all checks pass), worker deleted; write-up in progress | ~$0.3 |
+| C | spread-160m (pythia-160m, 154 checkpoints) | H100 (236sivc0ottx5n) from the end since 18:48, L40S (hijtmi1s236yer) from the front since 18:50 | at most $19.73 |
 
 ## Log
 
@@ -45,6 +45,19 @@ about $1,712, plus B (at most $3) and C (at most $20): at most $1,735.
   done. **Gate passed** (all checks; both primary cells at all four sites from resid_post_3 on; 7/7 distance cells per
   filler). Stage A cost $6.06.
 
+- 18:27 UTC: stage B launched on one A40 ($0.59/h, 2 h cap, $1.18 worst case). Logit check passed (0.060 against
+  0.29). Stage C definition revised for the H100 and the $20 cap; it starts with a timing step.
+
+- 18:34 UTC: per the user's 18:40 instruction (relayed), stage C approved and launched alongside B on an H100
+  (orch price $4.39/h, 4.4 h cap, $19.32 worst case). Stage B's first cell took 376 s for 2048 families.
+
+- 18:46 UTC: stage B done on the A40 (2 × 2048 families bf16 in about 13 min; all checks pass on all three runs);
+  worker finished and deleted; the precision summary was redone on the coordinator after fixing a block-count bug
+  for K = 1 runs. Stage C timing on the H100: 121-131 s per checkpoint, all checks pass, so 151 more would cost about
+  $23; amendment 1 moves C to H100-from-the-end plus L40S-from-the-front, H100 finished by 22:04 UTC at the latest,
+  stage worst case $19.73.
+
 ## Next
 
-Stage B (spread-llama): approve, launch on one A40, run, write up. Then stage C (spread-160m) on the fast setup.
+Write up B and publish. Stop C's workers when they meet (expected about 21:45-22:05 UTC), merge, analyse, write up,
+publish, finish this status.

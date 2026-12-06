@@ -1,7 +1,7 @@
 ---
 name: spread-llama
 title: Key-dependent spread of a source-token swap through Llama-3.1-8B hidden states (final weights, inference only)
-status: draft
+status: done
 gpu: NVIDIA A40,NVIDIA RTX A6000,NVIDIA L40S
 count: 1
 min_gpu_gb: 44
@@ -10,6 +10,10 @@ budget_usd: 3
 disk_gb: 80
 data:
 secrets: HF_API_KEY
+approved_utc: 2026-12-06T18:27:20Z
+result: supported
+finished_utc: 2026-12-06T18:51:24Z
+writeup: induction/experiments/spread-llama/README.md
 ---
 
 # Key-dependent spread of a source-token swap through Llama-3.1-8B hidden states (final weights, inference only)
@@ -151,8 +155,22 @@ code that passed every exact check, with a worst-case cost of $2.18.
 
 ## Amendments
 
-None.
+1. **2026-12-06 18:50 UTC, the precision summary redone on the coordinator.** The worker's `spread.llama summarize`
+   wrote `summary.npz` and then stopped at the precision comparison: `spread.analyze.cell_quantities` assumed 32
+   blocks for I, and the precision runs use K = 1. The block count now comes from the stored sums; the summary and
+   `precision.json` were regenerated on the coordinator from the collected raw sums. The summary also gained
+   Q(q)/Q(q-1) per hidden state, the second baseline added to stage A at the planning session's request. Nothing
+   in the measurement changes.
 
 ## Outcome
 
-Not run yet.
+- Run: succeeded. 2 × 2048 families in bfloat16, plus 2 × 32 in bfloat16 and in float32; all files written.
+- Checks: 1-3 pass on all three runs; the logit check passes (0.060 against 0.29 in bfloat16). The bfloat16 small
+  run reproduces the main run's first 32 families exactly.
+- Readings: Q − Qnull at the query has an interval above 0 from hidden state 2 on in both cells; the step is at
+  hidden state 3 (after decoder layer 2): Q = 0.0134 [0.0129, 0.0138] (random), 0.0198 [0.0188, 0.0209] (natural),
+  74 and 94 times Q at q − 1. I = 8.45 and 18.6 logits.
+- Precision: float32 moves Q by a median 0.7% and Qnull by 0.8% (natural) and 30% (random, a bfloat16 rounding
+  floor on a small quantity); both reported, as the pre-set rule requires.
+- Cost: $0.17 (orch estimate) against $3; 19 min.
+- Write-up: [README.md](README.md).

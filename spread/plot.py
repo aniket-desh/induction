@@ -319,9 +319,11 @@ def llama(path, out, model):
         for r, k in enumerate(("N", "V")):
             ax = axs[r, c]
             X = z[f"{cell}/ser_{k}"][:, :, -1]                         # (5, S, 3) at the query
-            for qi, col, lab in [(3, INK, "Q"), (4, GREY, "Qnull")]:
-                ax.plot(L[1:], X[qi, 1:, 0], color=col, label=lab, marker="o", ms=2)
-                ax.fill_between(L[1:], X[qi, 1:, 1], X[qi, 1:, 2], color=col, alpha=0.22, lw=0)
+            Xp = z[f"{cell}/ser_{k}"][3, :, -2]                         # (S, 3) Q at q - 1 (inherited leakage)
+            for x, col, ls, lab in [(X[3], INK, "-", "Q at q"), (Xp, INK, (0, (4, 2)), "Q at q-1"),
+                                    (X[4], GREY, "-", "Qnull at q")]:
+                ax.plot(L[1:], x[1:, 0], color=col, ls=ls, label=lab, marker="o", ms=2)
+                ax.fill_between(L[1:], x[1:, 1], x[1:, 2], color=col, alpha=0.22, lw=0)
             ax.set_yscale("log")
             if r == 0:
                 ax.set_title(f"{cell.split('/')[1].split('_')[0]} filler, F = {nf[cell]}")

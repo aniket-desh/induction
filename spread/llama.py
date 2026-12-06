@@ -127,6 +127,9 @@ def summarize(a):
             out[f"{c}/ser_{k}"] = jk(x)
             out[f"{c}/diff_{k}"] = jk(np.stack([x[:, 3] - x[:, 4], x[:, 0] - x[:, 1]], 1))   # [Q - Qnull, Dm - Dc]
         out[f"{c}/N_emb"], out[f"{c}/I"] = jk(r["N_emb"]), jk(r["I"])
+        q = cell.q                                                        # Q(q)/Q(q-1) and Q(q)/mean Q over (s, q)
+        out[f"{c}/ratio_N"] = jk(np.stack([r["N"][:, 3, :, q] / r["N"][:, 3, :, q - 1],
+                                           r["N"][:, 3, :, q] / r["N"][:, 3, :, cell.q - cell.d + 1:q].mean(-1)], 1))
     np.savez_compressed(f"{a.out}/summary.npz", **out)
     if a.fp32:
         prec = {}
